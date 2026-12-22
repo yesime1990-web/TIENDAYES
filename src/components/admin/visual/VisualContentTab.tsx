@@ -117,10 +117,10 @@ export const VisualContentTab: React.FC<VisualContentTabProps> = ({
     darkBg?: boolean;
     onChange: () => void;
   }> = ({ label, subtitle, url, darkBg, onChange }) => (
-    <div className="bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col">
+    <div className="bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col">
       <div
         className={`aspect-[16/10] flex items-center justify-center overflow-hidden border-b border-[#D8C1A3] ${
-          darkBg ? 'bg-[#0B4D5C]' : 'bg-[#EFE0C9]'
+          darkBg ? 'bg-[#0B4D5C]' : 'bg-[#FAF8F5]'
         }`}
       >
         {url ? (
@@ -274,7 +274,7 @@ export const VisualContentTab: React.FC<VisualContentTabProps> = ({
           Banners promocionales y galerías ({banners.length})
         </h2>
         {banners.length === 0 ? (
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 text-[13px] text-[#4F4438]">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 text-[13px] text-[#4F4438]">
             No hay banners creados aún. Puedes añadir banners en «Portada y banners» y gestionarlos desde aquí.
           </div>
         ) : (
@@ -328,7 +328,7 @@ export const VisualContentTab: React.FC<VisualContentTabProps> = ({
       {/* Confirmation Preview Modal */}
       {pending && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65">
-          <div className="w-full max-w-2xl bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5">
+          <div className="w-full max-w-2xl bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5">
             <div className="flex items-start justify-between border-b border-[#D8C1A3] pb-3">
               <div>
                 <h3 className="font-serif text-2xl text-[#1A1A1A]">Confirmar cambio de imagen</h3>
@@ -341,7 +341,7 @@ export const VisualContentTab: React.FC<VisualContentTabProps> = ({
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-1.5">
                 <p className="text-[10.5px] font-mono uppercase text-[#4F4438]">Imagen anterior</p>
-                <div className="aspect-[4/3] bg-[#EFE0C9] border border-[#D8C1A3] flex items-center justify-center overflow-hidden">
+                <div className="aspect-[4/3] bg-[#FAF8F5] border border-[#D8C1A3] flex items-center justify-center overflow-hidden">
                   {pending.currentUrl ? (
                     <img src={pending.currentUrl} alt="Anterior" className="w-full h-full object-contain p-2" />
                   ) : (
@@ -351,7 +351,7 @@ export const VisualContentTab: React.FC<VisualContentTabProps> = ({
               </div>
               <div className="space-y-1.5">
                 <p className="text-[10.5px] font-mono uppercase text-[#1A1A1A]">Nueva imagen</p>
-                <div className="aspect-[4/3] bg-[#EFE0C9] border-2 border-[#0B4D5C] flex items-center justify-center overflow-hidden">
+                <div className="aspect-[4/3] bg-[#FAF8F5] border-2 border-[#0B4D5C] flex items-center justify-center overflow-hidden">
                   <img src={pending.newDataUrl} alt="Nueva" className="w-full h-full object-contain p-2" />
                 </div>
               </div>

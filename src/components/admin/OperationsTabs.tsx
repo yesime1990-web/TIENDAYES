@@ -60,7 +60,7 @@ export const VirtualFittingAdminTab: React.FC<OpsProps> = ({ data, onReload, onN
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
           <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438]">Controles generales</p>
           <label className="flex items-center gap-2.5 text-[13.5px] cursor-pointer">
             <input type="checkbox" checked={enabled} onChange={(e) => setEnabled(e.target.checked)} />
@@ -69,20 +69,20 @@ export const VirtualFittingAdminTab: React.FC<OpsProps> = ({ data, onReload, onN
           <div className="grid grid-cols-2 gap-4">
             <label className="text-[12px] space-y-1">
               <span className="text-[#4F4438]">Límite generaciones / hora</span>
-              <input type="number" min={1} max={200} value={maxPerHour} onChange={(e) => setMaxPerHour(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
+              <input type="number" min={1} max={200} value={maxPerHour} onChange={(e) => setMaxPerHour(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
             </label>
             <label className="text-[12px] space-y-1">
               <span className="text-[#4F4438]">Retención fotos (horas)</span>
-              <input type="number" min={1} max={720} value={retentionHours} onChange={(e) => setRetentionHours(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
+              <input type="number" min={1} max={720} value={retentionHours} onChange={(e) => setRetentionHours(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
             </label>
           </div>
-          <textarea value={policyNote} onChange={(e) => setPolicyNote(e.target.value)} rows={3} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[12.5px]" />
+          <textarea value={policyNote} onChange={(e) => setPolicyNote(e.target.value)} rows={3} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[12.5px]" />
           <button type="button" onClick={handleSave} className="px-5 py-2.5 bg-[#0B4D5C] text-[#F6E8D4] text-[12px] uppercase tracking-[0.12em] cursor-pointer">
             Guardar políticas
           </button>
         </div>
 
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
           <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438]">Estado del motor IA y privacidad</p>
           <div className="space-y-2 text-[13px]">
             <div className="flex justify-between">
@@ -109,18 +109,18 @@ export const VirtualFittingAdminTab: React.FC<OpsProps> = ({ data, onReload, onN
               Vaciar bóveda
             </button>
           </div>
-          {testMsg && <p className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-[12.5px]">{testMsg}</p>}
+          {testMsg && <p className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-[12.5px]">{testMsg}</p>}
         </div>
       </div>
 
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6">
         <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438] mb-3">Registro reciente de pruebas y errores</p>
         {data.fittingSessions.length === 0 ? (
           <p className="text-[13px] text-[#4F4438]">Sin sesiones registradas actualmente.</p>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-[12.5px]">
-              <thead className="bg-[#E5D2B7] text-left text-[10.5px] uppercase text-[#4F4438]">
+              <thead className="bg-[#F2ECE3] text-left text-[10.5px] uppercase text-[#4F4438]">
                 <tr>
                   <th className="p-2.5">Fecha</th>
                   <th className="p-2.5">Prenda</th>
@@ -188,35 +188,35 @@ export const PromotionsTab: React.FC<OpsProps> = ({ data, onReload, onNotify, on
         <h1 className="font-serif text-3xl text-[#1A1A1A]">Promociones y descuentos ({data.promotions.length})</h1>
       </div>
 
-      <form onSubmit={handleCreate} className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-        <input required value={form.code} onChange={(e) => setForm((f) => ({ ...f, code: e.target.value.toUpperCase() }))} placeholder="Código (ej: YES20) *" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
-        <input required value={form.title} onChange={(e) => setForm((f) => ({ ...f, title: e.target.value }))} placeholder="Título promocional *" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
-        <input value={form.bannerLabel} onChange={(e) => setForm((f) => ({ ...f, bannerLabel: e.target.value }))} placeholder="Texto banner (ej: 20% OFF)" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
-        <select value={form.type} onChange={(e) => setForm((f) => ({ ...f, type: e.target.value as 'percent' | 'fixed' }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+      <form onSubmit={handleCreate} className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <input required value={form.code} onChange={(e) => setForm((f) => ({ ...f, code: e.target.value.toUpperCase() }))} placeholder="Código (ej: YES20) *" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
+        <input required value={form.title} onChange={(e) => setForm((f) => ({ ...f, title: e.target.value }))} placeholder="Título promocional *" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <input value={form.bannerLabel} onChange={(e) => setForm((f) => ({ ...f, bannerLabel: e.target.value }))} placeholder="Texto banner (ej: 20% OFF)" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <select value={form.type} onChange={(e) => setForm((f) => ({ ...f, type: e.target.value as 'percent' | 'fixed' }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
           <option value="percent">Porcentaje (%)</option>
           <option value="fixed">Valor fijo (COP)</option>
         </select>
-        <input type="number" min={1} value={form.value} onChange={(e) => setForm((f) => ({ ...f, value: Number(e.target.value) }))} placeholder="Valor" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
-        <select value={form.scope} onChange={(e) => setForm((f) => ({ ...f, scope: e.target.value as 'all' | 'collection' | 'product', targetId: '' }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+        <input type="number" min={1} value={form.value} onChange={(e) => setForm((f) => ({ ...f, value: Number(e.target.value) }))} placeholder="Valor" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
+        <select value={form.scope} onChange={(e) => setForm((f) => ({ ...f, scope: e.target.value as 'all' | 'collection' | 'product', targetId: '' }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
           <option value="all">Toda la tienda</option>
           <option value="collection">Colección específica</option>
           <option value="product">Producto específico</option>
         </select>
         {form.scope === 'collection' && (
-          <select value={form.targetId} onChange={(e) => setForm((f) => ({ ...f, targetId: e.target.value }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+          <select value={form.targetId} onChange={(e) => setForm((f) => ({ ...f, targetId: e.target.value }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
             <option value="">Selecciona colección</option>
             {data.collections.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
           </select>
         )}
         {form.scope === 'product' && (
-          <select value={form.targetId} onChange={(e) => setForm((f) => ({ ...f, targetId: e.target.value }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+          <select value={form.targetId} onChange={(e) => setForm((f) => ({ ...f, targetId: e.target.value }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
             <option value="">Selecciona producto</option>
             {data.products.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
           </select>
         )}
-        <input type="number" min={0} value={form.minSubtotalCop} onChange={(e) => setForm((f) => ({ ...f, minSubtotalCop: Number(e.target.value) }))} placeholder="Compra mínima COP" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
-        <input type="date" value={form.startDate} onChange={(e) => setForm((f) => ({ ...f, startDate: e.target.value }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
-        <input type="date" value={form.endDate} onChange={(e) => setForm((f) => ({ ...f, endDate: e.target.value }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <input type="number" min={0} value={form.minSubtotalCop} onChange={(e) => setForm((f) => ({ ...f, minSubtotalCop: Number(e.target.value) }))} placeholder="Compra mínima COP" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
+        <input type="date" value={form.startDate} onChange={(e) => setForm((f) => ({ ...f, startDate: e.target.value }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <input type="date" value={form.endDate} onChange={(e) => setForm((f) => ({ ...f, endDate: e.target.value }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
         <div className="md:col-span-3 flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-[#D8C1A3]">
           <label className="flex items-center gap-2 text-[12.5px] cursor-pointer">
             <input type="checkbox" checked={form.showBanner} onChange={(e) => setForm((f) => ({ ...f, showBanner: e.target.checked }))} />
@@ -230,10 +230,10 @@ export const PromotionsTab: React.FC<OpsProps> = ({ data, onReload, onNotify, on
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {data.promotions.map((p) => (
-          <div key={p.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-5 space-y-2.5">
+          <div key={p.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-5 space-y-2.5">
             <div className="flex items-start justify-between gap-2">
               <div>
-                <span className="font-mono text-[13px] font-semibold text-[#1A1A1A] bg-[#EFE0C9] px-2 py-0.5 border border-[#D8C1A3]">
+                <span className="font-mono text-[13px] font-semibold text-[#1A1A1A] bg-[#FAF8F5] px-2 py-0.5 border border-[#D8C1A3]">
                   {p.code}
                 </span>
                 <p className="font-medium text-[#1A1A1A] mt-1.5">{p.title}</p>
@@ -346,7 +346,7 @@ export const OrdersTab: React.FC<OpsProps> = ({ data, onReload, onNotify }) => {
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#D8C1A3] pb-5">
         <h1 className="font-serif text-3xl text-[#1A1A1A]">Pedidos ({filtered.length})</h1>
         <div className="flex flex-wrap gap-2">
-          <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} className="bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[12px]">
+          <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} className="bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[12px]">
             <option value="all">Todos los estados</option>
             {Object.entries(ORDER_STATUS_LABELS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
           </select>
@@ -357,13 +357,13 @@ export const OrdersTab: React.FC<OpsProps> = ({ data, onReload, onNotify }) => {
       </div>
 
       {filtered.length === 0 ? (
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-12 text-center text-[14px] text-[#4F4438]">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-12 text-center text-[14px] text-[#4F4438]">
           Sin pedidos en este filtro.
         </div>
       ) : (
         <div className="space-y-4">
           {filtered.map((order) => (
-            <div key={order.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+            <div key={order.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
               <div className="flex flex-wrap justify-between gap-4 border-b border-[#D8C1A3] pb-4">
                 <div>
                   <p className="font-mono text-[14px] font-medium text-[#1A1A1A]">
@@ -404,19 +404,19 @@ export const OrdersTab: React.FC<OpsProps> = ({ data, onReload, onNotify }) => {
                     value={carrierDraft[order.id] ?? order.shippingCarrier ?? ''}
                     onChange={(e) => setCarrierDraft((p) => ({ ...p, [order.id]: e.target.value }))}
                     placeholder="Transportadora"
-                    className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-1.5 text-[12px] w-36"
+                    className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-1.5 text-[12px] w-36"
                   />
                   <input
                     value={trackingDraft[order.id] ?? order.trackingNumber ?? ''}
                     onChange={(e) => setTrackingDraft((p) => ({ ...p, [order.id]: e.target.value }))}
                     placeholder="Número de guía"
-                    className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-1.5 text-[12px] w-40"
+                    className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-1.5 text-[12px] w-40"
                   />
                   <input
                     value={trackingUrlDraft[order.id] ?? order.trackingUrl ?? ''}
                     onChange={(e) => setTrackingUrlDraft((p) => ({ ...p, [order.id]: e.target.value }))}
                     placeholder="Enlace rastreo (opcional)"
-                    className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-1.5 text-[12px] w-48"
+                    className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-1.5 text-[12px] w-48"
                   />
                   <button
                     type="button"
@@ -436,7 +436,7 @@ export const OrdersTab: React.FC<OpsProps> = ({ data, onReload, onNotify }) => {
                   <select
                     value={order.status}
                     onChange={(e) => handleUpdate(order.id, e.target.value as OrderStatus)}
-                    className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-1.5 text-[12px]"
+                    className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-1.5 text-[12px]"
                   >
                     {Object.entries(ORDER_STATUS_LABELS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
                   </select>
@@ -458,9 +458,9 @@ export const CustomersTab: React.FC<OpsProps> = ({ data, onReload, onNotify }) =
       <div className="border-b border-[#D8C1A3] pb-5">
         <h1 className="font-serif text-3xl text-[#1A1A1A]">Clientes ({data.customers.length})</h1>
       </div>
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] overflow-x-auto">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] overflow-x-auto">
         <table className="w-full text-[13px]">
-          <thead className="bg-[#E5D2B7] text-left text-[11px] uppercase tracking-[0.1em] text-[#4F4438]">
+          <thead className="bg-[#F2ECE3] text-left text-[11px] uppercase tracking-[0.1em] text-[#4F4438]">
             <tr>
               <th className="p-3.5">Cliente</th>
               <th className="p-3.5">Ciudad</th>
@@ -488,7 +488,7 @@ export const CustomersTab: React.FC<OpsProps> = ({ data, onReload, onNotify }) =
                       value={notesDraft[c.id] ?? c.notes ?? ''}
                       onChange={(e) => setNotesDraft((p) => ({ ...p, [c.id]: e.target.value }))}
                       placeholder="Nota privada..."
-                      className="bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-1 text-[12px] w-full min-w-[140px]"
+                      className="bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-1 text-[12px] w-full min-w-[140px]"
                     />
                   </td>
                   <td className="p-3.5 text-right">

@@ -220,7 +220,7 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
 
   return (
     <div className="space-y-6">
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-serif text-2xl text-[#1A1A1A]">
@@ -247,22 +247,22 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
               disabled={Boolean(editingId && !isOwner)}
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
             />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Código / Identificador</span>
-            <input value={code} onChange={(e) => setCode(e.target.value)} placeholder="Ej: MOD-04" className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono" />
+            <input value={code} onChange={(e) => setCode(e.target.value)} placeholder="Ej: MOD-04" className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Categoría</span>
             <div className="flex gap-1.5">
-              <select value={category} onChange={(e) => setCategory(e.target.value)} className="flex-1 bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+              <select value={category} onChange={(e) => setCategory(e.target.value)} className="flex-1 bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
                 {state.draft.modelCategories.map((c) => (
                   <option key={c} value={c}>{c}</option>
                 ))}
               </select>
-              <input value={newCategory} onChange={(e) => setNewCategory(e.target.value)} placeholder="Nueva..." className="w-24 bg-[#EFE0C9] border border-[#D8C1A3] px-2 py-2 text-[11.5px]" />
+              <input value={newCategory} onChange={(e) => setNewCategory(e.target.value)} placeholder="Nueva..." className="w-24 bg-[#FAF8F5] border border-[#D8C1A3] px-2 py-2 text-[11.5px]" />
               <button type="button" onClick={handleAddCategory} className="px-2.5 border border-[#0B4D5C] cursor-pointer">
                 <Plus className="w-3.5 h-3.5" />
               </button>
@@ -271,7 +271,7 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
 
           <label className="space-y-1">
             <span className="text-[#4F4438]">Género</span>
-            <select value={gender} onChange={(e) => setGender(e.target.value as 'femenino' | 'masculino' | 'unisex')} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2">
+            <select value={gender} onChange={(e) => setGender(e.target.value as 'femenino' | 'masculino' | 'unisex')} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2">
               <option value="femenino">Femenino</option>
               <option value="masculino">Masculino</option>
               <option value="unisex">Unisex</option>
@@ -279,31 +279,31 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Línea</span>
-            <select value={line} onChange={(e) => setLine(e.target.value as ModelLine)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2">
+            <select value={line} onChange={(e) => setLine(e.target.value as ModelLine)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2">
               <option value="editorial">Editorial</option>
               <option value="natural">Natural y diverso</option>
             </select>
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Complexión</span>
-            <select value={bodyType} onChange={(e) => setBodyType(e.target.value as ModelBodyType)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2">
+            <select value={bodyType} onChange={(e) => setBodyType(e.target.value as ModelBodyType)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2">
               {BODY_TYPE_OPTIONS.map((b) => <option key={b.value} value={b.value}>{b.label}</option>)}
             </select>
           </label>
 
           <label className="space-y-1">
             <span className="text-[#4F4438]">Tono de piel</span>
-            <select value={skinTone} onChange={(e) => setSkinTone(e.target.value as ModelSkinTone)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2">
+            <select value={skinTone} onChange={(e) => setSkinTone(e.target.value as ModelSkinTone)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2">
               {SKIN_TONE_OPTIONS.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
             </select>
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Estilo de cabello</span>
-            <input value={hairStyle} onChange={(e) => setHairStyle(e.target.value)} placeholder="Ej: Rizos cortos, liso castaño" className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={hairStyle} onChange={(e) => setHairStyle(e.target.value)} placeholder="Ej: Rizos cortos, liso castaño" className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Altura / proporciones</span>
-            <input value={heightLabel} onChange={(e) => setHeightLabel(e.target.value)} placeholder="Ej: 1.72 m" className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={heightLabel} onChange={(e) => setHeightLabel(e.target.value)} placeholder="Ej: 1.72 m" className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
 
           <label className="space-y-1">
@@ -352,17 +352,17 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
           orderedModels.map((m, idx) => {
             const isEnabled = state.draft.enabledModelIds.includes(m.id) && m.active;
             return (
-              <div key={m.id} className="bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col">
-                <div className="grid grid-cols-3 gap-0.5 bg-[#E5D2B7] aspect-[4/3]">
-                  <div className="col-span-2 overflow-hidden bg-[#EFE0C9] relative">
+              <div key={m.id} className="bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col">
+                <div className="grid grid-cols-3 gap-0.5 bg-[#F2ECE3] aspect-[4/3]">
+                  <div className="col-span-2 overflow-hidden bg-[#FAF8F5] relative">
                     <img src={m.imageUrl} alt={m.name} className="w-full h-full object-cover object-top" />
                     <span className="absolute bottom-1 left-1 bg-[#1A1A1A]/75 text-[#F6E8D4] text-[9px] font-mono px-1.5 py-0.5 uppercase">Frente</span>
                   </div>
                   <div className="flex flex-col gap-0.5">
-                    <div className="flex-1 overflow-hidden bg-[#EFE0C9] relative flex items-center justify-center text-[10px] text-[#8C877E]">
+                    <div className="flex-1 overflow-hidden bg-[#FAF8F5] relative flex items-center justify-center text-[10px] text-[#8C877E]">
                       {m.backImageUrl ? <img src={m.backImageUrl} alt="Espalda" className="w-full h-full object-cover object-top" /> : 'Sin espalda'}
                     </div>
-                    <div className="flex-1 overflow-hidden bg-[#EFE0C9] relative flex items-center justify-center text-[10px] text-[#8C877E]">
+                    <div className="flex-1 overflow-hidden bg-[#FAF8F5] relative flex items-center justify-center text-[10px] text-[#8C877E]">
                       {m.profileImageUrl ? <img src={m.profileImageUrl} alt="Perfil" className="w-full h-full object-cover object-top" /> : 'Sin perfil'}
                     </div>
                   </div>
@@ -383,17 +383,17 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
                     </p>
                     <div className="flex flex-wrap gap-1.5 mt-1.5">
                       {m.shirtMaskUrl && (
-                        <span className="text-[9.5px] font-mono uppercase px-1.5 py-0.5 bg-[#EFE0C9] border border-[#D8C1A3] text-[#4B5046]">
+                        <span className="text-[9.5px] font-mono uppercase px-1.5 py-0.5 bg-[#FAF8F5] border border-[#D8C1A3] text-[#4B5046]">
                           Máscara frente
                         </span>
                       )}
                       {m.backShirtMaskUrl && (
-                        <span className="text-[9.5px] font-mono uppercase px-1.5 py-0.5 bg-[#EFE0C9] border border-[#D8C1A3] text-[#4B5046]">
+                        <span className="text-[9.5px] font-mono uppercase px-1.5 py-0.5 bg-[#FAF8F5] border border-[#D8C1A3] text-[#4B5046]">
                           Máscara espalda
                         </span>
                       )}
                       {m.printZones && Object.keys(m.printZones).length > 0 && (
-                        <span className="text-[9.5px] font-mono uppercase px-1.5 py-0.5 bg-[#EFE0C9] border border-[#D8C1A3] text-[#4F4438]">
+                        <span className="text-[9.5px] font-mono uppercase px-1.5 py-0.5 bg-[#FAF8F5] border border-[#D8C1A3] text-[#4F4438]">
                           {Object.keys(m.printZones).length} zona(s)
                         </span>
                       )}
@@ -402,9 +402,9 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
 
                   <div className="flex items-center justify-between pt-2 border-t border-[#D8C1A3] text-[12px]">
                     <div className="flex items-center gap-1">
-                      <button type="button" title="Subir orden" onClick={() => handleMove(idx, -1)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><ArrowUp className="w-3.5 h-3.5" /></button>
-                      <button type="button" title="Bajar orden" onClick={() => handleMove(idx, 1)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><ArrowDown className="w-3.5 h-3.5" /></button>
-                      <button type="button" title="Editar" onClick={() => loadModelForEdit(m)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><Edit3 className="w-3.5 h-3.5" /></button>
+                      <button type="button" title="Subir orden" onClick={() => handleMove(idx, -1)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><ArrowUp className="w-3.5 h-3.5" /></button>
+                      <button type="button" title="Bajar orden" onClick={() => handleMove(idx, 1)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><ArrowDown className="w-3.5 h-3.5" /></button>
+                      <button type="button" title="Editar" onClick={() => loadModelForEdit(m)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><Edit3 className="w-3.5 h-3.5" /></button>
                     </div>
                     <div className="flex items-center gap-2">
                       <button
@@ -422,7 +422,7 @@ export const FittingModelsTab: React.FC<SubTabProps> = ({ state, isOwner = false
                       >
                         <Star className="w-3.5 h-3.5" fill={m.featured ? 'currentColor' : 'none'} />
                       </button>
-                      <button type="button" title={isEnabled ? 'Desactivar' : 'Activar'} onClick={() => handleToggleActive(m)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer">
+                      <button type="button" title={isEnabled ? 'Desactivar' : 'Activar'} onClick={() => handleToggleActive(m)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer">
                         {isEnabled ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5 text-[#C4512E]" />}
                       </button>
                       <button type="button" title="Eliminar" onClick={() => handleDelete(m)} className="p-1.5 text-[#C4512E] hover:bg-[#FBF3ED] cursor-pointer">
@@ -602,7 +602,7 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
 
   return (
     <div className="space-y-6">
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-serif text-2xl text-[#1A1A1A]">
@@ -629,22 +629,22 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
               disabled={Boolean(editingId && !isOwner)}
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
             />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Categoría</span>
             <div className="flex gap-1.5">
-              <select value={category} onChange={(e) => setCategory(e.target.value)} className="flex-1 bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+              <select value={category} onChange={(e) => setCategory(e.target.value)} className="flex-1 bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
                 {state.draft.garmentCategories.map((c) => <option key={c} value={c}>{c}</option>)}
               </select>
-              <input value={newCategory} onChange={(e) => setNewCategory(e.target.value)} placeholder="Nueva..." className="w-24 bg-[#EFE0C9] border border-[#D8C1A3] px-2 py-2 text-[11.5px]" />
+              <input value={newCategory} onChange={(e) => setNewCategory(e.target.value)} placeholder="Nueva..." className="w-24 bg-[#FAF8F5] border border-[#D8C1A3] px-2 py-2 text-[11.5px]" />
               <button type="button" onClick={handleAddCategory} className="px-2.5 border border-[#0B4D5C] cursor-pointer"><Plus className="w-3.5 h-3.5" /></button>
             </div>
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Vincular con producto tienda (opcional)</span>
-            <select value={productId} onChange={(e) => setProductId(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+            <select value={productId} onChange={(e) => setProductId(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
               <option value="">Independiente (solo probador)</option>
               {state.products.map((p) => <option key={p.id} value={p.id}>{p.name} ({p.sku})</option>)}
             </select>
@@ -652,43 +652,43 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
 
           <label className="space-y-1">
             <span className="text-[#4F4438]">SKU</span>
-            <input value={sku} onChange={(e) => setSku(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono" />
+            <input value={sku} onChange={(e) => setSku(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Silueta base</span>
-            <select value={silhouette} onChange={(e) => setSilhouette(e.target.value as GarmentSilhouette)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+            <select value={silhouette} onChange={(e) => setSilhouette(e.target.value as GarmentSilhouette)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
               {SILHOUETTE_OPTIONS.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
             </select>
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Precio (COP)</span>
-            <input type="number" min={0} value={priceCop} onChange={(e) => setPriceCop(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono" />
+            <input type="number" min={0} value={priceCop} onChange={(e) => setPriceCop(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono" />
           </label>
 
           <label className="space-y-1">
             <span className="text-[#4F4438]">Tipo de corte</span>
-            <input value={fitType} onChange={(e) => setFitType(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={fitType} onChange={(e) => setFitType(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Cuello</span>
-            <input value={neckType} onChange={(e) => setNeckType(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={neckType} onChange={(e) => setNeckType(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Mangas</span>
-            <input value={sleeveType} onChange={(e) => setSleeveType(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={sleeveType} onChange={(e) => setSleeveType(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
 
           <label className="space-y-1">
             <span className="text-[#4F4438]">Material</span>
-            <input value={material} onChange={(e) => setMaterial(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={material} onChange={(e) => setMaterial(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Composición</span>
-            <input value={composition} onChange={(e) => setComposition(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={composition} onChange={(e) => setComposition(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Tallas (separadas por coma)</span>
-            <input value={sizesText} onChange={(e) => setSizesText(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono" />
+            <input value={sizesText} onChange={(e) => setSizesText(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono" />
           </label>
 
           <label className="md:col-span-2 space-y-1">
@@ -698,19 +698,19 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Ej: Camiseta de algodón pesado con caída estructurada..."
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
             />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Colección</span>
-            <select value={collectionId} onChange={(e) => setCollectionId(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+            <select value={collectionId} onChange={(e) => setCollectionId(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
               <option value="">Sin colección</option>
               {state.collections.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
             </select>
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Color predeterminado</span>
-            <select value={defaultColorId} onChange={(e) => setDefaultColorId(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+            <select value={defaultColorId} onChange={(e) => setDefaultColorId(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
               <option value="">Automático (primero activo)</option>
               {state.draft.colors.map((c) => <option key={c.id} value={c.id}>{c.name} ({c.hex})</option>)}
             </select>
@@ -747,9 +747,9 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
         </form>
       </div>
 
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] overflow-x-auto">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] overflow-x-auto">
         <table className="w-full text-[12.5px]">
-          <thead className="bg-[#E5D2B7] text-left text-[10.5px] uppercase tracking-[0.1em] text-[#4F4438]">
+          <thead className="bg-[#F2ECE3] text-left text-[10.5px] uppercase tracking-[0.1em] text-[#4F4438]">
             <tr>
               <th className="p-3">Prenda</th>
               <th className="p-3">Categoría</th>
@@ -764,7 +764,7 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
               <tr key={g.id}>
                 <td className="p-3">
                   <div className="flex items-center gap-3">
-                    <div className="w-11 h-14 bg-[#EFE0C9] border border-[#D8C1A3] flex items-center justify-center overflow-hidden shrink-0">
+                    <div className="w-11 h-14 bg-[#FAF8F5] border border-[#D8C1A3] flex items-center justify-center overflow-hidden shrink-0">
                       {g.frontImageUrl ? (
                         <img src={g.frontImageUrl} alt={g.name} className="w-full h-full object-cover" />
                       ) : (
@@ -813,9 +813,9 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
                 </td>
                 <td className="p-3 text-right">
                   <div className="inline-flex items-center gap-1">
-                    <button type="button" title="Subir" onClick={() => handleMove(idx, -1)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><ArrowUp className="w-3.5 h-3.5" /></button>
-                    <button type="button" title="Bajar" onClick={() => handleMove(idx, 1)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><ArrowDown className="w-3.5 h-3.5" /></button>
-                    <button type="button" title="Editar" onClick={() => loadForEdit(g)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><Edit3 className="w-3.5 h-3.5" /></button>
+                    <button type="button" title="Subir" onClick={() => handleMove(idx, -1)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><ArrowUp className="w-3.5 h-3.5" /></button>
+                    <button type="button" title="Bajar" onClick={() => handleMove(idx, 1)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><ArrowDown className="w-3.5 h-3.5" /></button>
+                    <button type="button" title="Editar" onClick={() => loadForEdit(g)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><Edit3 className="w-3.5 h-3.5" /></button>
                     <button
                       type="button"
                       title={g.active ? 'Desactivar' : 'Activar'}
@@ -831,7 +831,7 @@ export const FittingGarmentsTab: React.FC<SubTabProps> = ({ state, isOwner = fal
                           onNotify(err instanceof Error ? err.message : 'No se pudo cambiar el estado.');
                         }
                       }}
-                      className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"
+                      className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"
                     >
                       {g.active ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5 text-[#C4512E]" />}
                     </button>
@@ -989,7 +989,7 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
 
   return (
     <div className="space-y-6">
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div>
             <h2 className="font-serif text-2xl text-[#1A1A1A]">
@@ -1016,14 +1016,14 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Ej: Verde Oliva"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
             />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Código HEX</span>
             <div className="flex items-center gap-2">
               <input type="color" value={hex} onChange={(e) => setHex(e.target.value)} className="w-10 h-9 border border-[#D8C1A3] cursor-pointer" />
-              <input value={hex} onChange={(e) => setHex(e.target.value)} className="flex-1 bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono uppercase" />
+              <input value={hex} onChange={(e) => setHex(e.target.value)} className="flex-1 bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono uppercase" />
             </div>
           </label>
           <label className="space-y-1">
@@ -1069,7 +1069,7 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
         const targetColor = state.draft.colors.find((c) => c.id === assocColorId);
         if (!targetColor) return null;
         return (
-          <div className="bg-[#F6E8D4] border border-[#0B4D5C] p-5 space-y-4 text-[12.5px]">
+          <div className="bg-[#FFFFFF] border border-[#0B4D5C] p-5 space-y-4 text-[12.5px]">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2.5">
                 <span className="w-5 h-5 rounded-full border border-[#D8C1A3]" style={{ backgroundColor: targetColor.hex }} />
@@ -1086,7 +1086,7 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
                 const assigned = assocGarmentIds.includes(g.id);
                 const isDefault = assocDefaultGarmentIds.includes(g.id);
                 return (
-                  <div key={g.id} className={`p-3 border space-y-1.5 ${assigned ? 'bg-[#EFE0C9] border-[#0B4D5C]' : 'bg-[#F6E8D4] border-[#D8C1A3]'}`}>
+                  <div key={g.id} className={`p-3 border space-y-1.5 ${assigned ? 'bg-[#FAF8F5] border-[#0B4D5C]' : 'bg-[#FFFFFF] border-[#D8C1A3]'}`}>
                     <label className="flex items-center gap-2 cursor-pointer font-medium">
                       <input
                         type="checkbox"
@@ -1136,7 +1136,7 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
         {state.draft.colors.map((c, idx) => {
           const usedCount = state.draft.garments.filter((g) => g.colorConfigs.some((cc) => cc.colorId === c.id)).length;
           return (
-            <div key={c.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-4 space-y-3">
+            <div key={c.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-4 space-y-3">
               <div className="flex items-center gap-3">
                 <div className="w-11 h-11 rounded-full border border-[#D8C1A3] overflow-hidden shrink-0" style={{ backgroundColor: c.hex }}>
                   {c.fabricImageUrl && <img src={c.fabricImageUrl} alt={c.name} className="w-full h-full object-cover" />}
@@ -1151,13 +1151,13 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
               </p>
               <div className="flex items-center justify-between pt-2 border-t border-[#D8C1A3]">
                 <div className="flex gap-0.5">
-                  <button type="button" title="Subir orden" onClick={() => handleMoveColor(idx, -1)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer">
+                  <button type="button" title="Subir orden" onClick={() => handleMoveColor(idx, -1)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer">
                     <ArrowUp className="w-3.5 h-3.5" />
                   </button>
-                  <button type="button" title="Bajar orden" onClick={() => handleMoveColor(idx, 1)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer">
+                  <button type="button" title="Bajar orden" onClick={() => handleMoveColor(idx, 1)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer">
                     <ArrowDown className="w-3.5 h-3.5" />
                   </button>
-                  <button type="button" title="Asociar a prendas" onClick={() => openColorAssociations(c)} className={`p-1.5 hover:bg-[#EFE0C9] cursor-pointer ${assocColorId === c.id ? 'bg-[#E5D2B7]' : ''}`}>
+                  <button type="button" title="Asociar a prendas" onClick={() => openColorAssociations(c)} className={`p-1.5 hover:bg-[#FAF8F5] cursor-pointer ${assocColorId === c.id ? 'bg-[#F2ECE3]' : ''}`}>
                     <Link2 className="w-3.5 h-3.5" />
                   </button>
                   <button
@@ -1169,7 +1169,7 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
                       setFeatured(Boolean(c.featured));
                       setActive(c.active);
                     }}
-                    className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"
+                    className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"
                   >
                     <Edit3 className="w-3.5 h-3.5" />
                   </button>
@@ -1183,7 +1183,7 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
                       });
                       await onRefresh();
                     }}
-                    className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"
+                    className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"
                   >
                     {c.active ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5 text-[#C4512E]" />}
                   </button>
@@ -1367,7 +1367,7 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
 
   return (
     <div className="space-y-6">
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div>
             <h2 className="font-serif text-2xl text-[#1A1A1A]">
@@ -1393,16 +1393,16 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
               disabled={Boolean(editingId && !isOwner)}
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
             />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Categoría</span>
-            <input value={category} onChange={(e) => setCategory(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+            <input value={category} onChange={(e) => setCategory(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Colección (opcional)</span>
-            <select value={collectionId} onChange={(e) => setCollectionId(e.target.value)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+            <select value={collectionId} onChange={(e) => setCollectionId(e.target.value)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
               <option value="">Sin colección</option>
               {state.collections.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
             </select>
@@ -1415,12 +1415,12 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
               disabled={Boolean(editingId && !isOwner)}
               value={description}
               onChange={(e) => setDescription(e.target.value)}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 disabled:opacity-60 disabled:cursor-not-allowed"
             />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Ubicación sugerida</span>
-            <select value={printLocation} onChange={(e) => setPrintLocation(e.target.value as NonNullable<DesignAsset['printLocation']>)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+            <select value={printLocation} onChange={(e) => setPrintLocation(e.target.value as NonNullable<DesignAsset['printLocation']>)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
               {PRINT_LOCATION_OPTIONS.map((p) => <option key={p.value} value={p.value}>{p.label}</option>)}
             </select>
           </label>
@@ -1431,20 +1431,20 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
           <div className="grid grid-cols-2 gap-2">
             <label className="space-y-1">
               <span className="text-[#4F4438]">Pos. X (%)</span>
-              <input type="number" min={-30} max={30} value={defaultPosX} onChange={(e) => setDefaultPosX(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2 font-mono" />
+              <input type="number" min={-30} max={30} value={defaultPosX} onChange={(e) => setDefaultPosX(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2 font-mono" />
             </label>
             <label className="space-y-1">
               <span className="text-[#4F4438]">Pos. Y (%)</span>
-              <input type="number" min={-30} max={30} value={defaultPosY} onChange={(e) => setDefaultPosY(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2 font-mono" />
+              <input type="number" min={-30} max={30} value={defaultPosY} onChange={(e) => setDefaultPosY(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2 font-mono" />
             </label>
           </div>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Rotación predeterminada (°)</span>
-            <input type="number" min={-45} max={45} value={defaultRotation} onChange={(e) => setDefaultRotation(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2 font-mono" />
+            <input type="number" min={-45} max={45} value={defaultRotation} onChange={(e) => setDefaultRotation(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2 font-mono" />
           </label>
           <label className="space-y-1">
             <span className="text-[#4F4438]">Alineación predeterminada</span>
-            <select value={defaultAlign} onChange={(e) => setDefaultAlign(e.target.value as FittingPrintAlign)} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2">
+            <select value={defaultAlign} onChange={(e) => setDefaultAlign(e.target.value as FittingPrintAlign)} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2">
               <option value="left">Izquierda</option>
               <option value="center">Centro</option>
               <option value="right">Derecha</option>
@@ -1483,7 +1483,7 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
         const targetDesign = state.designs.find((d) => d.id === assocDesignId);
         if (!targetDesign) return null;
         return (
-          <div className="bg-[#F6E8D4] border border-[#0B4D5C] p-5 space-y-4 text-[12.5px]">
+          <div className="bg-[#FFFFFF] border border-[#0B4D5C] p-5 space-y-4 text-[12.5px]">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p className="font-serif text-xl text-[#1A1A1A]">
                 Prendas compatibles con &quot;{targetDesign.title}&quot;
@@ -1496,7 +1496,7 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
               {state.draft.garments.map((g) => {
                 const checked = assocGarmentIds.includes(g.id);
                 return (
-                  <label key={g.id} className={`p-3 border flex items-center gap-2 cursor-pointer ${checked ? 'bg-[#EFE0C9] border-[#0B4D5C] font-medium' : 'bg-[#F6E8D4] border-[#D8C1A3]'}`}>
+                  <label key={g.id} className={`p-3 border flex items-center gap-2 cursor-pointer ${checked ? 'bg-[#FAF8F5] border-[#0B4D5C] font-medium' : 'bg-[#FFFFFF] border-[#D8C1A3]'}`}>
                     <input
                       type="checkbox"
                       checked={checked}
@@ -1527,8 +1527,8 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
         {state.designs.map((d) => {
           const enabled = state.draft.enabledDesignIds.includes(d.id) && d.activeInTryOn !== false;
           return (
-            <div key={d.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-4 space-y-3">
-              <div className="aspect-square bg-[#EFE0C9] border border-[#D8C1A3] p-3 flex items-center justify-center">
+            <div key={d.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-4 space-y-3">
+              <div className="aspect-square bg-[#FAF8F5] border border-[#D8C1A3] p-3 flex items-center justify-center">
                 <AuthorArtworkSvg artworkKey={d.artworkKey} previewImageUrl={d.previewImageUrl} watermarked className="w-full h-full" />
               </div>
               <div>
@@ -1539,11 +1539,11 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
               </div>
               <div className="flex items-center justify-between pt-2 border-t border-[#D8C1A3]">
                 <div className="flex gap-0.5">
-                  <button type="button" title="Editar" onClick={() => loadForEdit(d)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><Edit3 className="w-3.5 h-3.5" /></button>
-                  <button type="button" title="Duplicar diseño" onClick={() => handleDuplicate(d)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"><Copy className="w-3.5 h-3.5" /></button>
-                  <button type="button" title="Prendas compatibles" onClick={() => openDesignGarments(d)} className={`p-1.5 hover:bg-[#EFE0C9] cursor-pointer ${assocDesignId === d.id ? 'bg-[#E5D2B7]' : ''}`}><Link2 className="w-3.5 h-3.5" /></button>
+                  <button type="button" title="Editar" onClick={() => loadForEdit(d)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><Edit3 className="w-3.5 h-3.5" /></button>
+                  <button type="button" title="Duplicar diseño" onClick={() => handleDuplicate(d)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"><Copy className="w-3.5 h-3.5" /></button>
+                  <button type="button" title="Prendas compatibles" onClick={() => openDesignGarments(d)} className={`p-1.5 hover:bg-[#FAF8F5] cursor-pointer ${assocDesignId === d.id ? 'bg-[#F2ECE3]' : ''}`}><Link2 className="w-3.5 h-3.5" /></button>
                   {d.hasPrivateMaster && (
-                    <button type="button" title="Descargar maestro privado" onClick={() => handleDownloadMaster(d)} className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer">
+                    <button type="button" title="Descargar maestro privado" onClick={() => handleDownloadMaster(d)} className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer">
                       <Download className="w-3.5 h-3.5" />
                     </button>
                   )}
@@ -1558,7 +1558,7 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
                       });
                       await onRefresh();
                     }}
-                    className="p-1.5 hover:bg-[#EFE0C9] cursor-pointer"
+                    className="p-1.5 hover:bg-[#FAF8F5] cursor-pointer"
                   >
                     {enabled ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5 text-[#C4512E]" />}
                   </button>

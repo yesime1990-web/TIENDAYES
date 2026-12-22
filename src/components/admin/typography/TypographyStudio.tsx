@@ -440,7 +440,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
   const fontOptions = state.fonts.filter((f) => f.active);
 
   const renderElementControls = () => (
-    <div className="space-y-4 bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+    <div className="space-y-4 bg-[#FFFFFF] border border-[#D8C1A3] p-5">
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div>
           <p className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">
@@ -725,7 +725,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
             type="button"
             disabled={busy}
             onClick={handleSaveDraft}
-            className="px-3.5 py-2 border border-[#D8C1A3] bg-[#F6E8D4] text-[11.5px] uppercase tracking-[0.08em] flex items-center gap-1.5 cursor-pointer"
+            className="px-3.5 py-2 border border-[#D8C1A3] bg-[#FFFFFF] text-[11.5px] uppercase tracking-[0.08em] flex items-center gap-1.5 cursor-pointer"
           >
             <Save className="w-3.5 h-3.5" />
             Guardar borrador
@@ -772,7 +772,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
             className={`px-3 py-2 text-[12px] flex items-center gap-1.5 border cursor-pointer ${
               tab === t.id
                 ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                : 'bg-[#F6E8D4] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
+                : 'bg-[#FFFFFF] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
             }`}
           >
             {t.icon}
@@ -801,7 +801,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
                   className={`w-full p-3 border text-left transition-colors cursor-pointer ${
                     selectedKey === key
                       ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                      : 'bg-[#F6E8D4] text-[#1A1A1A] border-[#D8C1A3] hover:border-[#9E978B]'
+                      : 'bg-[#FFFFFF] text-[#1A1A1A] border-[#D8C1A3] hover:border-[#9E978B]'
                   }`}
                 >
                   <p className="text-[12.5px] font-medium">{info.label}</p>
@@ -836,7 +836,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
       {tab === 'fonts' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
           <div className="lg:col-span-5 space-y-4">
-            <form onSubmit={handleUploadFont} className="p-5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-3">
+            <form onSubmit={handleUploadFont} className="p-5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-3">
               <h3 className="font-serif text-xl text-[#1A1A1A]">Subir fuente personalizada</h3>
               <p className="text-[12px] text-[#4F4438]">
                 Soporta archivos validados <strong>WOFF, WOFF2, TTF y OTF</strong> (máx. 5 MB).
@@ -870,7 +870,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
               </button>
             </form>
 
-            <div className="p-5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-3">
+            <div className="p-5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-3">
               <h3 className="font-serif text-xl text-[#1A1A1A]">Agregar desde Google Fonts</h3>
               <div className="flex gap-2">
                 <select
@@ -898,7 +898,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
             {state.fonts.map((f) => (
               <div
                 key={f.id}
-                className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] flex items-center justify-between gap-4"
+                className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] flex items-center justify-between gap-4"
               >
                 <div>
                   <p className="text-lg text-[#1A1A1A]" style={{ fontFamily: `"${f.family}", sans-serif` }}>
@@ -952,7 +952,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
                 className={`w-full p-3 border text-left cursor-pointer ${
                   editingDoc?.key === doc.key
                     ? 'bg-[#0B4D5C] text-white border-[#0B4D5C]'
-                    : 'bg-[#F6E8D4] border-[#D8C1A3]'
+                    : 'bg-[#FFFFFF] border-[#D8C1A3]'
                 }`}
               >
                 <p className="text-[12.5px] font-medium truncate">{doc.title}</p>
@@ -963,7 +963,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
 
           {editingDoc && (
             <div className="lg:col-span-9 space-y-4">
-              <div className="p-5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-3">
+              <div className="p-5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-3">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-[12.5px]">
                   <input
                     value={editingDoc.title}
@@ -1073,7 +1073,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
       {/* 4. Typography Theme Presets */}
       {tab === 'themes' && (
         <div className="space-y-5">
-          <div className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] flex flex-wrap items-center gap-3 text-[12.5px]">
+          <div className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] flex flex-wrap items-center gap-3 text-[12.5px]">
             <label className="text-[#4F4438]">Alcance al aplicar:</label>
             <input
               value={targetSection}
@@ -1085,7 +1085,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {state.themes.map((th) => (
-              <div key={th.id} className="p-5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-3">
+              <div key={th.id} className="p-5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-3">
                 <div>
                   <h4
                     className="text-2xl"
@@ -1113,7 +1113,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
             ))}
           </div>
 
-          <form onSubmit={handleCreateTheme} className="p-5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-3">
+          <form onSubmit={handleCreateTheme} className="p-5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-3">
             <h3 className="font-serif text-xl text-[#1A1A1A]">Guardar configuración actual como tema</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <input
@@ -1171,7 +1171,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
                 onClick={() => setSelectedKey(key)}
                 className={`p-3 border transition-colors cursor-pointer ${
                   selectedKey === key
-                    ? 'border-[#0B4D5C] bg-[#EFE0C9]'
+                    ? 'border-[#0B4D5C] bg-[#FAF8F5]'
                     : 'border-dashed border-transparent hover:border-[#D8C1A3]'
                 }`}
               >
@@ -1267,7 +1267,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
               state.versions.map((v) => (
                 <div
                   key={v.id}
-                  className="p-3.5 bg-[#F6E8D4] border border-[#D8C1A3] flex items-center justify-between gap-3"
+                  className="p-3.5 bg-[#FFFFFF] border border-[#D8C1A3] flex items-center justify-between gap-3"
                 >
                   <div>
                     <p className="text-[13px] font-medium text-[#1A1A1A]">{v.label}</p>
@@ -1291,7 +1291,7 @@ export const TypographyStudio: React.FC<TypographyStudioProps> = ({
             <h3 className="text-[12px] font-mono uppercase tracking-[0.12em] text-[#4F4438]">
               Registro de cambios ({state.logs.length})
             </h3>
-            <div className="max-h-96 overflow-y-auto border border-[#D8C1A3] bg-[#F6E8D4] divide-y divide-[#D8C1A3]">
+            <div className="max-h-96 overflow-y-auto border border-[#D8C1A3] bg-[#FFFFFF] divide-y divide-[#D8C1A3]">
               {state.logs.map((lg) => (
                 <div key={lg.id} className="p-3 text-[12px]">
                   <p className="text-[#1A1A1A] font-medium">{lg.summary}</p>

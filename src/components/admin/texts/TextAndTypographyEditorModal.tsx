@@ -81,9 +81,9 @@ export const TextAndTypographyEditorModal: React.FC<TextAndTypographyEditorModal
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-[#1A1A1A]/65 backdrop-blur-[2px]">
-      <div className="w-full max-w-4xl max-h-[94vh] bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col overflow-hidden shadow-2xl">
+      <div className="w-full max-w-4xl max-h-[94vh] bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col overflow-hidden shadow-2xl">
         {/* Header */}
-        <div className="px-4 sm:px-6 py-4 border-b border-[#D8C1A3] flex items-start justify-between gap-4 bg-[#F6E8D4] shrink-0">
+        <div className="px-4 sm:px-6 py-4 border-b border-[#D8C1A3] flex items-start justify-between gap-4 bg-[#FFFFFF] shrink-0">
           <div className="min-w-0">
             <p className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">
               {entry.group} · Editar texto y tipografía
@@ -96,7 +96,7 @@ export const TextAndTypographyEditorModal: React.FC<TextAndTypographyEditorModal
             type="button"
             onClick={onClose}
             aria-label="Cerrar editor"
-            className="p-2 text-[#1A1A1A] hover:bg-[#E5D2B7] cursor-pointer shrink-0"
+            className="p-2 text-[#1A1A1A] hover:bg-[#F2ECE3] cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -468,7 +468,7 @@ export const TextAndTypographyEditorModal: React.FC<TextAndTypographyEditorModal
         </div>
 
         {/* Sticky Footer Actions */}
-        <div className="px-4 sm:px-6 py-4 border-t border-[#D8C1A3] bg-[#F6E8D4] flex flex-wrap items-center justify-between gap-3 shrink-0">
+        <div className="px-4 sm:px-6 py-4 border-t border-[#D8C1A3] bg-[#FFFFFF] flex flex-wrap items-center justify-between gap-3 shrink-0">
           <div className="flex flex-wrap gap-2">
             <button
               type="button"

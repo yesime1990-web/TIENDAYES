@@ -104,7 +104,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
   const activeCollection = collections.find((c) => c.id === selectedCollectionId);
 
   return (
-    <section id="catalogo" className="py-20 md:py-28 bg-[#F6E8D4] border-b border-[#D8C1A3]">
+    <section id="catalogo" className="py-20 md:py-28 bg-[#FFFFFF] border-b border-[#D8C1A3]">
       <div className="max-w-[1440px] mx-auto px-5 md:px-10">
         {/* Heading */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#D8C1A3]">
@@ -121,7 +121,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
 
           <div className="flex flex-wrap items-center gap-3">
             {/* Category segmented buttons */}
-            <div className="flex items-center gap-1 bg-[#EFE0C9] p-1">
+            <div className="flex items-center gap-1 bg-[#FAF8F5] p-1">
               {CATEGORIES.map((cat) => (
                 <button
                   key={cat.id}
@@ -156,7 +156,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
 
         {/* Expanded filter bar */}
         {showFilters && (
-          <div className="py-6 border-b border-[#D8C1A3] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-5 bg-[#EFE0C9] px-5 mt-4">
+          <div className="py-6 border-b border-[#D8C1A3] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-5 bg-[#FAF8F5] px-5 mt-4">
             <div>
               <label className="block text-[11px] tracking-[0.12em] uppercase text-[#4F4438] mb-2">
                 Colección
@@ -164,7 +164,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               <select
                 value={selectedCollectionId}
                 onChange={(e) => onChangeCollection(e.target.value)}
-                className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
               >
                 <option value="all">Todas las colecciones</option>
                 {collections.map((c) => (
@@ -182,7 +182,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               <select
                 value={subcategory}
                 onChange={(e) => setSubcategory(e.target.value)}
-                className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
               >
                 <option value="all">Todos los estilos</option>
                 {availableSubcategories.map((sub) => (
@@ -200,7 +200,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               <select
                 value={sizeFilter}
                 onChange={(e) => setSizeFilter(e.target.value)}
-                className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
               >
                 <option value="all">Todas las tallas</option>
                 {allSizes.map((s) => (
@@ -218,7 +218,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               <select
                 value={colorFilter}
                 onChange={(e) => setColorFilter(e.target.value)}
-                className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
               >
                 <option value="all">Todos los colores</option>
                 {allColors.map((c) => (
@@ -236,7 +236,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               <select
                 value={genderFilter}
                 onChange={(e) => setGenderFilter(e.target.value as 'all' | 'hombre' | 'mujer' | 'unisex')}
-                className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
               >
                 <option value="all">Todos</option>
                 <option value="mujer">Mujer</option>
@@ -267,7 +267,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as 'featured' | 'price_asc' | 'price_desc')}
-                className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
               >
                 <option value="featured">Destacados</option>
                 <option value="price_asc">Menor precio</option>
@@ -303,7 +303,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
 
         {/* Product Grid */}
         {filteredProducts.length === 0 ? (
-          <div className="py-20 text-center border border-[#D8C1A3] bg-[#EFE0C9]">
+          <div className="py-20 text-center border border-[#D8C1A3] bg-[#FAF8F5]">
             <p {...tAttr('catalog.emptyMessage')} className="font-serif text-2xl text-[#1A1A1A]">
               {tx('catalog.emptyMessage', 'No hay prendas con esta combinación de filtros.')}
             </p>
@@ -328,12 +328,12 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
               return (
                 <article
                   key={product.id}
-                  className="group flex flex-col justify-between bg-[#F6E8D4]"
+                  className="group flex flex-col justify-between bg-[#FFFFFF]"
                 >
                   <div>
                     <div
                       onClick={() => onSelectProduct(product)}
-                      className="relative aspect-[4/5] bg-[#EFE0C9] border border-[#D8C1A3] overflow-hidden cursor-pointer transition-transform duration-300 group-hover:-translate-y-0.5"
+                      className="relative aspect-[4/5] bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden cursor-pointer transition-transform duration-300 group-hover:-translate-y-0.5"
                     >
                       <GarmentVisual
                         silhouette={product.silhouette}
@@ -346,14 +346,14 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
                       />
 
                       {product.isLimited && tx('catalog.limitedBadge', 'Edición limitada') && (
-                        <span {...tAttr('catalog.limitedBadge')} className="absolute top-4 left-4 text-[10px] font-mono tracking-[0.16em] uppercase text-[#1A1A1A] bg-[#F6E8D4]/90 px-2.5 py-1 border border-[#D8C1A3]">
+                        <span {...tAttr('catalog.limitedBadge')} className="absolute top-4 left-4 text-[10px] font-mono tracking-[0.16em] uppercase text-[#1A1A1A] bg-[#FFFFFF]/90 px-2.5 py-1 border border-[#D8C1A3]">
                           {tx('catalog.limitedBadge', 'Edición limitada')}
                         </span>
                       )}
 
                       {/* Subtle bottom action rail on hover */}
                       <div
-                        className="absolute inset-x-0 bottom-0 p-3 bg-[#F6E8D4]/95 border-t border-[#D8C1A3] flex items-center gap-2 translate-y-full group-hover:translate-y-0 transition-transform duration-200"
+                        className="absolute inset-x-0 bottom-0 p-3 bg-[#FFFFFF]/95 border-t border-[#D8C1A3] flex items-center gap-2 translate-y-full group-hover:translate-y-0 transition-transform duration-200"
                         onClick={(e) => e.stopPropagation()}
                       >
                         <button
@@ -368,7 +368,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
                           type="button"
                           onClick={() => onTryOnProduct(product)}
                           title="Probar en probador virtual"
-                          className="px-3 py-2.5 border border-[#0B4D5C] text-[#1A1A1A] hover:bg-[#E5D2B7] transition-colors cursor-pointer"
+                          className="px-3 py-2.5 border border-[#0B4D5C] text-[#1A1A1A] hover:bg-[#F2ECE3] transition-colors cursor-pointer"
                         >
                           <Sparkles className="w-3.5 h-3.5" strokeWidth={1.6} />
                         </button>

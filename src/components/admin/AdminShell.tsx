@@ -214,7 +214,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
 
   if (statusLoading) {
     return (
-      <div className="min-h-screen bg-[#EFE0C9] flex items-center justify-center">
+      <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center">
         <p className="font-mono text-[12px] tracking-[0.14em] uppercase text-[#4F4438]">
           Cargando YES Administrator...
         </p>
@@ -225,8 +225,8 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
   if (!authenticated) {
     const isClaimFlow = !envPasscodeConfigured && !claimed && authView === 'login';
     return (
-      <div className="min-h-screen bg-[#EFE0C9] flex flex-col justify-center items-center px-5 py-12">
-        <div className="w-full max-w-md bg-[#F6E8D4] border border-[#D8C1A3] p-8 md:p-10">
+      <div className="min-h-screen bg-[#FAF8F5] flex flex-col justify-center items-center px-5 py-12">
+        <div className="w-full max-w-md bg-[#FFFFFF] border border-[#D8C1A3] p-8 md:p-10">
           <button
             type="button"
             onClick={onExit}
@@ -271,7 +271,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
               value={authUsername}
               onChange={(e) => setAuthUsername(e.target.value)}
               placeholder={isClaimFlow ? 'Usuario principal' : 'Usuario o correo'}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
             />
             {isClaimFlow && (
               <input
@@ -280,7 +280,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
                 value={authEmail}
                 onChange={(e) => setAuthEmail(e.target.value)}
                 placeholder="Correo del propietario"
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
               />
             )}
             {authView !== 'reset' && (
@@ -292,7 +292,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
                 value={authPassword}
                 onChange={(e) => setAuthPassword(e.target.value)}
                 placeholder={isClaimFlow ? 'Contraseña segura (mín. 8 caracteres)' : 'Contraseña'}
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
               />
             )}
 
@@ -302,7 +302,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
               </p>
             )}
             {authMessage && (
-              <p className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-[12px] text-[#1A1A1A]">
+              <p className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-[12px] text-[#1A1A1A]">
                 {authMessage}
               </p>
             )}
@@ -359,7 +359,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
   })).filter((g) => g.items.length > 0);
 
   return (
-    <div className="min-h-screen bg-[#EFE0C9] flex flex-col lg:flex-row">
+    <div className="min-h-screen bg-[#FAF8F5] flex flex-col lg:flex-row">
       {/* Mobile Header */}
       <div className="lg:hidden bg-[#0B4D5C] text-[#F6E8D4] px-4 py-3 flex items-center justify-between">
         <span className="font-mono text-[11px] tracking-[0.14em] uppercase">YES Administrator</span>
@@ -399,7 +399,7 @@ export const AdminShell: React.FC<AdminShellProps> = ({ onExit, onDataChanged })
                     }}
                     className={`w-full px-3 py-2 text-[12.5px] flex items-center gap-2.5 text-left transition-colors cursor-pointer ${
                       tab === item.id
-                        ? 'bg-[#F6E8D4] text-[#1A1A1A] font-medium'
+                        ? 'bg-[#FFFFFF] text-[#1A1A1A] font-medium'
                         : 'text-[#F6E8D4]/85 hover:bg-[#083A45] hover:text-[#F6E8D4]'
                     }`}
                   >

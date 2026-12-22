@@ -66,7 +66,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
 
   if (!garment) {
     return (
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-8 text-[13px] text-[#4F4438]">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-8 text-[13px] text-[#4F4438]">
         Primero crea al menos una prenda en "Mis prendas" para gestionar sus asociaciones manuales.
       </div>
     );
@@ -181,7 +181,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
 
   return (
     <div className="space-y-6">
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 flex flex-wrap items-end justify-between gap-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 flex flex-wrap items-end justify-between gap-4">
         <label className="text-[12.5px] space-y-1 min-w-[260px]">
           <span className="text-[#4F4438] font-mono uppercase text-[10.5px] tracking-[0.12em]">
             Seleccionar prenda para configurar
@@ -189,7 +189,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
           <select
             value={garment.id}
             onChange={(e) => setSelectedGarmentId(e.target.value)}
-            className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2.5 text-[13px]"
+            className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2.5 text-[13px]"
           >
             {state.draft.garments.map((g) => (
               <option key={g.id} value={g.id}>
@@ -210,7 +210,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
       </div>
 
       {/* Manual Models */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div>
             <h3 className="font-serif text-xl text-[#1A1A1A]">
@@ -232,10 +232,10 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
               <label
                 key={m.id}
                 className={`border p-2 cursor-pointer transition-colors ${
-                  checked ? 'border-[#0B4D5C] bg-[#EFE0C9]' : 'border-[#D8C1A3] opacity-75'
+                  checked ? 'border-[#0B4D5C] bg-[#FAF8F5]' : 'border-[#D8C1A3] opacity-75'
                 }`}
               >
-                <div className="aspect-[3/4] overflow-hidden mb-2 bg-[#E5D2B7]">
+                <div className="aspect-[3/4] overflow-hidden mb-2 bg-[#F2ECE3]">
                   <img src={m.imageUrl} alt={m.name} className="w-full h-full object-cover object-top" />
                 </div>
                 <div className="flex items-center gap-2 text-[12px]">
@@ -249,7 +249,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
       </div>
 
       {/* Manual Colors + Per-color Sizes + Real Reference Photos */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div>
           <h3 className="font-serif text-xl text-[#1A1A1A]">
             Colores, tallas y fotos de referencia ({colorConfigs.length})
@@ -263,7 +263,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
           {state.draft.colors.map((color) => {
             const cfg = colorConfigs.find((c) => c.colorId === color.id);
             return (
-              <div key={color.id} className={`border p-4 space-y-3 ${cfg ? 'border-[#0B4D5C] bg-[#EFE0C9]' : 'border-[#D8C1A3]'}`}>
+              <div key={color.id} className={`border p-4 space-y-3 ${cfg ? 'border-[#0B4D5C] bg-[#FAF8F5]' : 'border-[#D8C1A3]'}`}>
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <label className="flex items-center gap-3 cursor-pointer">
                     <input type="checkbox" checked={Boolean(cfg)} onChange={() => toggleColor(color.id)} />
@@ -314,7 +314,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                                 type="button"
                                 onClick={() => toggleColorSize(color.id, s)}
                                 className={`px-2.5 py-1 border font-mono text-[11px] cursor-pointer ${
-                                  on ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] border-[#D8C1A3]'
+                                  on ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] border-[#D8C1A3]'
                                 }`}
                               >
                                 {s}
@@ -325,13 +325,13 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                       </div>
 
                       {/* Exact Front Photo for this Color */}
-                      <div className="space-y-2 bg-[#F6E8D4] border border-[#D8C1A3] p-3">
+                      <div className="space-y-2 bg-[#FFFFFF] border border-[#D8C1A3] p-3">
                         <span className="text-[#1A1A1A] font-medium flex items-center gap-1.5 text-[11.5px]">
                           <Upload className="w-3.5 h-3.5" /> Foto frontal exacta ({color.name})
                         </span>
                         {!cfg.clearReferenceImage && (cfg.referenceImageDataUrl || cfg.referenceImageUrl) ? (
                           <div className="flex items-start gap-2.5">
-                            <div className="w-16 h-20 bg-[#E5D2B7] border border-[#D8C1A3] overflow-hidden shrink-0">
+                            <div className="w-16 h-20 bg-[#F2ECE3] border border-[#D8C1A3] overflow-hidden shrink-0">
                               <img
                                 src={cfg.referenceImageDataUrl || cfg.referenceImageUrl}
                                 alt={`Frente ${color.name}`}
@@ -389,13 +389,13 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                       </div>
 
                       {/* Exact Back Photo for this Color */}
-                      <div className="space-y-2 bg-[#F6E8D4] border border-[#D8C1A3] p-3">
+                      <div className="space-y-2 bg-[#FFFFFF] border border-[#D8C1A3] p-3">
                         <span className="text-[#1A1A1A] font-medium flex items-center gap-1.5 text-[11.5px]">
                           <Upload className="w-3.5 h-3.5" /> Foto posterior exacta ({color.name})
                         </span>
                         {!cfg.clearBackReferenceImage && (cfg.backReferenceImageDataUrl || cfg.backReferenceImageUrl) ? (
                           <div className="flex items-start gap-2.5">
-                            <div className="w-16 h-20 bg-[#E5D2B7] border border-[#D8C1A3] overflow-hidden shrink-0">
+                            <div className="w-16 h-20 bg-[#F2ECE3] border border-[#D8C1A3] overflow-hidden shrink-0">
                               <img
                                 src={cfg.backReferenceImageDataUrl || cfg.backReferenceImageUrl}
                                 alt={`Espalda ${color.name}`}
@@ -469,7 +469,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                               const frontSrc = mp?.clearFrontImage ? '' : mp?.frontImageDataUrl || mp?.frontImageUrl || '';
                               const backSrc = mp?.clearBackImage ? '' : mp?.backImageDataUrl || mp?.backImageUrl || '';
                               return (
-                                <div key={m.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-3 space-y-2">
+                                <div key={m.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-3 space-y-2">
                                   <div className="flex items-center justify-between gap-2">
                                     <div className="flex items-center gap-2 min-w-0">
                                       <img
@@ -493,7 +493,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
 
                                   <div className="grid grid-cols-2 gap-2 text-[10.5px]">
                                     <div className="space-y-1">
-                                      <div className="aspect-[3/4] bg-[#E5D2B7] border border-[#D8C1A3] overflow-hidden flex items-center justify-center text-[#8C877E] text-center p-1">
+                                      <div className="aspect-[3/4] bg-[#F2ECE3] border border-[#D8C1A3] overflow-hidden flex items-center justify-center text-[#8C877E] text-center p-1">
                                         {frontSrc ? (
                                           <img src={frontSrc} alt={`Frente ${m.name} ${color.name}`} className="w-full h-full object-cover object-top" />
                                         ) : (
@@ -537,7 +537,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                                     </div>
 
                                     <div className="space-y-1">
-                                      <div className="aspect-[3/4] bg-[#E5D2B7] border border-[#D8C1A3] overflow-hidden flex items-center justify-center text-[#8C877E] text-center p-1">
+                                      <div className="aspect-[3/4] bg-[#F2ECE3] border border-[#D8C1A3] overflow-hidden flex items-center justify-center text-[#8C877E] text-center p-1">
                                         {backSrc ? (
                                           <img src={backSrc} alt={`Espalda ${m.name} ${color.name}`} className="w-full h-full object-cover object-top" />
                                         ) : (
@@ -609,7 +609,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                             onChange={(e) =>
                               updateColorPlacement(color.id, { location: e.target.value as FittingPrintLocation })
                             }
-                            className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1.5 text-[11.5px]"
+                            className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1.5 text-[11.5px]"
                           >
                             <option value="pecho">Pecho</option>
                             <option value="frontal_grande">Frontal grande</option>
@@ -625,7 +625,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                             onChange={(e) =>
                               updateColorPlacement(color.id, { align: e.target.value as FittingPrintAlign })
                             }
-                            className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1.5 text-[11.5px]"
+                            className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1.5 text-[11.5px]"
                           >
                             <option value="left">Izquierda</option>
                             <option value="center">Centro</option>
@@ -645,7 +645,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                             onChange={(e) =>
                               updateColorPlacement(color.id, { scale: Number(e.target.value) || 1 })
                             }
-                            className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
+                            className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
                           />
                         </label>
                         <label className="space-y-1">
@@ -659,7 +659,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                             onChange={(e) =>
                               updateColorPlacement(color.id, { offsetX: Number(e.target.value) || 0 })
                             }
-                            className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
+                            className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
                           />
                         </label>
                         <label className="space-y-1">
@@ -673,7 +673,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                             onChange={(e) =>
                               updateColorPlacement(color.id, { offsetY: Number(e.target.value) || 0 })
                             }
-                            className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
+                            className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
                           />
                         </label>
                         <label className="space-y-1">
@@ -687,7 +687,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                             onChange={(e) =>
                               updateColorPlacement(color.id, { rotation: Number(e.target.value) || 0 })
                             }
-                            className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
+                            className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11.5px]"
                           />
                         </label>
                       </div>
@@ -730,7 +730,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
             : previewColorCfg?.referenceImageDataUrl || previewColorCfg?.referenceImageUrl || '';
 
         return (
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <h3 className="font-serif text-xl text-[#1A1A1A]">
@@ -744,7 +744,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                 <select
                   value={previewModel?.id || ''}
                   onChange={(e) => setPreviewModelId(e.target.value)}
-                  className="bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-1.5"
+                  className="bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-1.5"
                 >
                   {state.models
                     .filter((m) => allowedModelIds.includes(m.id))
@@ -759,7 +759,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                     type="button"
                     onClick={() => setPreviewSide('front')}
                     className={`px-3 py-1.5 cursor-pointer ${
-                      previewSide === 'front' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#F6E8D4]'
+                      previewSide === 'front' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#FFFFFF]'
                     }`}
                   >
                     Frente
@@ -768,7 +768,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                     type="button"
                     onClick={() => setPreviewSide('back')}
                     className={`px-3 py-1.5 cursor-pointer ${
-                      previewSide === 'back' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#F6E8D4]'
+                      previewSide === 'back' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#FFFFFF]'
                     }`}
                   >
                     Espalda
@@ -789,7 +789,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                       type="button"
                       onClick={() => setPreviewColorId(col.id)}
                       className={`inline-flex items-center gap-2 px-3 py-1.5 border text-[12px] cursor-pointer ${
-                        active ? 'border-[#0B4D5C] bg-[#0B4D5C] text-[#F6E8D4]' : 'border-[#D8C1A3] bg-[#EFE0C9]'
+                        active ? 'border-[#0B4D5C] bg-[#0B4D5C] text-[#F6E8D4]' : 'border-[#D8C1A3] bg-[#FAF8F5]'
                       }`}
                     >
                       <span
@@ -808,7 +808,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                 <p className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#4F4438]">
                   En modelo: {previewModel?.name || 'Sin modelo'} · {previewColor?.name || 'Sin color'} ({previewSide === 'front' ? 'Frente' : 'Espalda'})
                 </p>
-                <div className="aspect-[3/4] max-w-[300px] bg-[#E5D2B7] border border-[#D8C1A3] overflow-hidden relative flex items-center justify-center">
+                <div className="aspect-[3/4] max-w-[300px] bg-[#F2ECE3] border border-[#D8C1A3] overflow-hidden relative flex items-center justify-center">
                   {modelColorSrc ? (
                     <img src={modelColorSrc} alt="Foto exacta modelo y color" className="w-full h-full object-cover object-top" />
                   ) : previewModel ? (
@@ -830,7 +830,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
                 <p className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#4F4438]">
                   Fotografía real de la prenda ({previewColor?.name || 'Sin color'})
                 </p>
-                <div className="aspect-[3/4] max-w-[300px] bg-[#F6E8D4] border border-[#D8C1A3] overflow-hidden flex items-center justify-center p-3">
+                <div className="aspect-[3/4] max-w-[300px] bg-[#FFFFFF] border border-[#D8C1A3] overflow-hidden flex items-center justify-center p-3">
                   {garmentColorSrc ? (
                     <img src={garmentColorSrc} alt="Foto real de la prenda por color" className="w-full h-full object-contain" />
                   ) : (
@@ -846,7 +846,7 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
       })()}
 
       {/* Manual Designs */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div>
             <h3 className="font-serif text-xl text-[#1A1A1A]">
@@ -868,10 +868,10 @@ export const FittingAssociationsTab: React.FC<ConfigProps> = ({ state, onRefresh
               <label
                 key={d.id}
                 className={`border p-2.5 cursor-pointer space-y-2 ${
-                  checked ? 'border-[#0B4D5C] bg-[#EFE0C9]' : 'border-[#D8C1A3] opacity-75'
+                  checked ? 'border-[#0B4D5C] bg-[#FAF8F5]' : 'border-[#D8C1A3] opacity-75'
                 }`}
               >
-                <div className="aspect-square bg-[#F6E8D4] p-1">
+                <div className="aspect-square bg-[#FFFFFF] p-1">
                   <AuthorArtworkSvg artworkKey={d.artworkKey} previewImageUrl={d.previewImageUrl} className="w-full h-full" />
                 </div>
                 <div className="flex items-center gap-1.5 text-[11px]">
@@ -935,7 +935,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
   };
 
   return (
-    <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-6 text-[12.5px]">
+    <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-6 text-[12.5px]">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#D8C1A3] pb-4">
         <div>
           <h2 className="font-serif text-2xl text-[#1A1A1A]">Apariencia del probador</h2>
@@ -949,15 +949,15 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <label className="space-y-1">
           <span className="text-[#4F4438]">Título</span>
-          <input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+          <input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
         </label>
         <label className="space-y-1">
           <span className="text-[#4F4438]">Subtítulo</span>
-          <input value={form.subtitle} onChange={(e) => setForm({ ...form, subtitle: e.target.value })} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+          <input value={form.subtitle} onChange={(e) => setForm({ ...form, subtitle: e.target.value })} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
         </label>
         <label className="md:col-span-2 space-y-1">
           <span className="text-[#4F4438]">Texto de bienvenida</span>
-          <textarea rows={2} value={form.welcomeText} onChange={(e) => setForm({ ...form, welcomeText: e.target.value })} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2" />
+          <textarea rows={2} value={form.welcomeText} onChange={(e) => setForm({ ...form, welcomeText: e.target.value })} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2" />
         </label>
         <label className="md:col-span-2 space-y-1">
           <span className="text-[#4F4438]">Imagen de portada del probador</span>
@@ -980,7 +980,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
             <span className="text-[#4F4438]">{label}</span>
             <div className="flex items-center gap-1.5">
               <input type="color" value={form[k]} onChange={(e) => setForm({ ...form, [k]: e.target.value })} className="w-8 h-8 border border-[#D8C1A3] cursor-pointer" />
-              <input value={form[k]} onChange={(e) => setForm({ ...form, [k]: e.target.value })} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11px]" />
+              <input value={form[k]} onChange={(e) => setForm({ ...form, [k]: e.target.value })} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2 py-1.5 font-mono text-[11px]" />
             </div>
           </label>
         ))}
@@ -989,7 +989,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <label className="space-y-1">
           <span className="text-[#4F4438]">Tipografía de títulos</span>
-          <select value={form.headingFont} onChange={(e) => setForm({ ...form, headingFont: e.target.value })} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2">
+          <select value={form.headingFont} onChange={(e) => setForm({ ...form, headingFont: e.target.value })} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2">
             {Array.from(
               new Set([
                 'Cormorant Garamond',
@@ -1005,7 +1005,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
         </label>
         <label className="space-y-1">
           <span className="text-[#4F4438]">Tipografía de cuerpo</span>
-          <select value={form.bodyFont} onChange={(e) => setForm({ ...form, bodyFont: e.target.value })} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2">
+          <select value={form.bodyFont} onChange={(e) => setForm({ ...form, bodyFont: e.target.value })} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2">
             {Array.from(
               new Set([
                 'Manrope',
@@ -1021,7 +1021,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
         </label>
         <label className="space-y-1">
           <span className="text-[#4F4438]">Estilo de botones</span>
-          <select value={form.buttonStyle} onChange={(e) => setForm({ ...form, buttonStyle: e.target.value as FittingAppearanceConfig['buttonStyle'] })} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2">
+          <select value={form.buttonStyle} onChange={(e) => setForm({ ...form, buttonStyle: e.target.value as FittingAppearanceConfig['buttonStyle'] })} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2">
             <option value="sharp">Editorial recto</option>
             <option value="soft">Suave</option>
             <option value="rounded">Redondeado</option>
@@ -1033,7 +1033,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
         <p className="text-[#4F4438] font-medium">Categorías visibles en el probador</p>
         <div className="flex flex-wrap gap-2">
           {state.draft.garmentCategories.map((cat) => (
-            <label key={cat} className="flex items-center gap-1.5 px-3 py-1.5 bg-[#EFE0C9] border border-[#D8C1A3] cursor-pointer text-[11.5px]">
+            <label key={cat} className="flex items-center gap-1.5 px-3 py-1.5 bg-[#FAF8F5] border border-[#D8C1A3] cursor-pointer text-[11.5px]">
               <input type="checkbox" checked={form.visibleCategories.includes(cat)} onChange={() => toggleCat(cat)} />
               {cat}
             </label>
@@ -1046,7 +1046,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
           <p className="text-[#4F4438] font-medium">Diseños destacados</p>
           <div className="flex flex-wrap gap-2">
             {state.designs.map((d) => (
-              <label key={d.id} className="flex items-center gap-1.5 px-2.5 py-1 bg-[#EFE0C9] border border-[#D8C1A3] text-[11.5px] cursor-pointer">
+              <label key={d.id} className="flex items-center gap-1.5 px-2.5 py-1 bg-[#FAF8F5] border border-[#D8C1A3] text-[11.5px] cursor-pointer">
                 <input type="checkbox" checked={form.featuredDesignIds.includes(d.id)} onChange={() => toggleFeatured('featuredDesignIds', d.id)} />
                 {d.title}
               </label>
@@ -1057,7 +1057,7 @@ export const FittingAppearanceTab: React.FC<ConfigProps> = ({ state, onRefresh, 
           <p className="text-[#4F4438] font-medium">Colores destacados</p>
           <div className="flex flex-wrap gap-2">
             {state.draft.colors.map((c) => (
-              <label key={c.id} className="flex items-center gap-1.5 px-2.5 py-1 bg-[#EFE0C9] border border-[#D8C1A3] text-[11.5px] cursor-pointer">
+              <label key={c.id} className="flex items-center gap-1.5 px-2.5 py-1 bg-[#FAF8F5] border border-[#D8C1A3] text-[11.5px] cursor-pointer">
                 <input type="checkbox" checked={form.featuredColorIds.includes(c.id)} onChange={() => toggleFeatured('featuredColorIds', c.id)} />
                 <span className="w-3 h-3 rounded-full border border-[#D8C1A3]" style={{ backgroundColor: c.hex }} />
                 {c.name}
@@ -1099,7 +1099,7 @@ export const FittingPreviewTab: React.FC<{ state: FittingManagerState }> = ({ st
   };
 
   return (
-    <div className="border border-[#0B4D5C] bg-[#F6E8D4] overflow-hidden">
+    <div className="border border-[#0B4D5C] bg-[#FFFFFF] overflow-hidden">
       <VirtualTryOnSection
         fittingCatalog={state.draftCatalog}
         products={[]}
@@ -1160,7 +1160,7 @@ export const FittingAiConfigTab: React.FC<ConfigProps> = ({ state, onRefresh, on
   return (
     <div className="space-y-6">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
           <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Controles generales</p>
           <label className="flex items-center gap-2.5 text-[13.5px] cursor-pointer">
             <input type="checkbox" checked={enabled} onChange={(e) => setEnabled(e.target.checked)} />
@@ -1169,20 +1169,20 @@ export const FittingAiConfigTab: React.FC<ConfigProps> = ({ state, onRefresh, on
           <div className="grid grid-cols-2 gap-4">
             <label className="text-[12px] space-y-1">
               <span className="text-[#4F4438]">Límite generaciones / hora</span>
-              <input type="number" min={1} max={200} value={maxPerHour} onChange={(e) => setMaxPerHour(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
+              <input type="number" min={1} max={200} value={maxPerHour} onChange={(e) => setMaxPerHour(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
             </label>
             <label className="text-[12px] space-y-1">
               <span className="text-[#4F4438]">Retención fotos (horas)</span>
-              <input type="number" min={1} max={720} value={retentionHours} onChange={(e) => setRetentionHours(Number(e.target.value))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
+              <input type="number" min={1} max={720} value={retentionHours} onChange={(e) => setRetentionHours(Number(e.target.value))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[13px]" />
             </label>
           </div>
-          <textarea value={policyNote} onChange={(e) => setPolicyNote(e.target.value)} rows={3} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[12.5px]" />
+          <textarea value={policyNote} onChange={(e) => setPolicyNote(e.target.value)} rows={3} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[12.5px]" />
           <button type="button" onClick={handleSave} className="px-5 py-2.5 bg-[#0B4D5C] text-[#F6E8D4] text-[12px] uppercase tracking-[0.12em] cursor-pointer">
             Guardar políticas
           </button>
         </div>
 
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
           <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Estado del motor IA y bóveda</p>
           <div className="space-y-2 text-[13px]">
             <div className="flex justify-between">
@@ -1209,18 +1209,18 @@ export const FittingAiConfigTab: React.FC<ConfigProps> = ({ state, onRefresh, on
               Vaciar bóveda
             </button>
           </div>
-          {testMsg && <p className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-[12.5px]">{testMsg}</p>}
+          {testMsg && <p className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-[12.5px]">{testMsg}</p>}
         </div>
       </div>
 
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6">
         <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#4F4438] mb-3">Registro reciente de sesiones IA</p>
         {state.sessions.length === 0 ? (
           <p className="text-[13px] text-[#4F4438]">Sin sesiones registradas actualmente.</p>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-[12.5px]">
-              <thead className="bg-[#E5D2B7] text-left text-[10.5px] uppercase text-[#4F4438]">
+              <thead className="bg-[#F2ECE3] text-left text-[10.5px] uppercase text-[#4F4438]">
                 <tr>
                   <th className="p-2.5">Fecha</th>
                   <th className="p-2.5">Prenda</th>
@@ -1251,14 +1251,14 @@ export const FittingAiConfigTab: React.FC<ConfigProps> = ({ state, onRefresh, on
 // --- SUBMENU 10: HISTORIAL DE CAMBIOS ---
 export const FittingHistoryTab: React.FC<{ state: FittingManagerState }> = ({ state }) => {
   return (
-    <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+    <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
       <h2 className="font-serif text-2xl text-[#1A1A1A]">Historial de cambios del probador</h2>
       {state.fittingLogs.length === 0 ? (
         <p className="text-[13px] text-[#4F4438]">Sin movimientos registrados todavía.</p>
       ) : (
         <div className="overflow-x-auto">
           <table className="w-full text-[12.5px]">
-            <thead className="bg-[#E5D2B7] text-left text-[10.5px] uppercase text-[#4F4438]">
+            <thead className="bg-[#F2ECE3] text-left text-[10.5px] uppercase text-[#4F4438]">
               <tr>
                 <th className="p-3">Fecha</th>
                 <th className="p-3">Sección</th>

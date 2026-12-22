@@ -65,19 +65,19 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-0 md:p-6">
       <div className="fixed inset-0 bg-[#1A1A1A]/60 backdrop-blur-[2px]" onClick={onClose} />
-      <div className="relative z-10 w-full max-w-[1160px] h-full md:h-auto md:max-h-[92vh] bg-[#F6E8D4] overflow-y-auto border border-[#D8C1A3]">
+      <div className="relative z-10 w-full max-w-[1160px] h-full md:h-auto md:max-h-[92vh] bg-[#FFFFFF] overflow-y-auto border border-[#D8C1A3]">
         <button
           type="button"
           onClick={onClose}
           aria-label="Cerrar ficha de producto"
-          className="sticky top-4 float-right mr-4 z-20 p-2.5 bg-[#F6E8D4]/90 border border-[#D8C1A3] text-[#1A1A1A] hover:bg-[#E5D2B7] cursor-pointer"
+          className="sticky top-4 float-right mr-4 z-20 p-2.5 bg-[#FFFFFF]/90 border border-[#D8C1A3] text-[#1A1A1A] hover:bg-[#F2ECE3] cursor-pointer"
         >
           <X className="w-4 h-4" strokeWidth={1.6} />
         </button>
 
         <div className="grid grid-cols-1 lg:grid-cols-12">
           {/* Left Gallery */}
-          <div className="lg:col-span-6 bg-[#EFE0C9] p-6 md:p-10 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#D8C1A3]">
+          <div className="lg:col-span-6 bg-[#FAF8F5] p-6 md:p-10 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#D8C1A3]">
             <div className="aspect-[4/5] w-full flex items-center justify-center relative">
               <GarmentVisual
                 silhouette={product.silhouette}
@@ -192,7 +192,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                       key={d.id}
                       type="button"
                       onClick={() => setSelectedDesignId(d.id)}
-                      className={`w-16 h-20 p-1.5 bg-[#EFE0C9] border transition-colors cursor-pointer ${
+                      className={`w-16 h-20 p-1.5 bg-[#FAF8F5] border transition-colors cursor-pointer ${
                         activeDesign?.id === d.id
                           ? 'border-[#0B4D5C]'
                           : 'border-[#D8C1A3] hover:border-[#C4512E]'
@@ -242,7 +242,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
               </div>
 
               {showSizeGuide && (
-                <div className="mt-4 p-4 bg-[#EFE0C9] border border-[#D8C1A3]">
+                <div className="mt-4 p-4 bg-[#FAF8F5] border border-[#D8C1A3]">
                   <table className="w-full text-[12px] font-mono tabular-nums">
                     <thead>
                       <tr className="text-left text-[#4F4438] border-b border-[#D8C1A3]">
@@ -279,7 +279,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                   type="button"
                   onClick={() => setQuantity((q) => Math.max(1, q - 1))}
                   aria-label="Disminuir cantidad"
-                  className="px-3.5 h-full text-[#1A1A1A] hover:bg-[#EFE0C9] cursor-pointer"
+                  className="px-3.5 h-full text-[#1A1A1A] hover:bg-[#FAF8F5] cursor-pointer"
                 >
                   <Minus className="w-3.5 h-3.5" />
                 </button>
@@ -288,7 +288,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                   type="button"
                   onClick={() => setQuantity((q) => Math.min(product.stock || 1, q + 1))}
                   aria-label="Aumentar cantidad"
-                  className="px-3.5 h-full text-[#1A1A1A] hover:bg-[#EFE0C9] cursor-pointer"
+                  className="px-3.5 h-full text-[#1A1A1A] hover:bg-[#FAF8F5] cursor-pointer"
                 >
                   <Plus className="w-3.5 h-3.5" />
                 </button>
@@ -314,7 +314,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                   onClose();
                   onOpenTryOn(product, activeDesign, activeColor);
                 }}
-                className="py-3 border border-[#0B4D5C] text-[12px] tracking-[0.08em] uppercase text-[#1A1A1A] hover:bg-[#EFE0C9] transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                className="py-3 border border-[#0B4D5C] text-[12px] tracking-[0.08em] uppercase text-[#1A1A1A] hover:bg-[#FAF8F5] transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Sparkles className="w-3.5 h-3.5" strokeWidth={1.6} />
                 Probar en probador

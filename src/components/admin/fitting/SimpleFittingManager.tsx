@@ -165,8 +165,8 @@ const SimplePhotoPicker: React.FC<PhotoPickerProps> = ({
         }}
       />
       {previewUrl ? (
-        <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 p-3 bg-[#EFE0C9] border border-[#D8C1A3]">
-          <div className="w-28 h-32 bg-[#F6E8D4] border border-[#D8C1A3] overflow-hidden shrink-0 flex items-center justify-center p-1">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 p-3 bg-[#FAF8F5] border border-[#D8C1A3]">
+          <div className="w-28 h-32 bg-[#FFFFFF] border border-[#D8C1A3] overflow-hidden shrink-0 flex items-center justify-center p-1">
             <img src={previewUrl} alt="Vista previa" className="w-full h-full object-contain" />
           </div>
           <div className="space-y-2">
@@ -177,7 +177,7 @@ const SimplePhotoPicker: React.FC<PhotoPickerProps> = ({
               <button
                 type="button"
                 onClick={() => inputRef.current?.click()}
-                className="px-3.5 py-2 bg-[#F6E8D4] border border-[#0B4D5C] text-[12px] flex items-center gap-1.5 cursor-pointer"
+                className="px-3.5 py-2 bg-[#FFFFFF] border border-[#0B4D5C] text-[12px] flex items-center gap-1.5 cursor-pointer"
               >
                 <Camera className="w-3.5 h-3.5" />
                 Cambiar foto
@@ -198,7 +198,7 @@ const SimplePhotoPicker: React.FC<PhotoPickerProps> = ({
         <button
           type="button"
           onClick={() => inputRef.current?.click()}
-          className="w-full py-8 px-4 border-2 border-dashed border-[#D8C1A3] bg-[#EFE0C9] hover:border-[#0B4D5C] transition-colors flex flex-col items-center justify-center gap-2 text-center cursor-pointer"
+          className="w-full py-8 px-4 border-2 border-dashed border-[#D8C1A3] bg-[#FAF8F5] hover:border-[#0B4D5C] transition-colors flex flex-col items-center justify-center gap-2 text-center cursor-pointer"
         >
           <Upload className="w-6 h-6 text-[#4F4438]" />
           <span className="text-[13px] font-medium text-[#1A1A1A]">Subir fotografía</span>
@@ -683,7 +683,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
               className={`p-4 border text-left transition-colors cursor-pointer flex flex-col justify-between gap-2 ${
                 active
                   ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                  : 'bg-[#F6E8D4] text-[#1A1A1A] border-[#D8C1A3] hover:border-[#0B4D5C]'
+                  : 'bg-[#FFFFFF] text-[#1A1A1A] border-[#D8C1A3] hover:border-[#0B4D5C]'
               }`}
             >
               <div className="flex items-center gap-2">
@@ -701,7 +701,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
       {/* Delete Confirmation Modal */}
       {confirmState && (
         <div className="fixed inset-0 z-50 bg-[#1A1A1A]/55 flex items-center justify-center p-4">
-          <div className="bg-[#F6E8D4] border border-[#0B4D5C] max-w-md w-full p-6 space-y-4">
+          <div className="bg-[#FFFFFF] border border-[#0B4D5C] max-w-md w-full p-6 space-y-4">
             <h3 className="font-serif text-2xl text-[#1A1A1A]">{confirmState.title}</h3>
             <p className="text-[13px] text-[#4F4438] leading-relaxed">{confirmState.description}</p>
             <div className="flex flex-col sm:flex-row gap-2.5 pt-2">
@@ -724,7 +724,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                 type="button"
                 disabled={busy}
                 onClick={() => setConfirmState(null)}
-                className="flex-1 py-2.5 px-4 border border-[#D8C1A3] bg-[#F6E8D4] text-[#1A1A1A] text-[12px] uppercase tracking-[0.08em] cursor-pointer"
+                className="flex-1 py-2.5 px-4 border border-[#D8C1A3] bg-[#FFFFFF] text-[#1A1A1A] text-[12px] uppercase tracking-[0.08em] cursor-pointer"
               >
                 Cancelar
               </button>
@@ -754,7 +754,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
           </div>
 
           {showProductForm && (
-            <form onSubmit={handleSaveProduct} className="bg-[#F6E8D4] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
+            <form onSubmit={handleSaveProduct} className="bg-[#FFFFFF] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
               <div className="flex items-center justify-between">
                 <h3 className="font-serif text-xl text-[#1A1A1A]">
                   {editingProduct ? 'Editar producto' : 'Nuevo producto'}
@@ -772,7 +772,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                     value={productName}
                     onChange={(e) => setProductName(e.target.value)}
                     placeholder="Ej: Camiseta Oversize Blanca"
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
                   />
                 </label>
                 <label className="space-y-1.5">
@@ -783,7 +783,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                     value={productPrice}
                     onChange={(e) => setProductPrice(e.target.value)}
                     placeholder="Ej: 145000"
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
                   />
                 </label>
               </div>
@@ -821,8 +821,8 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
             {state.draft.garments.map((g) => {
               const isLive = publishedGarmentIds.has(g.id);
               return (
-                <div key={g.id} className="bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col">
-                  <div className="aspect-[3/4] bg-[#EFE0C9] relative overflow-hidden flex items-center justify-center p-2">
+                <div key={g.id} className="bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col">
+                  <div className="aspect-[3/4] bg-[#FAF8F5] relative overflow-hidden flex items-center justify-center p-2">
                     {g.frontImageUrl ? (
                       <img src={g.frontImageUrl} alt={g.name} className="w-full h-full object-contain" />
                     ) : (
@@ -855,7 +855,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                             }
                           })
                         }
-                        className="py-2 px-2 bg-[#EFE0C9] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FAF8F5] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Camera className="w-3.5 h-3.5" /> Cambiar foto
                       </button>
@@ -870,7 +870,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                           setShowProductForm(true);
                           window.scrollTo({ top: 0, behavior: 'smooth' });
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Edit3 className="w-3.5 h-3.5" /> Editar
                       </button>
@@ -889,7 +889,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                             onNotify(err instanceof Error ? err.message : 'No se pudo cambiar la visibilidad.');
                           }
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         {g.active ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
                         {g.active ? 'Ocultar' : 'Mostrar'}
@@ -945,7 +945,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
           </div>
 
           {showColorForm && (
-            <form onSubmit={handleSaveColor} className="bg-[#F6E8D4] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
+            <form onSubmit={handleSaveColor} className="bg-[#FFFFFF] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
               <div className="flex items-center justify-between">
                 <h3 className="font-serif text-xl text-[#1A1A1A]">
                   {editingColor ? 'Editar color' : 'Nuevo color'}
@@ -962,7 +962,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                   value={colorName}
                   onChange={(e) => setColorName(e.target.value)}
                   placeholder="Ej: Arena, Negro, Verde Oliva"
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
                 />
               </label>
               <SimplePhotoPicker
@@ -1016,7 +1016,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
             {state.draft.colors.map((c) => {
               const isLive = publishedColorIds.has(c.id);
               return (
-                <div key={c.id} className="bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col">
+                <div key={c.id} className="bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col">
                   <div
                     className="aspect-[4/3] relative overflow-hidden flex items-center justify-center border-b border-[#D8C1A3]"
                     style={{ backgroundColor: c.hex }}
@@ -1052,7 +1052,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                             }
                           })
                         }
-                        className="py-2 px-2 bg-[#EFE0C9] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FAF8F5] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Camera className="w-3.5 h-3.5" /> Cambiar foto
                       </button>
@@ -1067,7 +1067,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                           setShowColorForm(true);
                           window.scrollTo({ top: 0, behavior: 'smooth' });
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Edit3 className="w-3.5 h-3.5" /> Editar
                       </button>
@@ -1082,7 +1082,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                           await onRefresh();
                           onNotify(c.active ? `Color "${c.name}" ocultado.` : `Color "${c.name}" listo para publicar.`);
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         {c.active ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
                         {c.active ? 'Ocultar' : 'Mostrar'}
@@ -1132,7 +1132,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
           </div>
 
           {showModelForm && (
-            <form onSubmit={handleSaveModel} className="bg-[#F6E8D4] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
+            <form onSubmit={handleSaveModel} className="bg-[#FFFFFF] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
               <div className="flex items-center justify-between">
                 <h3 className="font-serif text-xl text-[#1A1A1A]">
                   {editingModel ? 'Editar modelo' : 'Nuevo modelo'}
@@ -1149,7 +1149,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                   value={modelName}
                   onChange={(e) => setModelName(e.target.value)}
                   placeholder="Ej: Camila, Mateo, Sofía"
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
                 />
               </label>
               <SimplePhotoPicker
@@ -1187,8 +1187,8 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
               const draftActive = state.draft.enabledModelIds.includes(m.id) && m.active;
               const isLive = publishedModelIds.has(m.id);
               return (
-                <div key={m.id} className="bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col">
-                  <div className="aspect-[3/4] bg-[#EFE0C9] relative overflow-hidden">
+                <div key={m.id} className="bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col">
+                  <div className="aspect-[3/4] bg-[#FAF8F5] relative overflow-hidden">
                     <img src={m.imageUrl} alt={m.name} className="w-full h-full object-cover object-top" />
                     <div className="absolute top-2.5 left-2.5">
                       <StatusBadge draftActive={draftActive} isLive={isLive} />
@@ -1214,7 +1214,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                             }
                           })
                         }
-                        className="py-2 px-2 bg-[#EFE0C9] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FAF8F5] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Camera className="w-3.5 h-3.5" /> Cambiar foto
                       </button>
@@ -1228,7 +1228,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                           setShowModelForm(true);
                           window.scrollTo({ top: 0, behavior: 'smooth' });
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Edit3 className="w-3.5 h-3.5" /> Editar
                       </button>
@@ -1243,7 +1243,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                           await onRefresh();
                           onNotify(draftActive ? `Modelo "${m.name}" ocultado.` : `Modelo "${m.name}" listo para publicar.`);
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         {draftActive ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
                         {draftActive ? 'Ocultar' : 'Mostrar'}
@@ -1299,7 +1299,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
           </div>
 
           {showDesignForm && (
-            <form onSubmit={handleSaveDesign} className="bg-[#F6E8D4] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
+            <form onSubmit={handleSaveDesign} className="bg-[#FFFFFF] border border-[#0B4D5C] p-5 sm:p-6 space-y-5">
               <div className="flex items-center justify-between">
                 <h3 className="font-serif text-xl text-[#1A1A1A]">
                   {editingDesign ? 'Editar diseño' : 'Nuevo diseño'}
@@ -1316,7 +1316,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                   value={designTitle}
                   onChange={(e) => setDesignTitle(e.target.value)}
                   placeholder="Ej: Flor de loto, Corazón YES"
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
                 />
               </label>
               <SimplePhotoPicker
@@ -1356,8 +1356,8 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
               const draftActive = state.draft.enabledDesignIds.includes(d.id) && d.activeInTryOn !== false;
               const isLive = publishedDesignIds.has(d.id);
               return (
-                <div key={d.id} className="bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col">
-                  <div className="aspect-square bg-[#EFE0C9] relative p-4 flex items-center justify-center border-b border-[#D8C1A3]">
+                <div key={d.id} className="bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col">
+                  <div className="aspect-square bg-[#FAF8F5] relative p-4 flex items-center justify-center border-b border-[#D8C1A3]">
                     <AuthorArtworkSvg
                       artworkKey={d.artworkKey}
                       previewImageUrl={d.previewImageUrl}
@@ -1388,7 +1388,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                             }
                           })
                         }
-                        className="py-2 px-2 bg-[#EFE0C9] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FAF8F5] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Camera className="w-3.5 h-3.5" /> Cambiar foto
                       </button>
@@ -1402,7 +1402,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                           setShowDesignForm(true);
                           window.scrollTo({ top: 0, behavior: 'smooth' });
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         <Edit3 className="w-3.5 h-3.5" /> Editar
                       </button>
@@ -1417,7 +1417,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                           await onRefresh();
                           onNotify(draftActive ? `Diseño "${d.title}" ocultado.` : `Diseño "${d.title}" listo para publicar.`);
                         }}
-                        className="py-2 px-2 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
+                        className="py-2 px-2 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1 cursor-pointer"
                       >
                         {draftActive ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
                         {draftActive ? 'Ocultar' : 'Mostrar'}
@@ -1470,7 +1470,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
           </div>
 
           {showFontForm && (
-            <form onSubmit={handleSaveFont} className="bg-[#F6E8D4] border border-[#0B4D5C] p-5 sm:p-6 space-y-4">
+            <form onSubmit={handleSaveFont} className="bg-[#FFFFFF] border border-[#0B4D5C] p-5 sm:p-6 space-y-4">
               <div className="flex items-center justify-between">
                 <h3 className="font-serif text-xl text-[#1A1A1A]">Nueva tipografía</h3>
                 <button type="button" onClick={() => setShowFontForm(false)} className="p-1 cursor-pointer"><X className="w-5 h-5" /></button>
@@ -1483,7 +1483,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                     value={fontLabel}
                     onChange={(e) => setFontLabel(e.target.value)}
                     placeholder="Ej: Estilo Editorial"
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
                   />
                 </label>
                 <label className="space-y-1.5">
@@ -1498,7 +1498,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                       setFontDataUrl(await readFileAsDataUrl(f));
                       if (!fontLabel) setFontLabel(f.name.replace(/\.(woff2|woff|ttf|otf)$/i, ''));
                     }}
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
                   />
                 </label>
               </div>
@@ -1519,7 +1519,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {fonts.map((f) => (
-              <div key={f.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-5 flex flex-col justify-between gap-4">
+              <div key={f.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-5 flex flex-col justify-between gap-4">
                 <div className="space-y-2">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-[12px] font-mono text-[#4F4438] truncate">{f.label}</span>
@@ -1544,7 +1544,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
                       await onRefresh();
                       onNotify(`Tipografía "${f.label}" ${!f.active ? 'publicada' : 'ocultada'}.`);
                     }}
-                    className="flex-1 py-2 px-3 bg-[#F6E8D4] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1.5 cursor-pointer"
+                    className="flex-1 py-2 px-3 bg-[#FFFFFF] border border-[#D8C1A3] hover:border-[#0B4D5C] flex items-center justify-center gap-1.5 cursor-pointer"
                   >
                     {f.active ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
                     {f.active ? 'Ocultar' : 'Mostrar'}
@@ -1578,14 +1578,14 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
           </div>
 
           {/* Simple Quick Phrases Box */}
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5 sm:p-6 space-y-4">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5 sm:p-6 space-y-4">
             <h3 className="font-serif text-xl text-[#1A1A1A]">Frases rápidas para camisetas</h3>
             <div className="flex flex-col sm:flex-row gap-2.5">
               <input
                 value={newPhrase}
                 onChange={(e) => setNewPhrase(e.target.value)}
                 placeholder="Ej: Arte que te representa"
-                className="flex-1 bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
+                className="flex-1 bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px]"
               />
               <button
                 type="button"
@@ -1606,7 +1606,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
             {phrases.length > 0 && (
               <div className="space-y-2">
                 {phrases.map((p) => (
-                  <div key={p.id} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] flex items-center justify-between gap-3">
+                  <div key={p.id} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] flex items-center justify-between gap-3">
                     <span className="text-[13.5px] text-[#1A1A1A]">{p.text}</span>
                     <button
                       type="button"

@@ -806,7 +806,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
 
   const buttonRadius = getButtonRadius(appearance.buttonStyle);
   const sectionStyle: React.CSSProperties = {
-    backgroundColor: appearance.bgColor || '#F6E8D4',
+    backgroundColor: appearance.bgColor || '#FFFFFF',
     color: appearance.inkColor || '#1A1A1A',
     fontFamily: `"${appearance.bodyFont || 'Manrope'}", sans-serif`,
   };
@@ -909,9 +909,9 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
     const preserveOriginal = isCustomUpload ? true : design?.preserveOriginalColors !== false;
 
     return (
-      <div className="relative aspect-[3/4] w-full bg-[#EFE0C9] border border-[#D8C1A3] overflow-hidden">
+      <div className="relative aspect-[3/4] w-full bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden">
         {generating && !label ? (
-          <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#F6E8D4]">
+          <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#FFFFFF]">
             <Loader2 className="w-7 h-7 animate-spin text-[#1A1A1A] mb-4" strokeWidth={1.5} />
             <p className="text-2xl text-[#1A1A1A]" style={headingStyle}>
               Generando prueba virtual
@@ -930,7 +930,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
             className="w-full h-full object-cover object-top"
           />
         ) : isSelfModeMissingPhoto ? (
-          <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#F6E8D4]">
+          <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#FFFFFF]">
             <Camera className="w-8 h-8 mb-4" style={{ color: appearance.accentColor }} strokeWidth={1.4} />
             <p className="text-2xl" style={headingStyle}>
               Sube tu fotografía
@@ -949,18 +949,18 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
           </div>
         ) : isModelMissing ? (
           activeRealGarmentPhoto ? (
-            <div className="relative w-full h-full bg-[#F6E8D4]">
+            <div className="relative w-full h-full bg-[#FFFFFF]">
               <img
                 src={activeRealGarmentPhoto}
                 alt={activeGarment?.name || 'Prenda YES'}
                 className="w-full h-full object-contain p-4"
               />
-              <p className="absolute top-3 left-3 right-3 bg-[#F6E8D4]/92 border border-[#D8C1A3] px-3 py-1.5 text-[11px] text-[#4F4438] text-center">
+              <p className="absolute top-3 left-3 right-3 bg-[#FFFFFF]/92 border border-[#D8C1A3] px-3 py-1.5 text-[11px] text-[#4F4438] text-center">
                 Esta prenda aún no tiene modelos compatibles asignados. Mostrando fotografía real de la prenda.
               </p>
             </div>
           ) : activeGarment?.productId ? (
-            <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-[#F6E8D4]">
+            <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-[#FFFFFF]">
               <GarmentVisual
                 silhouette={activeGarment.silhouette}
                 colorHex={surfaceHex}
@@ -973,7 +973,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
               </p>
             </div>
           ) : (
-            <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#F6E8D4]">
+            <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#FFFFFF]">
               <p className="text-xl" style={headingStyle}>
                 Sin modelo compatible
               </p>
@@ -984,7 +984,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
           )
         ) : view === 'back' && (mode === 'self' || !activeModel?.backImageUrl) ? (
           realGarmentBackPhoto ? (
-            <div className="relative w-full h-full bg-[#F6E8D4]">
+            <div className="relative w-full h-full bg-[#FFFFFF]">
               <img
                 src={realGarmentBackPhoto}
                 alt={`Vista posterior ${activeGarment?.name || ''}`}
@@ -1022,12 +1022,12 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                   showText={!label}
                 />
               )}
-              <p className="absolute top-3 left-3 right-3 bg-[#F6E8D4]/92 border border-[#D8C1A3] px-3 py-1 text-[10.5px] font-mono text-[#4F4438] text-center">
+              <p className="absolute top-3 left-3 right-3 bg-[#FFFFFF]/92 border border-[#D8C1A3] px-3 py-1 text-[10.5px] font-mono text-[#4F4438] text-center">
                 Fotografía posterior real de la prenda
               </p>
             </div>
           ) : activeGarment?.productId ? (
-            <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-[#F6E8D4]">
+            <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-[#FFFFFF]">
               <GarmentVisual
                 silhouette={customDesign?.silhouette || activeGarment.silhouette}
                 colorHex={surfaceHex}
@@ -1044,7 +1044,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
               </p>
             </div>
           ) : (
-            <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#F6E8D4]">
+            <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-[#FFFFFF]">
               <p className="text-xl" style={headingStyle}>
                 Vista posterior no cargada
               </p>
@@ -1081,8 +1081,8 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
               view !== 'back' &&
               activeColorOption?.config.referenceImageUrl &&
               !label && (
-                <div className="absolute top-3 right-3 w-[28%] max-w-[132px] bg-[#F6E8D4] border border-[#D8C1A3] shadow-sm p-1.5">
-                  <div className="aspect-[3/4] bg-[#EFE0C9] overflow-hidden">
+                <div className="absolute top-3 right-3 w-[28%] max-w-[132px] bg-[#FFFFFF] border border-[#D8C1A3] shadow-sm p-1.5">
+                  <div className="aspect-[3/4] bg-[#FAF8F5] overflow-hidden">
                     <img
                       src={activeColorOption.config.referenceImageUrl}
                       alt={`${activeGarment?.name || 'Prenda'} - ${activeColor?.name || ''}`}
@@ -1137,7 +1137,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
         )}
 
         {label && (
-          <div className="absolute top-3 left-3 bg-[#F6E8D4]/95 px-2.5 py-1 border border-[#D8C1A3] text-[10.5px] font-mono uppercase tracking-[0.12em] text-[#1A1A1A]">
+          <div className="absolute top-3 left-3 bg-[#FFFFFF]/95 px-2.5 py-1 border border-[#D8C1A3] text-[10.5px] font-mono uppercase tracking-[0.12em] text-[#1A1A1A]">
             {label}
           </div>
         )}
@@ -1186,7 +1186,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#D8C1A3]">
           <div className="flex flex-col sm:flex-row sm:items-center gap-5">
             {appearance.coverImageUrl && (
-              <div className="w-20 h-24 shrink-0 overflow-hidden border border-[#D8C1A3] bg-[#E5D2B7]">
+              <div className="w-20 h-24 shrink-0 overflow-hidden border border-[#D8C1A3] bg-[#F2ECE3]">
                 <img
                   src={appearance.coverImageUrl}
                   alt={appearance.title}
@@ -1375,7 +1375,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                       type="button"
                       onClick={() => fileInputRef.current?.click()}
                       style={{ borderRadius: buttonRadius }}
-                      className="w-full py-4 border border-dashed border-[#8E887D] bg-[#F6E8D4] hover:border-[#0B4D5C] transition-colors flex flex-col items-center justify-center gap-1.5 text-[12px] tracking-[0.08em] uppercase cursor-pointer"
+                      className="w-full py-4 border border-dashed border-[#8E887D] bg-[#FFFFFF] hover:border-[#0B4D5C] transition-colors flex flex-col items-center justify-center gap-1.5 text-[12px] tracking-[0.08em] uppercase cursor-pointer"
                     >
                       <Upload className="w-4 h-4" strokeWidth={1.6} />
                       {uploadedPhotoUrl ? 'Cambiar mi foto' : 'Subir mi foto'}
@@ -1434,7 +1434,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                           aria-label="Categoría de modelo"
                           value={modelCategoryFilter}
                           onChange={(e) => setModelCategoryFilter(e.target.value)}
-                          className="bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-2"
+                          className="bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-2"
                         >
                           <option value="all">Todas las categorías</option>
                           {availableModelCategories.map((cat) => (
@@ -1451,7 +1451,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                               e.target.value as 'all' | 'femenino' | 'masculino' | 'unisex'
                             )
                           }
-                          className="bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-2"
+                          className="bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-2"
                         >
                           <option value="all">Todos</option>
                           <option value="femenino">Femenino</option>
@@ -1463,7 +1463,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                             aria-label="Tipo de cuerpo"
                             value={bodyFilter}
                             onChange={(e) => setBodyFilter(e.target.value)}
-                            className="bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-2"
+                            className="bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-2"
                           >
                             <option value="all">Complexión</option>
                             {availableBodyTypes.map((bt) => (
@@ -1478,7 +1478,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                             aria-label="Tono de piel"
                             value={skinFilter}
                             onChange={(e) => setSkinFilter(e.target.value)}
-                            className="bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-2"
+                            className="bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-2"
                           >
                             <option value="all">Tono de piel</option>
                             {availableSkinTones.map((st) => (
@@ -1493,7 +1493,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                             aria-label="Estilo de cabello"
                             value={hairFilter}
                             onChange={(e) => setHairFilter(e.target.value)}
-                            className="col-span-2 bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-2"
+                            className="col-span-2 bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-2"
                           >
                             <option value="all">Todos los estilos de cabello</option>
                             {availableHairStyles.map((h) => (
@@ -1507,11 +1507,11 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                     )}
 
                     {compatibleModels.length === 0 ? (
-                      <div className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] text-[12px] text-[#4F4438]">
+                      <div className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] text-[12px] text-[#4F4438]">
                         Esta prenda no tiene modelos compatibles asignados todavía. Puedes probar subiendo tu propia fotografía.
                       </div>
                     ) : filteredModels.length === 0 ? (
-                      <div className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] text-[12px] text-[#4F4438] space-y-2">
+                      <div className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] text-[12px] text-[#4F4438] space-y-2">
                         <p {...tAttr('tryon.emptyModels')}>{tx('tryon.emptyModels', 'No hay modelos compatibles con ese filtro.')}</p>
                         <button
                           type="button"
@@ -1538,7 +1538,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                               setActiveAiBlobUrl(null);
                               setShowResultTab('preview');
                             }}
-                            className={`text-left bg-[#F6E8D4] border transition-all cursor-pointer overflow-hidden ${
+                            className={`text-left bg-[#FFFFFF] border transition-all cursor-pointer overflow-hidden ${
                               activeModel?.id === m.id
                                 ? 'border-[#0B4D5C] ring-1 ring-[#0B4D5C]'
                                 : 'border-[#D8C1A3] hover:border-[#C4512E]'
@@ -1566,7 +1566,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                 )}
 
                 {/* Author Artwork Selector — strictly filtered by garment associations */}
-                <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-4 space-y-3">
+                <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-4 space-y-3">
                   <div className="flex items-center justify-between text-[11px] font-mono uppercase tracking-[0.12em] text-[#4F4438]">
                     <span {...tAttr('tryon.designsLabel')}>{tx('tryon.designsLabel', 'Diseños YES compatibles')}</span>
                     <span>{allowedDesigns.length}</span>
@@ -1587,7 +1587,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                         }}
                         className={`w-full py-1.5 px-2.5 text-[11px] border text-left cursor-pointer ${
                           selectedDesignId === 'none'
-                            ? 'border-[#0B4D5C] bg-[#EFE0C9] font-medium'
+                            ? 'border-[#0B4D5C] bg-[#FAF8F5] font-medium'
                             : 'border-[#D8C1A3] text-[#4F4438]'
                         }`}
                       >
@@ -1612,7 +1612,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                                 setActiveAiBlobUrl(null);
                                 setShowResultTab('preview');
                               }}
-                              className={`p-1 bg-[#EFE0C9] border aspect-square cursor-pointer ${
+                              className={`p-1 bg-[#FAF8F5] border aspect-square cursor-pointer ${
                                 isPrimary
                                   ? 'border-[#0B4D5C] ring-1 ring-[#0B4D5C]'
                                   : isSecondary
@@ -1679,7 +1679,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                       type="button"
                       onClick={() => setShowResultTab('preview')}
                       className={`px-3 py-1.5 text-[11px] uppercase tracking-[0.08em] cursor-pointer ${
-                        showResultTab === 'preview' ? 'bg-[#F6E8D4] text-[#1A1A1A]' : 'text-[#4F4438]'
+                        showResultTab === 'preview' ? 'bg-[#FFFFFF] text-[#1A1A1A]' : 'text-[#4F4438]'
                       }`}
                     >
                       Referencia
@@ -1719,7 +1719,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                           key={`${url}-${idx}`}
                           src={url}
                           alt={`Referencia ${idx + 1} de ${activeGarment.name}`}
-                          className="w-12 h-14 object-cover border border-[#D8C1A3] bg-[#F6E8D4] shrink-0"
+                          className="w-12 h-14 object-cover border border-[#D8C1A3] bg-[#FFFFFF] shrink-0"
                         />
                       ))}
                   </div>
@@ -1800,7 +1800,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                       setCustomDesign(null);
                       setActiveAiBlobUrl(null);
                     }}
-                    className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+                    className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
                   >
                     {categoryFilteredGarments.map((g) => (
                       <option key={g.id} value={g.id}>
@@ -1877,7 +1877,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                             className={`inline-flex items-center gap-2 px-2.5 py-1.5 border text-[11.5px] transition-all cursor-pointer ${
                               isSelected
                                 ? 'border-[#0B4D5C] bg-[#0B4D5C] text-[#F6E8D4]'
-                                : 'border-[#D8C1A3] bg-[#F6E8D4] text-[#1A1A1A] hover:border-[#0B4D5C]'
+                                : 'border-[#D8C1A3] bg-[#FFFFFF] text-[#1A1A1A] hover:border-[#0B4D5C]'
                             }`}
                           >
                             <span
@@ -1937,7 +1937,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                             className={`min-w-[44px] h-9 px-2.5 border font-mono text-[12px] cursor-pointer ${
                               selectedSize === s
                                 ? 'border-transparent'
-                                : 'bg-[#F6E8D4] border-[#D8C1A3] text-[#1A1A1A]'
+                                : 'bg-[#FFFFFF] border-[#D8C1A3] text-[#1A1A1A]'
                             }`}
                           >
                             {s}
@@ -1979,7 +1979,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                               setView('front');
                             }
                           }}
-                          className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1.5 text-[11.5px] text-[#1A1A1A]"
+                          className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1.5 text-[11.5px] text-[#1A1A1A]"
                         >
                           <option value="default">Automática</option>
                           <option value="pecho">Pecho</option>
@@ -1991,7 +1991,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                       </div>
                       <div>
                         <span className="block text-[10.5px] text-[#4F4438] mb-1">Alineación</span>
-                        <div className="grid grid-cols-3 border border-[#D8C1A3] bg-[#F6E8D4]">
+                        <div className="grid grid-cols-3 border border-[#D8C1A3] bg-[#FFFFFF]">
                           {(
                             [
                               ['left', 'Izq.'],
@@ -2006,7 +2006,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                               className={`py-1.5 text-[10.5px] cursor-pointer ${
                                 overlayAlign === val
                                   ? 'bg-[#0B4D5C] text-[#F6E8D4]'
-                                  : 'text-[#4F4438] hover:bg-[#E5D2B7]'
+                                  : 'text-[#4F4438] hover:bg-[#F2ECE3]'
                               }`}
                             >
                               {lbl}
@@ -2106,7 +2106,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                       value={quickText}
                       onChange={(e) => setQuickText(e.target.value.slice(0, 60))}
                       placeholder="Escribe una frase corta..."
-                      className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-1.5 text-[12px] text-[#1A1A1A]"
+                      className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-1.5 text-[12px] text-[#1A1A1A]"
                     />
                     {(fittingTypography?.presets || []).filter((p) => p.active).length > 0 && (
                       <div className="flex flex-wrap gap-1.5">
@@ -2123,7 +2123,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                                 if (fittingTypography?.defaultTextSize) setQuickTextSize(fittingTypography.defaultTextSize);
                                 if (fittingTypography?.defaultTextAlign) setQuickTextAlign(fittingTypography.defaultTextAlign);
                               }}
-                              className="px-2 py-1 border border-[#D8C1A3] bg-[#F6E8D4] text-[10.5px] hover:border-[#0B4D5C] cursor-pointer"
+                              className="px-2 py-1 border border-[#D8C1A3] bg-[#FFFFFF] text-[10.5px] hover:border-[#0B4D5C] cursor-pointer"
                             >
                               {preset.text.length > 26 ? `${preset.text.slice(0, 26)}…` : preset.text}
                             </button>
@@ -2136,7 +2136,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                           <select
                             value={quickTextFont}
                             onChange={(e) => setQuickTextFont(e.target.value)}
-                            className="bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1"
+                            className="bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1"
                           >
                             {activeCustomFonts.map((f) => (
                               <option key={f.id} value={f.family}>{f.label}</option>
@@ -2166,7 +2166,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                               type="button"
                               onClick={() => setQuickTextAlign(al)}
                               className={`px-2 py-1 border cursor-pointer ${
-                                quickTextAlign === al ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] border-[#D8C1A3]'
+                                quickTextAlign === al ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] border-[#D8C1A3]'
                               }`}
                             >
                               {al === 'left' ? 'Izq.' : al === 'right' ? 'Der.' : 'Centro'}
@@ -2177,7 +2177,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                               type="button"
                               onClick={() => setQuickTextBold((v) => !v)}
                               className={`px-2 py-1 border font-bold cursor-pointer ${
-                                quickTextBold ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] border-[#D8C1A3]'
+                                quickTextBold ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] border-[#D8C1A3]'
                               }`}
                             >
                               B
@@ -2188,7 +2188,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                               type="button"
                               onClick={() => setQuickTextItalic((v) => !v)}
                               className={`px-2 py-1 border italic cursor-pointer ${
-                                quickTextItalic ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] border-[#D8C1A3]'
+                                quickTextItalic ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] border-[#D8C1A3]'
                               }`}
                             >
                               I
@@ -2201,7 +2201,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                 )}
 
                 {/* Privacy & Consent Controls */}
-                <div className="p-3.5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-2.5 text-[11.5px] text-[#4F4438]">
+                <div className="p-3.5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-2.5 text-[11.5px] text-[#4F4438]">
                   <div className="flex items-center justify-between">
                     <span className="font-medium text-[#1A1A1A] flex items-center gap-1.5">
                       <Lock className="w-3.5 h-3.5" strokeWidth={1.6} />
@@ -2262,7 +2262,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                       disabled={savingLook || isAdminPreview}
                       onClick={handleSaveVisualization}
                       style={{ borderRadius: buttonRadius }}
-                      className="py-2.5 border border-[#0B4D5C] text-[11px] tracking-[0.08em] uppercase hover:bg-[#E5D2B7] disabled:opacity-50 cursor-pointer"
+                      className="py-2.5 border border-[#0B4D5C] text-[11px] tracking-[0.08em] uppercase hover:bg-[#F2ECE3] disabled:opacity-50 cursor-pointer"
                     >
                       {savingLook ? 'Guardando...' : 'Guardar look'}
                     </button>
@@ -2270,7 +2270,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                       type="button"
                       onClick={handleDownloadSnapshot}
                       style={{ borderRadius: buttonRadius }}
-                      className="py-2.5 border border-[#D8C1A3] bg-[#F6E8D4] text-[11px] tracking-[0.08em] uppercase text-[#1A1A1A] hover:border-[#0B4D5C] flex items-center justify-center gap-1.5 cursor-pointer"
+                      className="py-2.5 border border-[#D8C1A3] bg-[#FFFFFF] text-[11px] tracking-[0.08em] uppercase text-[#1A1A1A] hover:border-[#0B4D5C] flex items-center justify-center gap-1.5 cursor-pointer"
                     >
                       <Download className="w-3.5 h-3.5" />
                       Descargar
@@ -2291,7 +2291,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                         })
                       }
                       style={{ borderRadius: buttonRadius }}
-                      className="w-full py-3.5 border border-[#0B4D5C] bg-[#F6E8D4] text-[#1A1A1A] text-[11.5px] tracking-[0.14em] uppercase font-medium hover:bg-[#0B4D5C] hover:text-[#F6E8D4] transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                      className="w-full py-3.5 border border-[#0B4D5C] bg-[#FFFFFF] text-[#1A1A1A] text-[11.5px] tracking-[0.14em] uppercase font-medium hover:bg-[#0B4D5C] hover:text-[#F6E8D4] transition-colors flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <ShoppingBag className="w-4 h-4" strokeWidth={1.6} />
                       Añadir al carrito · {formatCop(activeGarment?.priceCop || linkedProduct.priceCop)}

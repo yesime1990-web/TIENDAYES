@@ -136,13 +136,13 @@ export const FittingAccessoriesTab: React.FC<FittingAccessoriesTabProps> = ({
       {loading ? (
         <p className="text-[13px] text-[#4F4438]">Cargando accesorios...</p>
       ) : accessories.length === 0 ? (
-        <div className="p-8 bg-[#F6E8D4] border border-dashed border-[#D8C1A3] text-center text-[13px] text-[#4F4438]">
+        <div className="p-8 bg-[#FFFFFF] border border-dashed border-[#D8C1A3] text-center text-[13px] text-[#4F4438]">
           Aún no hay accesorios registrados. Agrega gorras, gafas, bolsos o joyería para organizarlos en el probador.
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {accessories.map((acc) => (
-            <div key={acc.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-4 space-y-2.5">
+            <div key={acc.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-4 space-y-2.5">
               {acc.imageUrl && isSafeMediaUrl(acc.imageUrl) && (
                 <img
                   src={acc.imageUrl}
@@ -193,7 +193,7 @@ export const FittingAccessoriesTab: React.FC<FittingAccessoriesTabProps> = ({
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/60">
           <form
             onSubmit={handleSave}
-            className="w-full max-w-xl bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4 max-h-[90vh] overflow-y-auto"
+            className="w-full max-w-xl bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4 max-h-[90vh] overflow-y-auto"
           >
             <div className="flex justify-between items-center border-b border-[#D8C1A3] pb-3">
               <h3 className="font-serif text-2xl text-[#1A1A1A]">

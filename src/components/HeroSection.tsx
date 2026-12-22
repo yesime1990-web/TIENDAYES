@@ -148,7 +148,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 type="button"
                 onClick={() => triggerTarget(cfg.primaryCtaTarget, onDiscoverCollections)}
                 {...tAttr('hero.primaryCtaLabel')}
-                className="px-7 py-3.5 bg-[#D9A21B] text-[#1A1A1A] text-[12px] tracking-[0.14em] uppercase font-semibold hover:bg-[#F6E8D4] transition-colors flex items-center gap-2.5 whitespace-nowrap cursor-pointer"
+                className="px-7 py-3.5 bg-[#D9A21B] text-[#1A1A1A] text-[12px] tracking-[0.14em] uppercase font-semibold hover:bg-[#FFFFFF] transition-colors flex items-center gap-2.5 whitespace-nowrap cursor-pointer"
                 style={{ borderRadius: 'var(--yes-btn-radius, 0px)' }}
               >
                 {cfg.primaryCtaLabel}
@@ -192,7 +192,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       id="inicio"
       className="relative border-b overflow-hidden"
       style={{
-        backgroundColor: 'var(--yes-surface, #EFE0C9)',
+        backgroundColor: 'var(--yes-bg, #FFFFFF)',
         borderColor: 'var(--yes-border, #D8C1A3)',
       }}
     >

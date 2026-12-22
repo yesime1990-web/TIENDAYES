@@ -126,7 +126,7 @@ export const NotificationsTab: React.FC<NotificationsTabProps> = ({ onNotify, on
 
       {/* Real channel readiness */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] flex items-start gap-3">
+        <div className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] flex items-start gap-3">
           <Mail className="w-4 h-4 mt-1 text-[#1A1A1A] shrink-0" />
           <div className="text-[12.5px]">
             <p className="font-medium text-[#1A1A1A] flex items-center gap-2">
@@ -146,7 +146,7 @@ export const NotificationsTab: React.FC<NotificationsTabProps> = ({ onNotify, on
             </p>
           </div>
         </div>
-        <div className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] flex items-start gap-3">
+        <div className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] flex items-start gap-3">
           <MessageCircle className="w-4 h-4 mt-1 text-[#1A1A1A] shrink-0" />
           <div className="text-[12.5px]">
             <p className="font-medium text-[#1A1A1A] flex items-center gap-2">
@@ -186,7 +186,7 @@ export const NotificationsTab: React.FC<NotificationsTabProps> = ({ onNotify, on
           </div>
 
           {visible.length === 0 ? (
-            <div className="p-8 bg-[#F6E8D4] border border-dashed border-[#D8C1A3] text-center text-[13px] text-[#4F4438]">
+            <div className="p-8 bg-[#FFFFFF] border border-dashed border-[#D8C1A3] text-center text-[13px] text-[#4F4438]">
               Sin notificaciones en este filtro. Las alertas aparecerán automáticamente ante pedidos, pagos, registros o stock bajo.
             </div>
           ) : (
@@ -194,7 +194,7 @@ export const NotificationsTab: React.FC<NotificationsTabProps> = ({ onNotify, on
               {visible.map((n) => (
                 <div
                   key={n.id}
-                  className={`p-4 border bg-[#F6E8D4] flex items-start justify-between gap-3 ${
+                  className={`p-4 border bg-[#FFFFFF] flex items-start justify-between gap-3 ${
                     n.read ? 'border-[#D8C1A3] opacity-75' : 'border-[#0B4D5C]'
                   }`}
                 >
@@ -255,7 +255,7 @@ export const NotificationsTab: React.FC<NotificationsTabProps> = ({ onNotify, on
         {/* Settings Form */}
         <form
           onSubmit={handleSaveSettings}
-          className="lg:col-span-5 bg-[#F6E8D4] border border-[#D8C1A3] p-5 space-y-4 self-start"
+          className="lg:col-span-5 bg-[#FFFFFF] border border-[#D8C1A3] p-5 space-y-4 self-start"
         >
           <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">
             Configuración de alertas

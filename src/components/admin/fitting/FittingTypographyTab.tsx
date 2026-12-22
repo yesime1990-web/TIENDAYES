@@ -203,7 +203,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
   return (
     <div className="space-y-6">
       {/* Default Styling & Live Preview */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#D8C1A3] pb-4">
           <div>
             <h2 className="font-serif text-2xl text-[#1A1A1A]">
@@ -230,7 +230,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
             <select
               value={config.defaultFontFamily}
               onChange={(e) => setConfig({ ...config, defaultFontFamily: e.target.value })}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
             >
               {activeFonts.map((f) => (
                 <option key={f.id} value={f.family}>
@@ -267,7 +267,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
               <input
                 value={config.defaultTextColor}
                 onChange={(e) => setConfig({ ...config, defaultTextColor: e.target.value })}
-                className="flex-1 bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2 font-mono text-[11.5px]"
+                className="flex-1 bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2 font-mono text-[11.5px]"
               />
             </div>
           </label>
@@ -279,7 +279,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
               onChange={(e) =>
                 setConfig({ ...config, defaultTextAlign: e.target.value as FittingPrintAlign })
               }
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
             >
               <option value="left">Izquierda</option>
               <option value="center">Centro</option>
@@ -309,7 +309,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
 
         {/* Live Text Preview */}
         <div
-          className="p-6 bg-[#EFE0C9] border border-[#D8C1A3]"
+          className="p-6 bg-[#FAF8F5] border border-[#D8C1A3]"
           style={{ textAlign: config.defaultTextAlign }}
         >
           <p className="text-[10px] font-mono uppercase tracking-[0.14em] text-[#4F4438] mb-2">
@@ -330,7 +330,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
       </div>
 
       {/* Upload Custom WOFF2 / WOFF / TTF / OTF Font */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div>
           <h3 className="font-serif text-xl text-[#1A1A1A]">Subir nueva fuente</h3>
           <p className="text-[12px] text-[#4F4438]">
@@ -345,7 +345,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
               value={fontLabel}
               onChange={(e) => setFontLabel(e.target.value)}
               placeholder="Ej: YES Editorial Serif"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
             />
           </label>
           <label className="space-y-1">
@@ -355,7 +355,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
               value={fontFamily}
               onChange={(e) => setFontFamily(e.target.value)}
               placeholder="Ej: YesEditorial"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono"
             />
           </label>
           <label className="space-y-1">
@@ -394,7 +394,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
             <div
               key={f.id}
               className={`p-3.5 border flex items-center justify-between gap-2 ${
-                f.active ? 'bg-[#F6E8D4] border-[#D8C1A3]' : 'bg-[#EFE0C9] border-[#D8C1A3] opacity-70'
+                f.active ? 'bg-[#FFFFFF] border-[#D8C1A3]' : 'bg-[#FAF8F5] border-[#D8C1A3] opacity-70'
               }`}
             >
               <div className="min-w-0">
@@ -413,7 +413,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
                   type="button"
                   title={f.active ? 'Desactivar' : 'Activar'}
                   onClick={() => handleToggleFont(f)}
-                  className="p-1.5 hover:bg-[#E5D2B7] cursor-pointer"
+                  className="p-1.5 hover:bg-[#F2ECE3] cursor-pointer"
                 >
                   {f.active ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5 text-[#C4512E]" />}
                 </button>
@@ -434,7 +434,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
       </div>
 
       {/* Customizable Text Presets */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div>
           <h3 className="font-serif text-xl text-[#1A1A1A]">Textos disponibles para personalización</h3>
           <p className="text-[12px] text-[#4F4438]">
@@ -449,13 +449,13 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
               value={newPresetText}
               onChange={(e) => setNewPresetText(e.target.value)}
               placeholder="Ej: Arte que te representa"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
             />
           </label>
           <button
             type="button"
             onClick={handleAddPreset}
-            className="py-2 px-4 border border-[#0B4D5C] text-[11.5px] uppercase tracking-[0.08em] flex items-center justify-center gap-1.5 hover:bg-[#EFE0C9] cursor-pointer"
+            className="py-2 px-4 border border-[#0B4D5C] text-[11.5px] uppercase tracking-[0.08em] flex items-center justify-center gap-1.5 hover:bg-[#FAF8F5] cursor-pointer"
           >
             <Plus className="w-3.5 h-3.5" /> Agregar frase
           </button>
@@ -468,7 +468,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
             {(config.presets || []).map((preset) => (
               <div
                 key={preset.id}
-                className="p-3.5 bg-[#EFE0C9] border border-[#D8C1A3] flex flex-wrap items-center justify-between gap-3 text-[12px]"
+                className="p-3.5 bg-[#FAF8F5] border border-[#D8C1A3] flex flex-wrap items-center justify-between gap-3 text-[12px]"
               >
                 <div className="flex flex-wrap items-center gap-3 flex-1 min-w-[240px]">
                   <input
@@ -479,7 +479,7 @@ export const FittingTypographyTab: React.FC<Props> = ({ state, onRefresh, onNoti
                   <input
                     value={preset.text}
                     onChange={(e) => updatePreset(preset.id, { text: e.target.value })}
-                    className="flex-1 min-w-[160px] bg-[#F6E8D4] border border-[#D8C1A3] px-2 py-1 text-[12px]"
+                    className="flex-1 min-w-[160px] bg-[#FFFFFF] border border-[#D8C1A3] px-2 py-1 text-[12px]"
                     style={{ fontFamily: `"${config.defaultFontFamily}", sans-serif`, color: config.defaultTextColor }}
                   />
                 </div>

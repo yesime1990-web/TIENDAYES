@@ -150,7 +150,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
       </div>
 
       {/* Presets */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5 space-y-3">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5 space-y-3">
         <p className="text-[11px] uppercase tracking-[0.12em] text-[#4F4438]">
           Estilos visuales predefinidos y guardados
         </p>
@@ -161,7 +161,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
               type="button"
               onClick={() => setTheme({ ...t })}
               className={`p-3.5 border text-left transition-colors cursor-pointer ${
-                theme.name === t.name ? 'border-[#0B4D5C] bg-[#EFE0C9]' : 'border-[#D8C1A3] hover:border-[#0B4D5C]'
+                theme.name === t.name ? 'border-[#0B4D5C] bg-[#FAF8F5]' : 'border-[#D8C1A3] hover:border-[#0B4D5C]'
               }`}
             >
               <div className="flex gap-1.5 mb-2">
@@ -179,7 +179,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
             value={newThemeName}
             onChange={(e) => setNewThemeName(e.target.value)}
             placeholder="Guardar configuración actual como nuevo tema..."
-            className="flex-1 min-w-[220px] bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2 text-[13px]"
+            className="flex-1 min-w-[220px] bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2 text-[13px]"
           />
           <button
             type="button"
@@ -193,7 +193,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Controls */}
-        <div className="lg:col-span-7 bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-6">
+        <div className="lg:col-span-7 bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {([
               ['bgColor', 'Fondo principal'],
@@ -207,7 +207,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
             ] as const).map(([field, label]) => (
               <label key={field} className="space-y-1.5 text-[11.5px] text-[#4F4438]">
                 <span className="block">{label}</span>
-                <div className="flex items-center gap-2 border border-[#D8C1A3] bg-[#EFE0C9] p-1">
+                <div className="flex items-center gap-2 border border-[#D8C1A3] bg-[#FAF8F5] p-1">
                   <input
                     type="color"
                     value={theme[field]}
@@ -226,7 +226,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
               <select
                 value={theme.headingFont}
                 onChange={(e) => setTheme((p) => ({ ...p, headingFont: e.target.value as ThemeConfig['headingFont'] }))}
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
               >
                 <option value="Cormorant Garamond">Cormorant Garamond</option>
                 <option value="Playfair Display">Playfair Display</option>
@@ -238,7 +238,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
               <select
                 value={theme.bodyFont}
                 onChange={(e) => setTheme((p) => ({ ...p, bodyFont: e.target.value as ThemeConfig['bodyFont'] }))}
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
               >
                 <option value="Manrope">Manrope</option>
                 <option value="Inter">Inter</option>
@@ -250,7 +250,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
               <select
                 value={theme.titleScale}
                 onChange={(e) => setTheme((p) => ({ ...p, titleScale: e.target.value as ThemeConfig['titleScale'] }))}
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
               >
                 <option value="compact">Compacta</option>
                 <option value="normal">Normal</option>
@@ -262,7 +262,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
               <select
                 value={theme.buttonStyle}
                 onChange={(e) => setTheme((p) => ({ ...p, buttonStyle: e.target.value as ThemeConfig['buttonStyle'] }))}
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
               >
                 <option value="sharp">Rectos editoriales</option>
                 <option value="soft">Suaves (6px)</option>
@@ -274,7 +274,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
               <select
                 value={theme.spacingDensity}
                 onChange={(e) => setTheme((p) => ({ ...p, spacingDensity: e.target.value as ThemeConfig['spacingDensity'] }))}
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
               >
                 <option value="compact">Compacto</option>
                 <option value="balanced">Equilibrado</option>
@@ -340,7 +340,7 @@ export const AppearanceEditorTab: React.FC<AppearanceHeroProps> = ({
           </div>
 
           {/* Rollback Versions */}
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5 space-y-3">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5 space-y-3">
             <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.12em] text-[#4F4438]">
               <History className="w-3.5 h-3.5" />
               Versiones anteriores publicadas
@@ -499,7 +499,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
       </div>
 
       {/* Hero Config */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5">
         <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438]">Portada principal (Hero)</p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <label className="text-[12px] space-y-1">
@@ -507,7 +507,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
             <select
               value={hero.layout}
               onChange={(e) => setHero((h) => ({ ...h, layout: e.target.value as HeroConfig['layout'] }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
             >
               <option value="diptych">Díptico editorial (2 fotos)</option>
               <option value="full_bleed">Pantalla completa / Video</option>
@@ -519,7 +519,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
             <select
               value={hero.textPosition}
               onChange={(e) => setHero((h) => ({ ...h, textPosition: e.target.value as 'left' | 'center' }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
             >
               <option value="left">Izquierda</option>
               <option value="center">Centrado</option>
@@ -540,49 +540,49 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
             value={hero.eyebrow}
             onChange={(e) => setHero((h) => ({ ...h, eyebrow: e.target.value }))}
             placeholder="Subtítulo superior"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
           <input
             value={hero.titleLine1}
             onChange={(e) => setHero((h) => ({ ...h, titleLine1: e.target.value }))}
             placeholder="Título principal"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
           <input
             value={hero.titleLine2}
             onChange={(e) => setHero((h) => ({ ...h, titleLine2: e.target.value }))}
             placeholder="Slogan cursiva"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
           <input
             value={hero.description}
             onChange={(e) => setHero((h) => ({ ...h, description: e.target.value }))}
             placeholder="Descripción"
-            className="md:col-span-2 bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="md:col-span-2 bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
           <input
             value={hero.promoTag || ''}
             onChange={(e) => setHero((h) => ({ ...h, promoTag: e.target.value }))}
             placeholder="Etiqueta promo opcional (ej: NEW DROP)"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
           <input
             value={hero.primaryCtaLabel}
             onChange={(e) => setHero((h) => ({ ...h, primaryCtaLabel: e.target.value }))}
             placeholder="Botón principal"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
           <input
             value={hero.primaryCtaTarget}
             onChange={(e) => setHero((h) => ({ ...h, primaryCtaTarget: e.target.value }))}
             placeholder="Destino (colecciones / catalogo)"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
           <input
             value={hero.secondaryCtaLabel}
             onChange={(e) => setHero((h) => ({ ...h, secondaryCtaLabel: e.target.value }))}
             placeholder="Botón secundario"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
           />
         </div>
 
@@ -657,7 +657,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
       </div>
 
       {/* Sections Builder */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438]">
             Secciones de la página principal (orden y visibilidad)
@@ -684,7 +684,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
 
         <div className="space-y-3">
           {sections.map((sec, idx) => (
-            <div key={sec.id} className="border border-[#D8C1A3] bg-[#EFE0C9] p-4 space-y-3">
+            <div key={sec.id} className="border border-[#D8C1A3] bg-[#FAF8F5] p-4 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
                   <span className="font-mono text-[11px] text-[#4F4438] w-5">{idx + 1}.</span>
@@ -697,7 +697,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
                   <button
                     type="button"
                     onClick={() => moveSection(idx, -1)}
-                    className="p-1.5 border border-[#D8C1A3] bg-[#F6E8D4] cursor-pointer"
+                    className="p-1.5 border border-[#D8C1A3] bg-[#FFFFFF] cursor-pointer"
                     aria-label="Subir sección"
                   >
                     <ArrowUp className="w-3.5 h-3.5" />
@@ -705,7 +705,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
                   <button
                     type="button"
                     onClick={() => moveSection(idx, 1)}
-                    className="p-1.5 border border-[#D8C1A3] bg-[#F6E8D4] cursor-pointer"
+                    className="p-1.5 border border-[#D8C1A3] bg-[#FFFFFF] cursor-pointer"
                     aria-label="Bajar sección"
                   >
                     <ArrowDown className="w-3.5 h-3.5" />
@@ -717,7 +717,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
                         prev.map((s) => (s.id === sec.id ? { ...s, visible: !s.visible } : s))
                       )
                     }
-                    className="px-2.5 py-1.5 border border-[#D8C1A3] bg-[#F6E8D4] text-[11px] flex items-center gap-1 cursor-pointer"
+                    className="px-2.5 py-1.5 border border-[#D8C1A3] bg-[#FFFFFF] text-[11px] flex items-center gap-1 cursor-pointer"
                   >
                     {sec.visible ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
                     {sec.visible ? 'Visible' : 'Oculta'}
@@ -743,7 +743,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
                       setSections((prev) => prev.map((s) => (s.id === sec.id ? { ...s, title: e.target.value } : s)))
                     }
                     placeholder="Título de la sección"
-                    className="bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
+                    className="bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
                   />
                   <input
                     value={sec.subtitle || ''}
@@ -751,7 +751,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
                       setSections((prev) => prev.map((s) => (s.id === sec.id ? { ...s, subtitle: e.target.value } : s)))
                     }
                     placeholder="Subtítulo o mensaje"
-                    className="bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
+                    className="bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
                   />
                   <div className="flex gap-2">
                     <input
@@ -760,7 +760,7 @@ export const HeroSectionsTab: React.FC<AppearanceHeroProps> = ({
                         setSections((prev) => prev.map((s) => (s.id === sec.id ? { ...s, ctaLabel: e.target.value } : s)))
                       }
                       placeholder="Texto botón"
-                      className="flex-1 bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
+                      className="flex-1 bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
                     />
                     <input
                       type="color"

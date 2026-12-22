@@ -104,37 +104,37 @@ export const ShippingTab: React.FC<ShippingTabProps> = ({ onNotify, onStoreChang
         </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-[13px]">
+      <form onSubmit={handleSubmit} className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-[13px]">
         <input
           required
           value={form.name}
           onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
           placeholder="Nombre de la zona (ej. Costa Caribe)"
-          className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         />
         <input
           value={form.regions}
           onChange={(e) => setForm((f) => ({ ...f, regions: e.target.value }))}
           placeholder="Ciudades / departamentos cubiertos"
-          className="md:col-span-2 bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="md:col-span-2 bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         />
         <label className="text-[11px] text-[#4F4438] space-y-1">
           <span>Tarifa COP</span>
-          <input type="number" min={0} value={form.rateCop} onChange={(e) => setForm((f) => ({ ...f, rateCop: Number(e.target.value) }))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[#1A1A1A]" />
+          <input type="number" min={0} value={form.rateCop} onChange={(e) => setForm((f) => ({ ...f, rateCop: Number(e.target.value) }))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[#1A1A1A]" />
         </label>
         <label className="text-[11px] text-[#4F4438] space-y-1">
           <span>Envío gratis desde COP (0 = no aplica)</span>
-          <input type="number" min={0} value={form.freeThresholdCop} onChange={(e) => setForm((f) => ({ ...f, freeThresholdCop: Number(e.target.value) }))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[#1A1A1A]" />
+          <input type="number" min={0} value={form.freeThresholdCop} onChange={(e) => setForm((f) => ({ ...f, freeThresholdCop: Number(e.target.value) }))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[#1A1A1A]" />
         </label>
         <label className="text-[11px] text-[#4F4438] space-y-1">
           <span>Tiempo estimado</span>
-          <input value={form.estimatedDays} onChange={(e) => setForm((f) => ({ ...f, estimatedDays: e.target.value }))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[#1A1A1A]" />
+          <input value={form.estimatedDays} onChange={(e) => setForm((f) => ({ ...f, estimatedDays: e.target.value }))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[#1A1A1A]" />
         </label>
         <input
           value={form.carrierHint}
           onChange={(e) => setForm((f) => ({ ...f, carrierHint: e.target.value }))}
           placeholder="Transportadora sugerida (ej. Coordinadora, Servientrega)"
-          className="md:col-span-2 bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="md:col-span-2 bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         />
         <div className="flex items-center justify-between gap-2">
           <label className="flex items-center gap-2 text-[12px] cursor-pointer">
@@ -158,12 +158,12 @@ export const ShippingTab: React.FC<ShippingTabProps> = ({ onNotify, onStoreChang
       {loading ? (
         <p className="text-[13px] text-[#4F4438]">Cargando zonas de envío...</p>
       ) : zones.length === 0 ? (
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-8 text-center text-[13px] text-[#4F4438]">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-8 text-center text-[13px] text-[#4F4438]">
           <Truck className="w-6 h-6 mx-auto mb-2 opacity-40" />
           Sin zonas personalizadas aún. Configura aquí las tarifas reales de tu tienda cuando lo necesites.
         </div>
       ) : (
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] divide-y divide-[#D8C1A3]">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] divide-y divide-[#D8C1A3]">
           {zones.map((z) => (
             <div key={z.id} className="p-4 flex flex-wrap items-center justify-between gap-4">
               <div>
@@ -181,7 +181,7 @@ export const ShippingTab: React.FC<ShippingTabProps> = ({ onNotify, onStoreChang
                 )}
               </div>
               <div className="flex items-center gap-3 text-[12px]">
-                <span className={`font-mono text-[10.5px] uppercase px-2 py-0.5 ${z.active ? 'bg-[#E8F3EC] text-[#1D5B37]' : 'bg-[#E5D2B7] text-[#4F4438]'}`}>
+                <span className={`font-mono text-[10.5px] uppercase px-2 py-0.5 ${z.active ? 'bg-[#E8F3EC] text-[#1D5B37]' : 'bg-[#F2ECE3] text-[#4F4438]'}`}>
                   {z.active ? 'Activa' : 'Inactiva'}
                 </span>
                 <button

@@ -99,7 +99,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
       </section>
 
       {/* Community Gallery & Newsletter */}
-      <section className="py-20 md:py-28 bg-[#F6E8D4] border-b border-[#D8C1A3]">
+      <section className="py-20 md:py-28 bg-[#FFFFFF] border-b border-[#D8C1A3]">
         <div className="max-w-[1440px] mx-auto px-5 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Authorized Community Lookbook */}
           <div className="lg:col-span-7">
@@ -125,7 +125,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               {community.map((photo) => (
-                <figure key={photo.id} className="bg-[#EFE0C9] border border-[#D8C1A3] overflow-hidden">
+                <figure key={photo.id} className="bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden">
                   <div className="aspect-[4/5] overflow-hidden">
                     <img
                       src={photo.imageUrl}
@@ -147,7 +147,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
           </div>
 
           {/* Newsletter & Socials */}
-          <div className="lg:col-span-5 bg-[#EFE0C9] border border-[#D8C1A3] border-t-4 border-t-[#0B4D5C] p-7 md:p-10">
+          <div className="lg:col-span-5 bg-[#FAF8F5] border border-[#D8C1A3] border-t-4 border-t-[#0B4D5C] p-7 md:p-10">
             {tx('newsletter.eyebrow', 'Lista privada de lanzamientos') && (
               <p {...tAttr('newsletter.eyebrow')} className="text-[11px] tracking-[0.16em] uppercase text-[#C4512E] font-medium mb-3">
                 {tx('newsletter.eyebrow', 'Lista privada de lanzamientos')}
@@ -170,7 +170,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder={tx('newsletter.namePlaceholder', 'Tu nombre')}
-                className="w-full bg-[#FBF3E8] border border-[#D8C1A3] px-4 py-3 text-[13px] text-[#1A1A1A] placeholder:text-[#6B5D4D] focus:outline-none focus:border-[#0B4D5C]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-4 py-3 text-[13px] text-[#1A1A1A] placeholder:text-[#6B5D4D] focus:outline-none focus:border-[#0B4D5C]"
               />
               <input
                 type="email"
@@ -178,7 +178,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder={tx('newsletter.emailPlaceholder', 'tu@correo.com')}
-                className="w-full bg-[#FBF3E8] border border-[#D8C1A3] px-4 py-3 text-[13px] text-[#1A1A1A] placeholder:text-[#6B5D4D] focus:outline-none focus:border-[#0B4D5C]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-4 py-3 text-[13px] text-[#1A1A1A] placeholder:text-[#6B5D4D] focus:outline-none focus:border-[#0B4D5C]"
               />
               <button
                 type="submit"
@@ -212,7 +212,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
                   href="https://instagram.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2 border border-[#D8C1A3] bg-[#FBF3E8] text-[#1A1A1A] hover:border-[#0B4D5C] hover:text-[#0B4D5C] transition-colors flex items-center gap-2"
+                  className="px-4 py-2 border border-[#D8C1A3] bg-[#FFFFFF] text-[#1A1A1A] hover:border-[#0B4D5C] hover:text-[#0B4D5C] transition-colors flex items-center gap-2"
                 >
                   <Instagram className="w-3.5 h-3.5" strokeWidth={1.6} />
                   Instagram
@@ -221,7 +221,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
                   href="https://tiktok.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2 border border-[#D8C1A3] bg-[#FBF3E8] text-[#1A1A1A] hover:border-[#0B4D5C] hover:text-[#0B4D5C] transition-colors"
+                  className="px-4 py-2 border border-[#D8C1A3] bg-[#FFFFFF] text-[#1A1A1A] hover:border-[#0B4D5C] hover:text-[#0B4D5C] transition-colors"
                 >
                   TikTok
                 </a>

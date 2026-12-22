@@ -36,7 +36,7 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
     .sort((a, b) => (a.sortOrder ?? 999) - (b.sortOrder ?? 999));
 
   return (
-    <section id="colecciones" className="py-20 md:py-28 bg-[#F6E8D4] border-b border-[#D8C1A3]">
+    <section id="colecciones" className="py-20 md:py-28 bg-[#FFFFFF] border-b border-[#D8C1A3]">
       <div className="max-w-[1440px] mx-auto px-5 md:px-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 md:mb-16">
           <div>
@@ -77,9 +77,9 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
                   onExploreCollection(col.id);
                 }}
               >
-                <div className="relative aspect-[4/5] overflow-hidden bg-[#EFE0C9] border border-[#D8C1A3]">
+                <div className="relative aspect-[4/5] overflow-hidden bg-[#FAF8F5] border border-[#D8C1A3]">
                   {isArtworkFocus ? (
-                    <div className="w-full h-full flex flex-col items-center justify-center p-10 bg-[#EFE0C9] group-hover:bg-[#E5D2B7] transition-colors duration-300">
+                    <div className="w-full h-full flex flex-col items-center justify-center p-10 bg-[#FAF8F5] group-hover:bg-[#F2ECE3] transition-colors duration-300">
                       <span className="absolute top-5 left-5 font-mono text-[11px] text-[#4F4438] tabular-nums">
                         {String(idx + 1).padStart(2, '0')}
                       </span>
@@ -163,7 +163,7 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
                     onClick={() => onTryOnDesign?.(art)}
                     className={`group flex flex-col ${onTryOnDesign ? 'cursor-pointer' : ''}`}
                   >
-                    <div className="relative aspect-[4/5] bg-[#EFE0C9] border border-[#D8C1A3] p-6 flex items-center justify-center overflow-hidden transition-colors duration-300 group-hover:bg-[#E5D2B7]">
+                    <div className="relative aspect-[4/5] bg-[#FAF8F5] border border-[#D8C1A3] p-6 flex items-center justify-center overflow-hidden transition-colors duration-300 group-hover:bg-[#F2ECE3]">
                       <div className="w-full h-full flex items-center justify-center transition-transform duration-500 group-hover:scale-[1.04]">
                         <AuthorArtworkSvg
                           artworkKey={art.artworkKey}
@@ -173,7 +173,7 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
                         />
                       </div>
                       {onTryOnDesign && (
-                        <span className="absolute bottom-3 right-3 px-2.5 py-1 bg-[#F6E8D4]/95 border border-[#D8C1A3] text-[10px] tracking-[0.1em] uppercase text-[#1A1A1A] inline-flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <span className="absolute bottom-3 right-3 px-2.5 py-1 bg-[#FFFFFF]/95 border border-[#D8C1A3] text-[10px] tracking-[0.1em] uppercase text-[#1A1A1A] inline-flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
                           <Sparkles className="w-3 h-3" strokeWidth={1.6} />
                           Probar
                         </span>

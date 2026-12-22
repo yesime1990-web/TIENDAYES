@@ -223,13 +223,13 @@ export const StoreTextsTab: React.FC<StoreTextsTabProps> = ({ onNotify, onStoreC
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Buscar texto, botón, menú, sección o etiqueta..."
-            className="w-full bg-[#F6E8D4] border border-[#D8C1A3] pl-9 pr-3 py-2 text-[13px]"
+            className="w-full bg-[#FFFFFF] border border-[#D8C1A3] pl-9 pr-3 py-2 text-[13px]"
           />
         </div>
         <select
           value={groupFilter}
           onChange={(e) => setGroupFilter(e.target.value)}
-          className="bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+          className="bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[13px]"
         >
           <option value="all">Todas las secciones ({entries.length})</option>
           {groups.map((g) => (
@@ -248,7 +248,7 @@ export const StoreTextsTab: React.FC<StoreTextsTabProps> = ({ onNotify, onStoreC
       </div>
 
       {/* Editable Entries List */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] divide-y divide-[#D8C1A3]">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] divide-y divide-[#D8C1A3]">
         {visible.length === 0 ? (
           <div className="p-8 text-center text-[13px] text-[#4F4438]">
             No hay elementos que coincidan con tu búsqueda.

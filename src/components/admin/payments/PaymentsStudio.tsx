@@ -390,7 +390,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
             className={`px-3.5 py-2 text-[12px] flex items-center gap-1.5 border cursor-pointer transition-colors ${
               subtab === t.id
                 ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                : 'bg-[#F6E8D4] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
+                : 'bg-[#FFFFFF] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
             }`}
           >
             {t.icon}
@@ -446,13 +446,13 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                 {state.methods.map((m, idx) => (
                   <div
                     key={m.id}
-                    className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] flex flex-wrap items-center justify-between gap-4"
+                    className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] flex flex-wrap items-center justify-between gap-4"
                   >
                     <div className="flex items-center gap-3 min-w-0 flex-1">
                       {m.logoUrl && isSafeMediaUrl(m.logoUrl) ? (
                         <img src={m.logoUrl} alt={m.name} className="w-9 h-9 object-contain border border-[#D8C1A3] bg-white p-1" />
                       ) : (
-                        <div className="w-9 h-9 bg-[#EFE0C9] border border-[#D8C1A3] flex items-center justify-center">
+                        <div className="w-9 h-9 bg-[#FAF8F5] border border-[#D8C1A3] flex items-center justify-center">
                           <CreditCard className="w-4 h-4 text-[#4F4438]" />
                         </div>
                       )}
@@ -465,7 +465,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                             </span>
                           )}
                           {!m.active && (
-                            <span className="text-[9.5px] uppercase font-mono bg-[#E5D2B7] text-[#4F4438] px-1.5 py-0.5">
+                            <span className="text-[9.5px] uppercase font-mono bg-[#F2ECE3] text-[#4F4438] px-1.5 py-0.5">
                               Inactivo
                             </span>
                           )}
@@ -562,7 +562,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                     </div>
 
                     {list.length === 0 ? (
-                      <div className="p-8 border border-dashed border-[#D8C1A3] bg-[#F6E8D4] text-center space-y-2">
+                      <div className="p-8 border border-dashed border-[#D8C1A3] bg-[#FFFFFF] text-center space-y-2">
                         <p className="text-[13.5px] font-medium text-[#1A1A1A]">
                           Aún no hay {isWallet ? 'billeteras digitales' : 'cuentas bancarias'} registradas.
                         </p>
@@ -573,7 +573,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                     ) : (
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {list.map((acc) => (
-                          <div key={acc.id} className="p-5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-2">
+                          <div key={acc.id} className="p-5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-2">
                             <div className="flex items-start justify-between gap-3">
                               <div className="flex items-center gap-3">
                                 {acc.logoUrl && isSafeMediaUrl(acc.logoUrl) && (
@@ -590,7 +590,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                                 <img src={acc.qrImageUrl} alt="QR" className="w-12 h-12 object-contain border border-[#D8C1A3] bg-white" />
                               )}
                             </div>
-                            <p className="font-mono text-[14px] text-[#1A1A1A] bg-[#EFE0C9] px-3 py-1.5">
+                            <p className="font-mono text-[14px] text-[#1A1A1A] bg-[#FAF8F5] px-3 py-1.5">
                               {acc.accountNumber}
                             </p>
                             <p className="text-[12.5px] text-[#4F4438]">
@@ -633,7 +633,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
           {/* 4. Payment Gateways Status & Wompi Colombia Preparation (no secrets stored in browser/DB) */}
           {subtab === 'gateways' && (
             <div className="space-y-6">
-              <div className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] text-[13px] text-[#4F4438] leading-relaxed">
+              <div className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] text-[13px] text-[#4F4438] leading-relaxed">
                 Las claves privadas de pasarelas nunca se almacenan ni se muestran en el navegador. Se configuran únicamente como variables seguras del servidor y YES nunca simula pagos aprobados ni muestra botones inactivos en el checkout.
               </div>
 
@@ -662,7 +662,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                     vars: 'MERCADOPAGO_ACCESS_TOKEN',
                   },
                 ].map((gw) => (
-                  <div key={gw.title} className="p-5 bg-[#F6E8D4] border border-[#D8C1A3] space-y-2">
+                  <div key={gw.title} className="p-5 bg-[#FFFFFF] border border-[#D8C1A3] space-y-2">
                     <div className="flex items-center justify-between gap-2">
                       <span
                         className={`text-[10.5px] font-mono uppercase px-2 py-0.5 ${
@@ -681,7 +681,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
               {/* Prepared Wompi Colombia Integration Form */}
               <form
                 onSubmit={handleSaveWompiPrep}
-                className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5"
+                className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#D8C1A3] pb-3">
                   <div>
@@ -696,7 +696,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                     className={`text-[10.5px] font-mono uppercase px-2.5 py-1 ${
                       state.gateways.wompiConfigured && wompiEnabled
                         ? 'bg-[#E8F3EC] text-[#1D5B37]'
-                        : 'bg-[#EFE0C9] text-[#4F4438] border border-[#D8C1A3]'
+                        : 'bg-[#FAF8F5] text-[#4F4438] border border-[#D8C1A3]'
                     }`}
                   >
                     {state.gateways.wompiConfigured && wompiEnabled
@@ -711,7 +711,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                     <select
                       value={wompiEnv}
                       onChange={(e) => setWompiEnv(e.target.value as 'sandbox' | 'production')}
-                      className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+                      className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
                     >
                       <option value="sandbox">Pruebas (Sandbox)</option>
                       <option value="production">Producción</option>
@@ -724,7 +724,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                       value={wompiRedirectUrl}
                       onChange={(e) => setWompiRedirectUrl(e.target.value)}
                       placeholder="https://tu-dominio.com/"
-                      className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[12px]"
+                      className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[12px]"
                     />
                   </label>
 
@@ -736,7 +736,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                       value={wompiPublicRef}
                       onChange={(e) => setWompiPublicRef(e.target.value)}
                       placeholder="pub_test_... o pub_prod_... (dejar vacío hasta tener tu cuenta)"
-                      className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[12px]"
+                      className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[12px]"
                     />
                   </label>
 
@@ -781,7 +781,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                         </div>
                         <span
                           className={`text-[10px] font-mono uppercase px-2 py-0.5 shrink-0 ${
-                            cred.ok ? 'bg-[#E8F3EC] text-[#1D5B37]' : 'bg-[#EFE0C9] text-[#4F4438]'
+                            cred.ok ? 'bg-[#E8F3EC] text-[#1D5B37]' : 'bg-[#FAF8F5] text-[#4F4438]'
                           }`}
                         >
                           {cred.ok ? 'Configurada' : 'Pendiente'}
@@ -822,14 +822,14 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
           {subtab === 'receipts' && (
             <div className="space-y-3">
               {state.receipts.length === 0 ? (
-                <div className="p-8 border border-dashed border-[#D8C1A3] bg-[#F6E8D4] text-center text-[13px] text-[#4F4438]">
+                <div className="p-8 border border-dashed border-[#D8C1A3] bg-[#FFFFFF] text-center text-[13px] text-[#4F4438]">
                   Aún no se han recibido comprobantes de pago de clientes.
                 </div>
               ) : (
                 state.receipts.map((r) => (
                   <div
                     key={r.id}
-                    className="p-4 bg-[#F6E8D4] border border-[#D8C1A3] flex flex-wrap items-center justify-between gap-4"
+                    className="p-4 bg-[#FFFFFF] border border-[#D8C1A3] flex flex-wrap items-center justify-between gap-4"
                   >
                     <div className="space-y-0.5">
                       <p className="text-[13.5px] font-medium text-[#1A1A1A]">
@@ -844,7 +844,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                       {r.note && <p className="text-[12px] text-[#4F4438]">Nota cliente: {r.note}</p>}
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-[11px] font-mono px-2 py-1 bg-[#EFE0C9] border border-[#D8C1A3]">
+                      <span className="text-[11px] font-mono px-2 py-1 bg-[#FAF8F5] border border-[#D8C1A3]">
                         {PAYMENT_STATUS_LABELS[r.status] || r.status}
                       </span>
                       <button
@@ -872,9 +872,9 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                 {state.orders.length === 0 ? (
                   <p className="text-[13px] text-[#4F4438]">Sin pedidos registrados todavía.</p>
                 ) : (
-                  <div className="overflow-x-auto border border-[#D8C1A3] bg-[#F6E8D4]">
+                  <div className="overflow-x-auto border border-[#D8C1A3] bg-[#FFFFFF]">
                     <table className="w-full text-[12.5px]">
-                      <thead className="bg-[#EFE0C9] text-[#4F4438] text-[11px] uppercase tracking-[0.08em]">
+                      <thead className="bg-[#FAF8F5] text-[#4F4438] text-[11px] uppercase tracking-[0.08em]">
                         <tr>
                           <th className="p-3 text-left">Orden</th>
                           <th className="p-3 text-left">Cliente</th>
@@ -941,7 +941,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                                 <button
                                   type="button"
                                   onClick={() => handleChangeOrderPaymentStatus(o.id, 'pago_vencido', 'cancelado')}
-                                  className="px-2 py-0.5 border border-[#6F6B64] text-[#4F4438] bg-[#EFE0C9] hover:opacity-85 cursor-pointer"
+                                  className="px-2 py-0.5 border border-[#6F6B64] text-[#4F4438] bg-[#FAF8F5] hover:opacity-85 cursor-pointer"
                                 >
                                   Cancelado
                                 </button>
@@ -962,9 +962,9 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
                 {state.transactions.length === 0 ? (
                   <p className="text-[13px] text-[#4F4438]">Sin movimientos registrados aún.</p>
                 ) : (
-                  <div className="overflow-x-auto border border-[#D8C1A3] bg-[#F6E8D4]">
+                  <div className="overflow-x-auto border border-[#D8C1A3] bg-[#FFFFFF]">
                     <table className="w-full text-[12px]">
-                      <thead className="bg-[#EFE0C9] text-[#4F4438] text-[10.5px] uppercase">
+                      <thead className="bg-[#FAF8F5] text-[#4F4438] text-[10.5px] uppercase">
                         <tr>
                           <th className="p-2.5 text-left">Fecha</th>
                           <th className="p-2.5 text-left">Orden / Ref</th>
@@ -1000,7 +1000,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/60">
           <form
             onSubmit={handleSaveMethod}
-            className="w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4"
+            className="w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4"
           >
             <div className="flex justify-between items-center border-b border-[#D8C1A3] pb-3">
               <h3 className="font-serif text-2xl text-[#1A1A1A]">
@@ -1157,7 +1157,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/60">
           <form
             onSubmit={handleSaveAccount}
-            className="w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4"
+            className="w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4"
           >
             <div className="flex justify-between items-center border-b border-[#D8C1A3] pb-3">
               <h3 className="font-serif text-2xl text-[#1A1A1A]">
@@ -1295,7 +1295,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
       {/* Private Receipt Review Modal */}
       {previewReceipt && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/70">
-          <div className="w-full max-w-3xl max-h-[92vh] overflow-y-auto bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+          <div className="w-full max-w-3xl max-h-[92vh] overflow-y-auto bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
             <div className="flex justify-between items-center border-b border-[#D8C1A3] pb-3">
               <div>
                 <h3 className="font-serif text-2xl text-[#1A1A1A]">

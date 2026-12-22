@@ -145,8 +145,8 @@ export default function App() {
     const theme = data?.site?.theme;
     if (!theme) return;
     const root = document.documentElement;
-    root.style.setProperty('--yes-bg', theme.bgColor || '#F6E8D4');
-    root.style.setProperty('--yes-surface', theme.surfaceColor || '#EFE0C9');
+    root.style.setProperty('--yes-bg', theme.bgColor || '#FFFFFF');
+    root.style.setProperty('--yes-surface', theme.surfaceColor || '#FAF8F5');
     root.style.setProperty('--yes-ink', theme.inkColor || '#1A1A1A');
     root.style.setProperty('--yes-muted', theme.mutedInkColor || '#4F4438');
     root.style.setProperty('--yes-accent', theme.accentColor || '#C4512E');
@@ -360,7 +360,7 @@ export default function App() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-[#F6E8D4] flex flex-col items-center justify-center gap-5">
+      <div className="min-h-screen bg-[#FFFFFF] flex flex-col items-center justify-center gap-5">
         <img
           src="/assets/aistudio/yes_logo_cebcaf10.png"
           alt="YES"
@@ -375,7 +375,7 @@ export default function App() {
 
   if (error || !data) {
     return (
-      <div className="min-h-screen bg-[#F6E8D4] flex flex-col items-center justify-center px-6 text-center gap-4">
+      <div className="min-h-screen bg-[#FFFFFF] flex flex-col items-center justify-center px-6 text-center gap-4">
         <h1 className="font-serif text-3xl text-[#1A1A1A]">YES — Want It, Own It.</h1>
         <p className="text-[14px] text-[#4F4438]">{error || 'Error al cargar el catálogo.'}</p>
         <button
@@ -532,7 +532,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => scrollToSection(section.ctaTarget || 'catalogo')}
-                  className="mt-4 px-7 py-3.5 bg-[#F6E8D4] text-[#1A1A1A] text-[12px] tracking-[0.14em] uppercase hover:bg-[#E5D2B7] transition-colors cursor-pointer"
+                  className="mt-4 px-7 py-3.5 bg-[#FFFFFF] text-[#1A1A1A] text-[12px] tracking-[0.14em] uppercase hover:bg-[#F2ECE3] transition-colors cursor-pointer"
                 >
                   {section.ctaLabel}
                 </button>
@@ -545,7 +545,7 @@ export default function App() {
           <section
             key={section.id}
             id={section.id}
-            className="py-16 md:py-24 border-b border-[#D8C1A3] bg-[#EFE0C9]"
+            className="py-16 md:py-24 border-b border-[#D8C1A3] bg-[#FAF8F5]"
           >
             <div className="max-w-[1440px] mx-auto px-5 md:px-10 space-y-8">
               <div className="max-w-xl">
@@ -562,7 +562,7 @@ export default function App() {
                 )}
               </div>
               {section.imageUrl && (
-                <div className="aspect-[16/7] overflow-hidden border border-[#D8C1A3] bg-[#E5D2B7]">
+                <div className="aspect-[16/7] overflow-hidden border border-[#D8C1A3] bg-[#F2ECE3]">
                   <img
                     src={section.imageUrl}
                     alt={section.title || section.label}
@@ -578,7 +578,7 @@ export default function App() {
           <section
             key={section.id}
             id={section.id}
-            className="py-16 md:py-24 border-b border-[#D8C1A3] bg-[#F6E8D4]"
+            className="py-16 md:py-24 border-b border-[#D8C1A3] bg-[#FFFFFF]"
           >
             <div className="max-w-[1440px] mx-auto px-5 md:px-10 space-y-8 text-center">
               {section.eyebrow && (
@@ -602,7 +602,7 @@ export default function App() {
           <section
             key={section.id}
             id={section.id}
-            className="py-16 md:py-20 border-b border-[#D8C1A3] bg-[#EFE0C9]"
+            className="py-16 md:py-20 border-b border-[#D8C1A3] bg-[#FAF8F5]"
           >
             <div className="max-w-[680px] mx-auto px-5 text-center space-y-4">
               {section.eyebrow && (
@@ -631,7 +631,7 @@ export default function App() {
                   value={newsletterEmail}
                   onChange={(e) => setNewsletterEmail(e.target.value)}
                   placeholder="tu@correo.com"
-                  className="flex-1 bg-[#F6E8D4] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                  className="flex-1 bg-[#FFFFFF] border border-[#D8C1A3] px-4 py-3 text-[13px]"
                 />
                 <button
                   type="submit"
@@ -651,7 +651,7 @@ export default function App() {
   return (
     <StoreTextsProvider entries={data.storeTexts}>
     <div
-      className="min-h-screen flex flex-col bg-[var(--yes-bg, #F6E8D4)] text-[var(--yes-ink, #1A1A1A)]"
+      className="min-h-screen flex flex-col bg-[var(--yes-bg, #FFFFFF)] text-[var(--yes-ink, #1A1A1A)]"
     >
       <StoreAnnouncementsOverlay />
       <Header
@@ -755,8 +755,8 @@ export default function App() {
             className="fixed inset-0 bg-[#1A1A1A]/55 backdrop-blur-[2px]"
             onClick={() => setActivePage(null)}
           />
-          <article className="relative z-10 w-full max-w-2xl h-full md:h-auto md:max-h-[85vh] bg-[#F6E8D4] border border-[#D8C1A3] overflow-y-auto">
-            <div className="sticky top-0 bg-[#F6E8D4] px-6 py-5 border-b border-[#D8C1A3] flex items-center justify-between">
+          <article className="relative z-10 w-full max-w-2xl h-full md:h-auto md:max-h-[85vh] bg-[#FFFFFF] border border-[#D8C1A3] overflow-y-auto">
+            <div className="sticky top-0 bg-[#FFFFFF] px-6 py-5 border-b border-[#D8C1A3] flex items-center justify-between">
               <div>
                 <p className="text-[11px] font-mono tracking-[0.14em] uppercase text-[#4F4438]">
                   {activePage.category}
@@ -769,7 +769,7 @@ export default function App() {
                 type="button"
                 onClick={() => setActivePage(null)}
                 aria-label="Cerrar página"
-                className="p-2 text-[#1A1A1A] hover:bg-[#E5D2B7] cursor-pointer"
+                className="p-2 text-[#1A1A1A] hover:bg-[#F2ECE3] cursor-pointer"
               >
                 <X className="w-5 h-5" strokeWidth={1.6} />
               </button>

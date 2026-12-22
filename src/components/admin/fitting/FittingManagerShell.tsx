@@ -179,7 +179,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
 
   if (loading || !state) {
     return (
-      <div className="p-10 bg-[#F6E8D4] border border-[#D8C1A3] text-[13px] text-[#4F4438]">
+      <div className="p-10 bg-[#FFFFFF] border border-[#D8C1A3] text-[13px] text-[#4F4438]">
         Cargando YES Virtual Fitting Manager...
       </div>
     );
@@ -195,7 +195,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
   return (
     <div className="space-y-6">
       {/* Header & Draft/Publish Action Bar */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
           <div>
             <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">
@@ -231,7 +231,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
                 type="button"
                 onClick={() => setViewMode('simple')}
                 className={`px-3.5 py-2 uppercase tracking-[0.08em] cursor-pointer ${
-                  viewMode === 'simple' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#F6E8D4] text-[#1A1A1A]'
+                  viewMode === 'simple' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#FFFFFF] text-[#1A1A1A]'
                 }`}
               >
                 Modo sencillo
@@ -240,7 +240,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
                 type="button"
                 onClick={() => setViewMode('advanced')}
                 className={`px-3.5 py-2 uppercase tracking-[0.08em] cursor-pointer ${
-                  viewMode === 'advanced' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#F6E8D4] text-[#1A1A1A]'
+                  viewMode === 'advanced' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#FFFFFF] text-[#1A1A1A]'
                 }`}
               >
                 Modo avanzado
@@ -261,7 +261,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
                 setViewMode('advanced');
                 setSubTab('preview');
               }}
-              className="px-4 py-2.5 border border-[#0B4D5C] text-[11.5px] uppercase tracking-[0.1em] hover:bg-[#EFE0C9] flex items-center gap-1.5 cursor-pointer"
+              className="px-4 py-2.5 border border-[#0B4D5C] text-[11.5px] uppercase tracking-[0.1em] hover:bg-[#FAF8F5] flex items-center gap-1.5 cursor-pointer"
             >
               <Eye className="w-3.5 h-3.5" />
               Previsualizar probador
@@ -300,7 +300,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
 
         {/* Inline Confirmation Dialog for Publish / Discard */}
         {confirmModal && (
-          <div className="p-4 bg-[#EFE0C9] border border-[#0B4D5C] flex flex-wrap items-center justify-between gap-4 text-[12.5px]">
+          <div className="p-4 bg-[#FAF8F5] border border-[#0B4D5C] flex flex-wrap items-center justify-between gap-4 text-[12.5px]">
             <div className="space-y-0.5">
               <p className="font-medium text-[#1A1A1A]">
                 {confirmModal === 'publish'
@@ -328,7 +328,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
               <button
                 type="button"
                 onClick={() => setConfirmModal(null)}
-                className="px-4 py-2 border border-[#D8C1A3] bg-[#F6E8D4] text-[11.5px] uppercase cursor-pointer"
+                className="px-4 py-2 border border-[#D8C1A3] bg-[#FFFFFF] text-[11.5px] uppercase cursor-pointer"
               >
                 Cancelar
               </button>
@@ -338,7 +338,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
 
         {/* Validation Feedback */}
         {(errorIssues.length > 0 || warningIssues.length > 0 || publishErrors) && (
-          <div className={`p-4 border text-[12px] space-y-1 ${errorIssues.length > 0 ? 'bg-[#FBF3ED] border-[#C99B79] text-[#5C3016]' : 'bg-[#EFE0C9] border-[#D8C1A3] text-[#4F4438]'}`}>
+          <div className={`p-4 border text-[12px] space-y-1 ${errorIssues.length > 0 ? 'bg-[#FBF3ED] border-[#C99B79] text-[#5C3016]' : 'bg-[#FAF8F5] border-[#D8C1A3] text-[#4F4438]'}`}>
             <p className="font-medium">
               {errorIssues.length > 0
                 ? `${errorIssues.length} error(es) bloquean la publicación y ${warningIssues.length} advertencia(s).`
@@ -377,7 +377,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
                 className={`px-3.5 py-2 text-[11.5px] flex items-center gap-1.5 border transition-colors cursor-pointer ${
                   subTab === t.id
                     ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                    : 'bg-[#F6E8D4] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
+                    : 'bg-[#FFFFFF] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
                 }`}
               >
                 {t.icon}
@@ -390,22 +390,22 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
           {subTab === 'dashboard' && (
         <div className="space-y-6">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+            <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5">
               <p className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Modelos activos</p>
               <p className="font-serif text-4xl text-[#1A1A1A] mt-2">{activeDraftModels}</p>
               <p className="text-[11.5px] text-[#4F4438] mt-1">de {state.models.length} registrados</p>
             </div>
-            <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+            <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5">
               <p className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Prendas activas</p>
               <p className="font-serif text-4xl text-[#1A1A1A] mt-2">{activeDraftGarments}</p>
               <p className="text-[11.5px] text-[#4F4438] mt-1">de {state.draft.garments.length} configuradas</p>
             </div>
-            <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+            <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5">
               <p className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Colores globales</p>
               <p className="font-serif text-4xl text-[#1A1A1A] mt-2">{activeDraftColors}</p>
               <p className="text-[11.5px] text-[#4F4438] mt-1">de {state.draft.colors.length} creados</p>
             </div>
-            <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+            <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5">
               <p className="text-[10.5px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Diseños YES</p>
               <p className="font-serif text-4xl text-[#1A1A1A] mt-2">{activeDraftDesigns}</p>
               <p className="text-[11.5px] text-[#4F4438] mt-1">de {state.designs.length} protegidos</p>
@@ -413,16 +413,16 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-3">
+            <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-3">
               <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Accesos rápidos</p>
               <div className="grid grid-cols-2 gap-2.5 text-[12px]">
-                <button type="button" onClick={() => setSubTab('models')} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Gestionar modelos</button>
-                <button type="button" onClick={() => setSubTab('masks')} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">Zonas y máscaras</button>
-                <button type="button" onClick={() => setSubTab('garments')} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Gestionar prendas</button>
-                <button type="button" onClick={() => setSubTab('colors')} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Paleta de colores</button>
-                <button type="button" onClick={() => setSubTab('designs')} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Diseños de autor</button>
-                <button type="button" onClick={() => setSubTab('typography')} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">Tipografías y textos</button>
-                <button type="button" onClick={() => setSubTab('associations')} className="p-3 bg-[#EFE0C9] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">Matriz de asociaciones</button>
+                <button type="button" onClick={() => setSubTab('models')} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Gestionar modelos</button>
+                <button type="button" onClick={() => setSubTab('masks')} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">Zonas y máscaras</button>
+                <button type="button" onClick={() => setSubTab('garments')} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Gestionar prendas</button>
+                <button type="button" onClick={() => setSubTab('colors')} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Paleta de colores</button>
+                <button type="button" onClick={() => setSubTab('designs')} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">+ Diseños de autor</button>
+                <button type="button" onClick={() => setSubTab('typography')} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">Tipografías y textos</button>
+                <button type="button" onClick={() => setSubTab('associations')} className="p-3 bg-[#FAF8F5] border border-[#D8C1A3] text-left hover:border-[#0B4D5C] cursor-pointer">Matriz de asociaciones</button>
                 <button type="button" onClick={() => setSubTab('preview')} className="p-3 bg-[#0B4D5C] text-[#F6E8D4] text-left cursor-pointer">Previsualizar borrador</button>
               </div>
               <div className="pt-3 border-t border-[#D8C1A3] flex flex-wrap items-center justify-between gap-2 text-[11.5px] text-[#4F4438]">
@@ -443,7 +443,7 @@ export const FittingManagerShell: React.FC<FittingManagerShellProps> = ({
               </div>
             </div>
 
-            <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-3">
+            <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-3">
               <p className="text-[11px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">Últimos cambios</p>
               {state.fittingLogs.length === 0 ? (
                 <p className="text-[13px] text-[#4F4438]">Aún no hay cambios registrados.</p>

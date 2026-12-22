@@ -93,7 +93,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
       {/* KPI Grid */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3.5">
         {kpis.map((k) => (
-          <div key={k.label} className="bg-[#F6E8D4] border border-[#D8C1A3] p-4 md:p-5">
+          <div key={k.label} className="bg-[#FFFFFF] border border-[#D8C1A3] p-4 md:p-5">
             <p className="text-[11px] uppercase tracking-[0.1em] text-[#4F4438]">{k.label}</p>
             <p className="font-mono text-xl md:text-2xl text-[#1A1A1A] tabular-nums mt-2 truncate">
               {k.val}
@@ -103,7 +103,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
       </div>
 
       {/* Quick Actions */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5">
         <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438] mb-3.5">
           Accesos rápidos
         </p>
@@ -113,7 +113,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
               key={qa.label}
               type="button"
               onClick={() => onJump(qa.tab)}
-              className="px-4 py-2.5 bg-[#EFE0C9] border border-[#D8C1A3] hover:bg-[#0B4D5C] hover:text-[#F6E8D4] hover:border-[#0B4D5C] text-[12px] text-[#1A1A1A] transition-colors flex items-center gap-2 cursor-pointer"
+              className="px-4 py-2.5 bg-[#FAF8F5] border border-[#D8C1A3] hover:bg-[#0B4D5C] hover:text-[#F6E8D4] hover:border-[#0B4D5C] text-[12px] text-[#1A1A1A] transition-colors flex items-center gap-2 cursor-pointer"
             >
               {qa.icon}
               {qa.label}
@@ -124,7 +124,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
 
       {/* Sales Chart + Integration Status */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-8 bg-[#F6E8D4] border border-[#D8C1A3] p-6">
+        <div className="lg:col-span-8 bg-[#FFFFFF] border border-[#D8C1A3] p-6">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
             <div>
               <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438]">
@@ -134,7 +134,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
                 Basado en pedidos reales registrados (excluyendo cancelados).
               </p>
             </div>
-            <div className="flex bg-[#EFE0C9] p-1 gap-1">
+            <div className="flex bg-[#FAF8F5] p-1 gap-1">
               {([
                 { id: 'daily', label: 'Día' },
                 { id: 'weekly', label: 'Semana' },
@@ -161,7 +161,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
                 <div key={i} className="flex-1 flex flex-col items-center justify-end h-full group relative">
                   <div
                     title={`${pt.label}: ${formatCop(pt.totalCop)} (${pt.count} pedidos)`}
-                    className={`w-full transition-all ${pt.totalCop > 0 ? 'bg-[#0B4D5C] group-hover:bg-[#C4512E]' : 'bg-[#E5D2B7]'}`}
+                    className={`w-full transition-all ${pt.totalCop > 0 ? 'bg-[#0B4D5C] group-hover:bg-[#C4512E]' : 'bg-[#F2ECE3]'}`}
                     style={{ height: `${pct}%` }}
                   />
                 </div>
@@ -178,7 +178,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
         </div>
 
         <div className="lg:col-span-4 space-y-6">
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5 space-y-2.5 text-[12.5px]">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5 space-y-2.5 text-[12.5px]">
             <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438] mb-2">
               Estado de integraciones
             </p>
@@ -218,7 +218,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
             </div>
           </div>
 
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5">
             <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438] mb-3">
               Productos más vendidos
             </p>
@@ -240,7 +240,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
             )}
           </div>
 
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-5">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-5">
             <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438] mb-3">
               Colecciones más consultadas
             </p>
@@ -267,7 +267,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({ data, onJump }) => {
       </div>
 
       {/* Recent Activity */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6">
         <div className="flex items-center justify-between mb-4">
           <p className="text-[11px] uppercase tracking-[0.14em] text-[#4F4438]">
             Actividad administrativa reciente

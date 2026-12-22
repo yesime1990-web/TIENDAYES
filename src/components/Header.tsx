@@ -74,7 +74,7 @@ export const Header: React.FC<HeaderProps> = ({
       <header
         className="sticky top-0 z-40 w-full backdrop-blur-md border-b"
         style={{
-          backgroundColor: 'color-mix(in srgb, var(--yes-bg, #F6E8D4) 94%, transparent)',
+          backgroundColor: 'color-mix(in srgb, var(--yes-bg, #FFFFFF) 94%, transparent)',
           borderColor: 'var(--yes-border, #D8C1A3)',
         }}
       >
@@ -136,7 +136,7 @@ export const Header: React.FC<HeaderProps> = ({
               type="button"
               onClick={onOpenSearch}
               aria-label="Buscar prendas"
-              className="p-2.5 hover:bg-[#E5D2B7]/75 transition-colors rounded-none cursor-pointer"
+              className="p-2.5 hover:bg-[#F2ECE3]/75 transition-colors rounded-none cursor-pointer"
               style={{ color: 'var(--yes-ink, #1A1A1A)' }}
             >
               <Search className="w-[18px] h-[18px]" strokeWidth={1.6} />
@@ -145,7 +145,7 @@ export const Header: React.FC<HeaderProps> = ({
               type="button"
               onClick={onOpenAccount}
               aria-label="Mi cuenta"
-              className="p-2.5 hover:bg-[#E5D2B7]/75 transition-colors flex items-center gap-1.5 cursor-pointer"
+              className="p-2.5 hover:bg-[#F2ECE3]/75 transition-colors flex items-center gap-1.5 cursor-pointer"
               style={{ color: 'var(--yes-ink, #1A1A1A)' }}
             >
               <User className="w-[18px] h-[18px]" strokeWidth={1.6} />
@@ -159,7 +159,7 @@ export const Header: React.FC<HeaderProps> = ({
               type="button"
               onClick={onOpenCart}
               aria-label={`Carrito de compras (${cartCount} artículos)`}
-              className="p-2.5 hover:bg-[#E5D2B7]/75 transition-colors flex items-center gap-1.5 cursor-pointer"
+              className="p-2.5 hover:bg-[#F2ECE3]/75 transition-colors flex items-center gap-1.5 cursor-pointer"
               style={{ color: 'var(--yes-ink, #1A1A1A)' }}
             >
               <ShoppingBag className="w-[18px] h-[18px]" strokeWidth={1.6} />
@@ -180,7 +180,7 @@ export const Header: React.FC<HeaderProps> = ({
           <div
             className="relative z-10 w-[82%] max-w-xs h-full flex flex-col justify-between p-6 border-r"
             style={{
-              backgroundColor: 'var(--yes-bg, #F6E8D4)',
+              backgroundColor: 'var(--yes-bg, #FFFFFF)',
               borderColor: 'var(--yes-border, #D8C1A3)',
             }}
           >

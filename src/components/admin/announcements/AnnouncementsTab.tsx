@@ -146,17 +146,17 @@ export const AnnouncementsTab: React.FC<AnnouncementsTabProps> = ({ onNotify, on
         </div>
       )}
 
-      <form onSubmit={handleSubmit} className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-[13px]">
+      <form onSubmit={handleSubmit} className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-[13px]">
         <input
           value={form.title}
           onChange={(e) => setForm((f) => ({ ...f, title: e.target.value }))}
           placeholder="Título breve (ej. Envío gratis)"
-          className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         />
         <select
           value={form.type}
           onChange={(e) => setForm((f) => ({ ...f, type: e.target.value as StoreAnnouncement['type'] }))}
-          className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         >
           <option value="top_bar">Barra superior de anuncios</option>
           <option value="popup">Ventana emergente</option>
@@ -166,7 +166,7 @@ export const AnnouncementsTab: React.FC<AnnouncementsTabProps> = ({ onNotify, on
         <select
           value={form.devices}
           onChange={(e) => setForm((f) => ({ ...f, devices: e.target.value as StoreAnnouncement['devices'] }))}
-          className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         >
           <option value="all">Escritorio y celular</option>
           <option value="desktop">Solo escritorio</option>
@@ -176,24 +176,24 @@ export const AnnouncementsTab: React.FC<AnnouncementsTabProps> = ({ onNotify, on
           value={form.message}
           onChange={(e) => setForm((f) => ({ ...f, message: e.target.value }))}
           placeholder="Mensaje completo del aviso"
-          className="md:col-span-3 bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="md:col-span-3 bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         />
         <input
           value={form.ctaLabel}
           onChange={(e) => setForm((f) => ({ ...f, ctaLabel: e.target.value }))}
           placeholder="Texto del botón/enlace (opcional)"
-          className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         />
         <input
           value={form.ctaUrl}
           onChange={(e) => setForm((f) => ({ ...f, ctaUrl: e.target.value }))}
           placeholder="Enlace o #seccion (opcional)"
-          className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         />
         <select
           value={form.placement}
           onChange={(e) => setForm((f) => ({ ...f, placement: e.target.value as StoreAnnouncement['placement'] }))}
-          className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2"
+          className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2"
         >
           <option value="all">Toda la tienda</option>
           <option value="home">Solo portada</option>
@@ -210,15 +210,15 @@ export const AnnouncementsTab: React.FC<AnnouncementsTabProps> = ({ onNotify, on
         </label>
         <label className="text-[11px] text-[#4F4438] space-y-1">
           <span>Tamaño (px)</span>
-          <input type="number" min={10} max={32} value={form.fontSizePx} onChange={(e) => setForm((f) => ({ ...f, fontSizePx: Number(e.target.value) }))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 font-mono text-[#1A1A1A]" />
+          <input type="number" min={10} max={32} value={form.fontSizePx} onChange={(e) => setForm((f) => ({ ...f, fontSizePx: Number(e.target.value) }))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 font-mono text-[#1A1A1A]" />
         </label>
         <label className="text-[11px] text-[#4F4438] space-y-1">
           <span>Fecha inicio (opcional)</span>
-          <input type="date" value={form.startDate} onChange={(e) => setForm((f) => ({ ...f, startDate: e.target.value }))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[#1A1A1A]" />
+          <input type="date" value={form.startDate} onChange={(e) => setForm((f) => ({ ...f, startDate: e.target.value }))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[#1A1A1A]" />
         </label>
         <label className="text-[11px] text-[#4F4438] space-y-1">
           <span>Fecha fin (opcional)</span>
-          <input type="date" value={form.endDate} onChange={(e) => setForm((f) => ({ ...f, endDate: e.target.value }))} className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[#1A1A1A]" />
+          <input type="date" value={form.endDate} onChange={(e) => setForm((f) => ({ ...f, endDate: e.target.value }))} className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[#1A1A1A]" />
         </label>
         <div className="flex items-end justify-between gap-2">
           <label className="flex items-center gap-2 text-[12px] cursor-pointer pb-2">
@@ -242,18 +242,18 @@ export const AnnouncementsTab: React.FC<AnnouncementsTabProps> = ({ onNotify, on
       {loading ? (
         <p className="text-[13px] text-[#4F4438]">Cargando avisos...</p>
       ) : items.length === 0 ? (
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-8 text-center text-[13px] text-[#4F4438]">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-8 text-center text-[13px] text-[#4F4438]">
           Aún no hay avisos publicados. La tienda conserva su encabezado limpio original hasta que actives uno.
         </div>
       ) : (
         <div className="space-y-3">
           {items.map((a) => (
-            <div key={a.id} className="bg-[#F6E8D4] border border-[#D8C1A3] p-4 flex flex-wrap items-center justify-between gap-4">
+            <div key={a.id} className="bg-[#FFFFFF] border border-[#D8C1A3] p-4 flex flex-wrap items-center justify-between gap-4">
               <div className="space-y-1 min-w-0">
                 <div className="flex items-center gap-2">
                   <span className="w-3 h-3 border border-[#D8C1A3]" style={{ backgroundColor: a.bgColor }} />
                   <p className="font-medium text-[#1A1A1A]">{a.title}</p>
-                  <span className="text-[10px] font-mono uppercase px-1.5 py-0.5 bg-[#E5D2B7] text-[#4F4438]">
+                  <span className="text-[10px] font-mono uppercase px-1.5 py-0.5 bg-[#F2ECE3] text-[#4F4438]">
                     {a.type}
                   </span>
                 </div>

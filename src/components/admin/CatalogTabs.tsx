@@ -355,7 +355,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
         <h1 className="font-serif text-3xl text-[#1A1A1A] mt-1">Colecciones ({data.collections.length})</h1>
       </div>
 
-      <form onSubmit={handleCreate} className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+      <form onSubmit={handleCreate} className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
         <p className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#4F4438]">Nueva colección</p>
         {createError && (
           <div className="px-4 py-2.5 bg-[#F8ECE8] border border-[#E2C2B8] text-[#C4512E] text-[12.5px]">
@@ -368,38 +368,38 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
             value={form.name}
             onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
             placeholder="Nombre de colección *"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
           />
           <input
             value={form.subtitle}
             onChange={(e) => setForm((f) => ({ ...f, subtitle: e.target.value }))}
             placeholder="Subtítulo editorial"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
           />
           <input
             value={form.category}
             onChange={(e) => setForm((f) => ({ ...f, category: e.target.value }))}
             placeholder="Categoría (ej: Cápsula / Temporal)"
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
           />
           <input
             value={form.description}
             onChange={(e) => setForm((f) => ({ ...f, description: e.target.value }))}
             placeholder="Descripción editorial"
-            className="md:col-span-2 bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+            className="md:col-span-2 bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
           />
           <input
             type="date"
             value={form.launchDate}
             onChange={(e) => setForm((f) => ({ ...f, launchDate: e.target.value }))}
-            className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+            className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
           />
         </div>
         <div className="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-[#D8C1A3] text-[12px]">
           <div className="flex flex-wrap items-center gap-4">
             <div className="flex items-center gap-2">
               {form.coverImage && (
-                <div className="relative w-11 h-14 border border-[#D8C1A3] overflow-hidden bg-[#EFE0C9]">
+                <div className="relative w-11 h-14 border border-[#D8C1A3] overflow-hidden bg-[#FAF8F5]">
                   <img src={form.coverImage} alt="Vista previa portada" className="w-full h-full object-cover" />
                   <button
                     type="button"
@@ -411,7 +411,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                   </button>
                 </div>
               )}
-              <label className="px-3.5 py-2 border border-[#D8C1A3] bg-[#EFE0C9] hover:border-[#0B4D5C] cursor-pointer inline-flex items-center gap-1.5">
+              <label className="px-3.5 py-2 border border-[#D8C1A3] bg-[#FAF8F5] hover:border-[#0B4D5C] cursor-pointer inline-flex items-center gap-1.5">
                 <Upload className="w-3.5 h-3.5" />
                 {createUploading === 'cover' ? 'Subiendo...' : form.coverImage ? 'Cambiar portada' : 'Subir portada'}
                 <input
@@ -428,7 +428,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
             </div>
             <div className="flex items-center gap-2">
               {form.bannerUrl && (
-                <div className="relative w-16 h-10 border border-[#D8C1A3] overflow-hidden bg-[#EFE0C9]">
+                <div className="relative w-16 h-10 border border-[#D8C1A3] overflow-hidden bg-[#FAF8F5]">
                   <img src={form.bannerUrl} alt="Vista previa banner" className="w-full h-full object-cover" />
                   <button
                     type="button"
@@ -440,7 +440,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                   </button>
                 </div>
               )}
-              <label className="px-3.5 py-2 border border-[#D8C1A3] bg-[#EFE0C9] hover:border-[#0B4D5C] cursor-pointer inline-flex items-center gap-1.5">
+              <label className="px-3.5 py-2 border border-[#D8C1A3] bg-[#FAF8F5] hover:border-[#0B4D5C] cursor-pointer inline-flex items-center gap-1.5">
                 <Upload className="w-3.5 h-3.5" />
                 {createUploading === 'banner' ? 'Subiendo...' : form.bannerUrl ? 'Cambiar banner' : 'Banner opcional'}
                 <input
@@ -486,9 +486,9 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
               onDragStart={() => setDragId(col.id)}
               onDragOver={(e) => e.preventDefault()}
               onDrop={() => void handleDropReorder(col.id)}
-              className="bg-[#F6E8D4] border border-[#D8C1A3] flex flex-col justify-between overflow-hidden cursor-grab active:cursor-grabbing"
+              className="bg-[#FFFFFF] border border-[#D8C1A3] flex flex-col justify-between overflow-hidden cursor-grab active:cursor-grabbing"
             >
-              <div className="relative aspect-[16/10] bg-[#EFE0C9] border-b border-[#D8C1A3] overflow-hidden flex items-center justify-center">
+              <div className="relative aspect-[16/10] bg-[#FAF8F5] border-b border-[#D8C1A3] overflow-hidden flex items-center justify-center">
                 {showPhoto ? (
                   <img src={col.coverImage} alt={col.name} className="w-full h-full object-cover object-top" />
                 ) : col.artworkKey ? (
@@ -498,7 +498,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                 ) : (
                   <span className="text-[11px] font-mono text-[#4F4438]">Sin portada</span>
                 )}
-                <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#F6E8D4]/95 border border-[#D8C1A3] text-[10px] font-mono text-[#1A1A1A] flex items-center gap-1">
+                <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#FFFFFF]/95 border border-[#D8C1A3] text-[10px] font-mono text-[#1A1A1A] flex items-center gap-1">
                   <GripVertical className="w-3 h-3" />#{col.sortOrder} · {col.active ? 'Activa' : 'Oculta'}
                 </span>
                 {col.isLimited && (
@@ -556,7 +556,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
       {/* Modal: Editar colección */}
       {editing && (
         <div className="fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4 overflow-y-auto">
-          <form onSubmit={handleSaveEdit} className="bg-[#F6E8D4] border border-[#0B4D5C] w-full max-w-2xl p-6 space-y-5 shadow-xl my-6">
+          <form onSubmit={handleSaveEdit} className="bg-[#FFFFFF] border border-[#0B4D5C] w-full max-w-2xl p-6 space-y-5 shadow-xl my-6">
             <div className="flex items-start justify-between gap-4 border-b border-[#D8C1A3] pb-3">
               <div>
                 <p className="text-[10.5px] font-mono uppercase tracking-[0.12em] text-[#C4512E]">Editar colección existente</p>
@@ -582,7 +582,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                   title={!isOwner ? 'Solo el administrador principal puede cambiar el nombre.' : undefined}
                   value={editing.name}
                   onChange={(e) => setEditing((p) => (p ? { ...p, name: e.target.value, dirty: true } : null))}
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A] disabled:opacity-60"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A] disabled:opacity-60"
                 />
               </label>
               <label className="text-[11px] font-mono uppercase tracking-[0.08em] text-[#4F4438] space-y-1">
@@ -590,7 +590,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                 <input
                   value={editing.subtitle}
                   onChange={(e) => setEditing((p) => (p ? { ...p, subtitle: e.target.value, dirty: true } : null))}
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A]"
                 />
               </label>
               <label className="md:col-span-2 text-[11px] font-mono uppercase tracking-[0.08em] text-[#4F4438] space-y-1">
@@ -601,7 +601,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                   title={!isOwner ? 'Solo el administrador principal puede cambiar la descripción.' : undefined}
                   value={editing.description}
                   onChange={(e) => setEditing((p) => (p ? { ...p, description: e.target.value, dirty: true } : null))}
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A] disabled:opacity-60"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A] disabled:opacity-60"
                 />
               </label>
               <label className="text-[11px] font-mono uppercase tracking-[0.08em] text-[#4F4438] space-y-1">
@@ -609,7 +609,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                 <input
                   value={editing.category}
                   onChange={(e) => setEditing((p) => (p ? { ...p, category: e.target.value, dirty: true } : null))}
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-sans normal-case text-[#1A1A1A]"
                 />
               </label>
               <div className="grid grid-cols-2 gap-3">
@@ -620,7 +620,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                     min={1}
                     value={editing.sortOrder}
                     onChange={(e) => setEditing((p) => (p ? { ...p, sortOrder: Number(e.target.value), dirty: true } : null))}
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-mono text-[#1A1A1A]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13.5px] font-mono text-[#1A1A1A]"
                   />
                 </label>
                 <label className="text-[11px] font-mono uppercase tracking-[0.08em] text-[#4F4438] space-y-1">
@@ -629,7 +629,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                     type="date"
                     value={editing.launchDate}
                     onChange={(e) => setEditing((p) => (p ? { ...p, launchDate: e.target.value, dirty: true } : null))}
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-2 text-[12.5px] font-sans text-[#1A1A1A]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-2 text-[12.5px] font-sans text-[#1A1A1A]"
                   />
                 </label>
               </div>
@@ -638,7 +638,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-[#D8C1A3]">
               <div className="space-y-2">
                 <p className="text-[11px] font-mono uppercase tracking-[0.08em] text-[#4F4438]">Fotografía de portada</p>
-                <div className="aspect-[4/3] bg-[#EFE0C9] border border-[#D8C1A3] overflow-hidden flex items-center justify-center">
+                <div className="aspect-[4/3] bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden flex items-center justify-center">
                   {!editing.removeCoverImage && editing.coverImage && isSafeMediaUrl(editing.coverImage) ? (
                     <img src={editing.coverImage} alt="Portada" className="w-full h-full object-cover object-top" />
                   ) : editing.original.artworkKey && (editing.removeCoverImage || !editing.coverImage) ? (
@@ -677,7 +677,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
 
               <div className="space-y-2">
                 <p className="text-[11px] font-mono uppercase tracking-[0.08em] text-[#4F4438]">Banner opcional</p>
-                <div className="aspect-[4/3] bg-[#EFE0C9] border border-[#D8C1A3] overflow-hidden flex items-center justify-center">
+                <div className="aspect-[4/3] bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden flex items-center justify-center">
                   {!editing.removeBannerImage && editing.bannerUrl && isSafeMediaUrl(editing.bannerUrl) ? (
                     <img src={editing.bannerUrl} alt="Banner" className="w-full h-full object-cover" />
                   ) : (
@@ -685,7 +685,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                   )}
                 </div>
                 <div className="flex flex-wrap gap-2 text-[11px]">
-                  <label className="px-3 py-1.5 border border-[#D8C1A3] bg-[#EFE0C9] uppercase tracking-[0.08em] cursor-pointer hover:border-[#0B4D5C]">
+                  <label className="px-3 py-1.5 border border-[#D8C1A3] bg-[#FAF8F5] uppercase tracking-[0.08em] cursor-pointer hover:border-[#0B4D5C]">
                     {editing.uploading === 'banner' ? 'Subiendo...' : editing.bannerUrl && !editing.removeBannerImage ? 'Reemplazar' : 'Subir banner'}
                     <input
                       type="file"
@@ -749,7 +749,7 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
       {/* Modal: Confirmar eliminación */}
       {confirmDelete && (
         <div className="fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
-          <div className="bg-[#F6E8D4] border border-[#0B4D5C] w-full max-w-sm p-6 space-y-4 shadow-xl">
+          <div className="bg-[#FFFFFF] border border-[#0B4D5C] w-full max-w-sm p-6 space-y-4 shadow-xl">
             <h3 className="font-serif text-xl text-[#1A1A1A]">¿Eliminar "{confirmDelete.name}"?</h3>
             <p className="text-[13px] text-[#5F5B54]">
               La colección dejará de aparecer en el menú público y el administrador.
@@ -1126,7 +1126,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
         )}
       </div>
 
-      <form onSubmit={handleSubmit} className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-5">
+      <form onSubmit={handleSubmit} className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-5">
         <div className="flex items-center justify-between border-b border-[#D8C1A3] pb-3">
           <p className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#4F4438]">
             {editingId ? 'Editar ficha de producto' : 'Crear nuevo producto / prenda'}
@@ -1150,7 +1150,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={form.name}
               onChange={(e) => patchForm((p) => ({ ...p, name: e.target.value }))}
               placeholder="Ej. Camiseta Oversize Cartagena"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A] disabled:opacity-60"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A] disabled:opacity-60"
             />
           </label>
           <label className="text-[11px] text-[#4F4438] space-y-1">
@@ -1159,7 +1159,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={form.sku}
               onChange={(e) => patchForm((p) => ({ ...p, sku: e.target.value }))}
               placeholder="Auto si lo dejas vacío"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] font-mono text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] font-mono text-[#1A1A1A]"
             />
           </label>
           <label className="text-[11px] text-[#4F4438] space-y-1">
@@ -1167,7 +1167,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
             <select
               value={form.collectionId}
               onChange={(e) => patchForm((p) => ({ ...p, collectionId: e.target.value }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             >
               {data.collections.map((c) => (
                 <option key={c.id} value={c.id}>{c.name}</option>
@@ -1187,7 +1187,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
                   sizes: nextCat === 'accesorios' ? [] : p.sizes.length > 0 ? p.sizes : ['XS', 'S', 'M', 'L', 'XL'],
                 }));
               }}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             >
               <option value="camisetas">Camisetas</option>
               <option value="tops">Tops</option>
@@ -1199,7 +1199,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
             <select
               value={form.silhouette}
               onChange={(e) => patchForm((p) => ({ ...p, silhouette: e.target.value as GarmentSilhouette }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             >
               <option value="camiseta_clasica">Camiseta Clásica</option>
               <option value="camiseta_oversize">Camiseta Oversize</option>
@@ -1220,7 +1220,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
             <select
               value={form.gender}
               onChange={(e) => patchForm((p) => ({ ...p, gender: e.target.value as '' | 'hombre' | 'mujer' | 'unisex' }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             >
               <option value="">Sin especificar</option>
               <option value="mujer">Mujer</option>
@@ -1235,7 +1235,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={form.subcategory}
               onChange={(e) => patchForm((p) => ({ ...p, subcategory: e.target.value }))}
               placeholder="Ej. Oversize, Clásica, Editorial"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             />
           </label>
           <label className="text-[11px] text-[#4F4438] space-y-1">
@@ -1246,7 +1246,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               required
               value={form.priceCop}
               onChange={(e) => patchForm((p) => ({ ...p, priceCop: Number(e.target.value) }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2 text-[13px] font-mono text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2 text-[13px] font-mono text-[#1A1A1A]"
             />
           </label>
           <label className="text-[11px] text-[#4F4438] space-y-1">
@@ -1256,7 +1256,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               min={0}
               value={form.promoPriceCop}
               onChange={(e) => patchForm((p) => ({ ...p, promoPriceCop: Number(e.target.value) }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2 text-[13px] font-mono text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2 text-[13px] font-mono text-[#1A1A1A]"
             />
           </label>
 
@@ -1267,7 +1267,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               min={0}
               value={form.stock}
               onChange={(e) => patchForm((p) => ({ ...p, stock: Number(e.target.value) }))}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2 text-[13px] font-mono text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2 text-[13px] font-mono text-[#1A1A1A]"
             />
           </label>
           <label className="md:col-span-2 text-[11px] text-[#4F4438] space-y-1">
@@ -1276,7 +1276,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={form.composition}
               onChange={(e) => patchForm((p) => ({ ...p, composition: e.target.value }))}
               placeholder="Ej. 100% Algodón orgánico peinado — 240 gsm"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             />
           </label>
 
@@ -1286,7 +1286,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={form.shortDescription}
               onChange={(e) => patchForm((p) => ({ ...p, shortDescription: e.target.value }))}
               placeholder="Resumen breve de una línea para fichas y tarjetas"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             />
           </label>
           <label className="text-[11px] text-[#4F4438] space-y-1">
@@ -1295,7 +1295,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={form.sizeGuideText}
               onChange={(e) => patchForm((p) => ({ ...p, sizeGuideText: e.target.value }))}
               placeholder="Ej. Corte relajado, elige tu talla habitual"
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
             />
           </label>
 
@@ -1308,7 +1308,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={form.description}
               onChange={(e) => patchForm((p) => ({ ...p, description: e.target.value }))}
               placeholder={editingId && !isOwner ? 'Descripción (solo rol Administrador)' : 'Detalles editoriales, corte, acabados y cuidados de la prenda'}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A] disabled:opacity-60"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A] disabled:opacity-60"
             />
           </label>
         </div>
@@ -1334,7 +1334,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
                   className={`px-3.5 py-1.5 text-[12px] font-mono border cursor-pointer transition-colors ${
                     active
                       ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                      : 'bg-[#EFE0C9] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
+                      : 'bg-[#FAF8F5] text-[#4F4438] border-[#D8C1A3] hover:border-[#0B4D5C]'
                   }`}
                 >
                   {sz}
@@ -1388,7 +1388,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
               value={newColor.name}
               onChange={(e) => setNewColor((p) => ({ ...p, name: e.target.value }))}
               placeholder="Ej. Arena, Grafito, Terracota..."
-              className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-1.5 text-[12.5px] w-52"
+              className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-1.5 text-[12.5px] w-52"
             />
             <input
               type="color"
@@ -1420,7 +1420,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
             {showVariantStock && (
               <div className="overflow-x-auto border border-[#D8C1A3] bg-white">
                 <table className="w-full text-[11.5px]">
-                  <thead className="bg-[#EFE0C9] text-[#4F4438]">
+                  <thead className="bg-[#FAF8F5] text-[#4F4438]">
                     <tr>
                       <th className="p-2 text-left">Color</th>
                       {form.sizes.map((sz) => (
@@ -1453,7 +1453,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
                                     return { ...p, variantStock: next };
                                   });
                                 }}
-                                className="w-14 bg-[#EFE0C9] border border-[#D8C1A3] px-1.5 py-1 text-center font-mono"
+                                className="w-14 bg-[#FAF8F5] border border-[#D8C1A3] px-1.5 py-1 text-center font-mono"
                               />
                             </td>
                           );
@@ -1491,7 +1491,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
         <div className="pt-3 border-t border-[#D8C1A3] space-y-4">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="border border-[#D8C1A3] bg-white p-3 flex items-center gap-3">
-              <div className="w-16 h-20 bg-[#EFE0C9] border border-[#D8C1A3] overflow-hidden flex items-center justify-center shrink-0">
+              <div className="w-16 h-20 bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden flex items-center justify-center shrink-0">
                 {form.frontImageUrl ? (
                   <img src={form.frontImageUrl} alt="Frente" className="w-full h-full object-cover" />
                 ) : (
@@ -1528,7 +1528,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
             </div>
 
             <div className="border border-[#D8C1A3] bg-white p-3 flex items-center gap-3">
-              <div className="w-16 h-20 bg-[#EFE0C9] border border-[#D8C1A3] overflow-hidden flex items-center justify-center shrink-0">
+              <div className="w-16 h-20 bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden flex items-center justify-center shrink-0">
                 {form.backImageUrl ? (
                   <img src={form.backImageUrl} alt="Espalda" className="w-full h-full object-cover" />
                 ) : (
@@ -1595,7 +1595,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
                 const isMain = url === form.frontImageUrl;
                 return (
                   <div key={`${url}-${idx}`} className={`border p-1.5 bg-white space-y-1.5 ${isMain ? 'border-[#0B4D5C] ring-1 ring-[#0B4D5C]' : 'border-[#D8C1A3]'}`}>
-                    <div className="aspect-square bg-[#EFE0C9] overflow-hidden relative">
+                    <div className="aspect-square bg-[#FAF8F5] overflow-hidden relative">
                       <img src={url} alt={`Foto ${idx + 1}`} className="w-full h-full object-cover" />
                       {isMain && (
                         <span className="absolute top-1 left-1 bg-[#0B4D5C] text-white text-[9px] font-mono px-1.5 py-0.5 uppercase">
@@ -1695,9 +1695,9 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
         </div>
       </form>
 
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] overflow-x-auto">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] overflow-x-auto">
         <table className="w-full text-[13px]">
-          <thead className="bg-[#E5D2B7] text-left text-[11px] uppercase tracking-[0.1em] text-[#4F4438]">
+          <thead className="bg-[#F2ECE3] text-left text-[11px] uppercase tracking-[0.1em] text-[#4F4438]">
             <tr>
               <th className="p-3.5">Prenda</th>
               <th className="p-3.5">SKU</th>
@@ -1712,7 +1712,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
             {data.products.map((p) => (
               <tr key={p.id}>
                 <td className="p-3.5 flex items-center gap-3">
-                  <div className="w-10 h-12 bg-[#EFE0C9] border border-[#D8C1A3] shrink-0 overflow-hidden">
+                  <div className="w-10 h-12 bg-[#FAF8F5] border border-[#D8C1A3] shrink-0 overflow-hidden">
                     <GarmentVisual silhouette={p.silhouette} colorHex={p.colors[0]?.hex || '#F3EFE7'} externalPhotoUrl={p.frontImageUrl} />
                   </div>
                   <div className="min-w-0">
@@ -1765,7 +1765,7 @@ export const ProductsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotif
 
       {confirmDelete && (
         <div className="fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
-          <div className="bg-[#F6E8D4] border border-[#0B4D5C] w-full max-w-sm p-6 space-y-4 shadow-xl">
+          <div className="bg-[#FFFFFF] border border-[#0B4D5C] w-full max-w-sm p-6 space-y-4 shadow-xl">
             <h3 className="font-serif text-xl text-[#1A1A1A]">¿Eliminar "{confirmDelete.name}"?</h3>
             <p className="text-[13px] text-[#5F5B54]">
               Se quitará del catálogo público y del probador virtual de forma permanente.
@@ -2247,7 +2247,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
           <span className="px-3 py-1 bg-[#E7F0E8] text-[#214B29] border border-[#C6DBC9]">
             {publishedCount} publicadas en probador
           </span>
-          <span className="px-3 py-1 bg-[#EFE0C9] text-[#5F5B54] border border-[#D8C1A3]">
+          <span className="px-3 py-1 bg-[#FAF8F5] text-[#5F5B54] border border-[#D8C1A3]">
             {hiddenCount} ocultas / borrador
           </span>
         </div>
@@ -2267,8 +2267,8 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
           const file = e.dataTransfer.files?.[0];
           void handleQuickFileSelected(file);
         }}
-        className={`bg-[#F6E8D4] border p-6 space-y-5 transition-colors ${
-          isDraggingUpload ? 'border-[#0B4D5C] bg-[#EFE0C9]' : 'border-[#D8C1A3]'
+        className={`bg-[#FFFFFF] border p-6 space-y-5 transition-colors ${
+          isDraggingUpload ? 'border-[#0B4D5C] bg-[#FAF8F5]' : 'border-[#D8C1A3]'
         }`}
       >
         <div className="flex flex-wrap items-start justify-between gap-4">
@@ -2307,7 +2307,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
         )}
 
         {!quickUpload ? (
-          <label className="flex flex-col items-center justify-center gap-2 border border-dashed border-[#D8C1A3] bg-[#EFE0C9]/60 py-10 px-4 text-center cursor-pointer hover:border-[#0B4D5C] transition-colors">
+          <label className="flex flex-col items-center justify-center gap-2 border border-dashed border-[#D8C1A3] bg-[#FAF8F5]/60 py-10 px-4 text-center cursor-pointer hover:border-[#0B4D5C] transition-colors">
             <ImagePlus className="w-7 h-7 text-[#C4512E]" />
             <span className="text-[13px] text-[#1A1A1A] font-medium">
               Haz clic aquí para elegir una imagen desde tu computador
@@ -2365,7 +2365,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                   value={quickUpload.name}
                   onChange={(e) => setQuickUpload((prev) => (prev ? { ...prev, name: e.target.value } : null))}
                   placeholder="Ej. Flor Caribeña, Logo Dorado..."
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px] text-[#1A1A1A] focus:outline-none focus:border-[#0B4D5C]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[14px] text-[#1A1A1A] focus:outline-none focus:border-[#0B4D5C]"
                 />
               </div>
 
@@ -2377,7 +2377,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                   <select
                     value={quickUpload.collectionId}
                     onChange={(e) => setQuickUpload((prev) => (prev ? { ...prev, collectionId: e.target.value } : null))}
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
                   >
                     <option value="">Sin colección asignada</option>
                     {data.collections.map((c) => (
@@ -2393,7 +2393,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                     value={quickUpload.description}
                     onChange={(e) => setQuickUpload((prev) => (prev ? { ...prev, description: e.target.value } : null))}
                     placeholder="Ej. Inspirada en Cartagena"
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px] text-[#1A1A1A]"
                   />
                 </div>
               </div>
@@ -2459,7 +2459,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
       </form>
 
       {/* Formulario editorial completo existente (conservado intacto) */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3]">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3]">
         <button
           type="button"
           onClick={() => setShowFullForm((v) => !v)}
@@ -2470,13 +2470,13 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
         </button>
         {showFullForm && (
           <form onSubmit={handleCreate} className="p-6 pt-2 border-t border-[#D8C1A3] grid grid-cols-1 md:grid-cols-3 gap-4">
-            <input required value={form.title} onChange={(e) => setForm((d) => ({ ...d, title: e.target.value }))} placeholder="Título de la obra *" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]" />
-            <input value={form.category} onChange={(e) => setForm((d) => ({ ...d, category: e.target.value }))} placeholder="Categoría" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]" />
-            <select value={form.collectionId} onChange={(e) => setForm((d) => ({ ...d, collectionId: e.target.value }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]">
+            <input required value={form.title} onChange={(e) => setForm((d) => ({ ...d, title: e.target.value }))} placeholder="Título de la obra *" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]" />
+            <input value={form.category} onChange={(e) => setForm((d) => ({ ...d, category: e.target.value }))} placeholder="Categoría" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]" />
+            <select value={form.collectionId} onChange={(e) => setForm((d) => ({ ...d, collectionId: e.target.value }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]">
               <option value="">Sin colección asignada</option>
               {data.collections.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
             </select>
-            <input value={form.authorNote} onChange={(e) => setForm((d) => ({ ...d, authorNote: e.target.value }))} placeholder="Nota editorial / historia del diseño" className="md:col-span-3 bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]" />
+            <input value={form.authorNote} onChange={(e) => setForm((d) => ({ ...d, authorNote: e.target.value }))} placeholder="Nota editorial / historia del diseño" className="md:col-span-3 bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]" />
             <div className="md:col-span-3 flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-[#D8C1A3] text-[12px]">
               <div className="flex flex-wrap items-center gap-4">
                 <input type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" onChange={async (e) => { const f = e.target.files?.[0]; if (f) { const u = await readFileAsDataUrl(f); setForm((d) => ({ ...d, imageDataUrl: u })); } }} />
@@ -2502,7 +2502,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
             type="button"
             onClick={() => setFilterMode('all')}
             className={`px-3.5 py-1.5 border cursor-pointer ${
-              filterMode === 'all' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] text-[#1A1A1A] border-[#D8C1A3]'
+              filterMode === 'all' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] text-[#1A1A1A] border-[#D8C1A3]'
             }`}
           >
             Todas ({orderedDesigns.length})
@@ -2511,7 +2511,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
             type="button"
             onClick={() => setFilterMode('published')}
             className={`px-3.5 py-1.5 border cursor-pointer ${
-              filterMode === 'published' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] text-[#1A1A1A] border-[#D8C1A3]'
+              filterMode === 'published' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] text-[#1A1A1A] border-[#D8C1A3]'
             }`}
           >
             Publicadas ({publishedCount})
@@ -2520,7 +2520,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
             type="button"
             onClick={() => setFilterMode('hidden')}
             className={`px-3.5 py-1.5 border cursor-pointer ${
-              filterMode === 'hidden' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] text-[#1A1A1A] border-[#D8C1A3]'
+              filterMode === 'hidden' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] text-[#1A1A1A] border-[#D8C1A3]'
             }`}
           >
             Ocultas ({hiddenCount})
@@ -2548,7 +2548,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                 if (filterMode === 'all') void handleDropReorder(d.id);
               }}
               onDragEnd={() => setDragDesignId(null)}
-              className={`bg-[#F6E8D4] border p-4 flex flex-col justify-between gap-3 transition-opacity ${
+              className={`bg-[#FFFFFF] border p-4 flex flex-col justify-between gap-3 transition-opacity ${
                 dragDesignId === d.id ? 'opacity-40 border-[#0B4D5C]' : 'border-[#D8C1A3]'
               }`}
             >
@@ -2592,7 +2592,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                   )}
                 </div>
 
-                <div className={`aspect-[5/6] p-3 border border-[#D8C1A3] flex items-center justify-center ${d.previewImageUrl ? CHECKER_BG_CLASS : 'bg-[#EFE0C9]'}`}>
+                <div className={`aspect-[5/6] p-3 border border-[#D8C1A3] flex items-center justify-center ${d.previewImageUrl ? CHECKER_BG_CLASS : 'bg-[#FAF8F5]'}`}>
                   <AuthorArtworkSvg artworkKey={d.artworkKey} previewImageUrl={d.previewImageUrl} title={d.title} watermarked />
                 </div>
               </div>
@@ -2603,7 +2603,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                 </p>
                 <p className="font-medium text-[#1A1A1A] text-[14px] truncate" title={d.title}>{d.title}</p>
                 <div className="flex flex-wrap gap-2 pt-1.5 text-[10px] font-mono uppercase">
-                  <span className={`px-1.5 py-0.5 border ${d.showInCollections ? 'bg-[#E7F0E8] text-[#214B29] border-[#C6DBC9]' : 'bg-[#EFE0C9] text-[#4F4438] border-[#D8C1A3]'}`}>
+                  <span className={`px-1.5 py-0.5 border ${d.showInCollections ? 'bg-[#E7F0E8] text-[#214B29] border-[#C6DBC9]' : 'bg-[#FAF8F5] text-[#4F4438] border-[#D8C1A3]'}`}>
                     {d.showInCollections ? 'En Colecciones' : 'Solo galería'}
                   </span>
                 </div>
@@ -2642,7 +2642,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                   onClick={() => void handleTogglePublishTryOn(d)}
                   className={`w-full py-1.5 text-[11px] uppercase tracking-[0.06em] border flex items-center justify-center gap-1.5 cursor-pointer ${
                     isPublished
-                      ? 'border-[#D8C1A3] bg-[#EFE0C9] text-[#5F5B54] hover:border-[#0B4D5C]'
+                      ? 'border-[#D8C1A3] bg-[#FAF8F5] text-[#5F5B54] hover:border-[#0B4D5C]'
                       : 'border-[#0B4D5C] bg-[#0B4D5C] text-[#F6E8D4] hover:opacity-90'
                   }`}
                 >
@@ -2670,7 +2670,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
       </div>
 
       {filteredDesigns.length === 0 && (
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] py-12 px-6 text-center text-[13px] text-[#4F4438]">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] py-12 px-6 text-center text-[13px] text-[#4F4438]">
           No hay imágenes en esta vista.
         </div>
       )}
@@ -2678,7 +2678,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
       {/* Modal: Editar imagen (nombre, foto y publicación) */}
       {editing && (
         <div className="fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
-          <form onSubmit={handleSaveEdit} className="bg-[#F6E8D4] border border-[#0B4D5C] w-full max-w-lg p-6 space-y-5 shadow-xl">
+          <form onSubmit={handleSaveEdit} className="bg-[#FFFFFF] border border-[#0B4D5C] w-full max-w-lg p-6 space-y-5 shadow-xl">
             <div className="flex items-start justify-between gap-4 border-b border-[#D8C1A3] pb-3">
               <div>
                 <p className="text-[10.5px] font-mono uppercase tracking-[0.12em] text-[#C4512E]">Editar diseño</p>
@@ -2735,7 +2735,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                     required
                     value={editing.title}
                     onChange={(e) => setEditing((prev) => (prev ? { ...prev, title: e.target.value } : null))}
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13.5px]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13.5px]"
                   />
                 </div>
                 <div>
@@ -2745,7 +2745,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                   <select
                     value={editing.collectionId}
                     onChange={(e) => setEditing((prev) => (prev ? { ...prev, collectionId: e.target.value } : null))}
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
                   >
                     <option value="">Sin colección asignada</option>
                     {data.collections.map((c) => (
@@ -2761,7 +2761,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
                     rows={2}
                     value={editing.description}
                     onChange={(e) => setEditing((prev) => (prev ? { ...prev, description: e.target.value } : null))}
-                    className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]"
+                    className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]"
                   />
                 </div>
                 {editing.newImageName && (
@@ -2805,7 +2805,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
       {/* Modal: Vista previa antes de reemplazar imagen */}
       {pendingReplace && (
         <div className="fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
-          <div className="bg-[#F6E8D4] border border-[#0B4D5C] w-full max-w-md p-6 space-y-4 shadow-xl">
+          <div className="bg-[#FFFFFF] border border-[#0B4D5C] w-full max-w-md p-6 space-y-4 shadow-xl">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-[10.5px] font-mono uppercase tracking-[0.12em] text-[#C4512E]">Vista previa</p>
@@ -2839,7 +2839,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
       {/* Modal: Confirmación antes de eliminar */}
       {confirmDelete && (
         <div className="fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4">
-          <div className="bg-[#F6E8D4] border border-[#0B4D5C] w-full max-w-sm p-6 space-y-4 shadow-xl">
+          <div className="bg-[#FFFFFF] border border-[#0B4D5C] w-full max-w-sm p-6 space-y-4 shadow-xl">
             <h3 className="font-serif text-xl text-[#1A1A1A]">¿Eliminar "{confirmDelete.title}"?</h3>
             <p className="text-[13px] text-[#5F5B54]">
               Esta imagen se quitará de la galería y dejará de aparecer en el probador virtual.
@@ -3027,33 +3027,33 @@ export const ModelsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify,
         <h1 className="font-serif text-3xl text-[#1A1A1A]">Modelos virtuales ({data.models.length})</h1>
       </div>
 
-      <form onSubmit={handleCreate} className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-4 gap-4">
-        <input required value={form.name} onChange={(e) => setForm((m) => ({ ...m, name: e.target.value }))} placeholder="Nombre *" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
-        <input value={form.code} onChange={(e) => setForm((m) => ({ ...m, code: e.target.value }))} placeholder="ID / Código (ej: YES-M3)" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
-        <select value={form.gender} onChange={(e) => setForm((m) => ({ ...m, gender: e.target.value as 'masculino' | 'femenino' | 'unisex' }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+      <form onSubmit={handleCreate} className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 grid grid-cols-1 md:grid-cols-4 gap-4">
+        <input required value={form.name} onChange={(e) => setForm((m) => ({ ...m, name: e.target.value }))} placeholder="Nombre *" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <input value={form.code} onChange={(e) => setForm((m) => ({ ...m, code: e.target.value }))} placeholder="ID / Código (ej: YES-M3)" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <select value={form.gender} onChange={(e) => setForm((m) => ({ ...m, gender: e.target.value as 'masculino' | 'femenino' | 'unisex' }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
           <option value="femenino">Femenino</option>
           <option value="masculino">Masculino</option>
           <option value="unisex">Unisex</option>
         </select>
-        <select value={form.line} onChange={(e) => setForm((m) => ({ ...m, line: e.target.value as ModelLine }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+        <select value={form.line} onChange={(e) => setForm((m) => ({ ...m, line: e.target.value as ModelLine }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
           <option value="editorial">Línea Editorial</option>
           <option value="natural">Línea Natural y Diversa</option>
         </select>
-        <select value={form.bodyType} onChange={(e) => setForm((m) => ({ ...m, bodyType: e.target.value as ModelBodyType }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+        <select value={form.bodyType} onChange={(e) => setForm((m) => ({ ...m, bodyType: e.target.value as ModelBodyType }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
           <option value="delgada">Complexión delgada</option>
           <option value="atletica">Complexión atlética</option>
           <option value="media">Complexión media</option>
           <option value="curvy">Complexión curvy</option>
         </select>
-        <select value={form.skinTone} onChange={(e) => setForm((m) => ({ ...m, skinTone: e.target.value as ModelSkinTone }))} className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]">
+        <select value={form.skinTone} onChange={(e) => setForm((m) => ({ ...m, skinTone: e.target.value as ModelSkinTone }))} className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]">
           <option value="claro">Tono claro</option>
           <option value="medio">Tono medio</option>
           <option value="oliva">Tono oliva</option>
           <option value="moreno">Tono moreno</option>
           <option value="oscuro">Tono oscuro</option>
         </select>
-        <input value={form.hairStyle} onChange={(e) => setForm((m) => ({ ...m, hairStyle: e.target.value }))} placeholder="Estilo cabello" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
-        <input value={form.heightLabel} onChange={(e) => setForm((m) => ({ ...m, heightLabel: e.target.value }))} placeholder="Estatura (ej: 1.72 m)" className="bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <input value={form.hairStyle} onChange={(e) => setForm((m) => ({ ...m, hairStyle: e.target.value }))} placeholder="Estilo cabello" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
+        <input value={form.heightLabel} onChange={(e) => setForm((m) => ({ ...m, heightLabel: e.target.value }))} placeholder="Estatura (ej: 1.72 m)" className="bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2 text-[13px]" />
 
         <div className="md:col-span-4 space-y-3 pt-3 border-t border-[#D8C1A3]">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -3067,7 +3067,7 @@ export const ModelsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify,
                   onChange={(e) => handlePickFormFile('imageDataUrl', e.currentTarget)}
                 />
               </label>
-              <label className="px-4 py-2.5 border border-[#D8C1A3] bg-[#EFE0C9] text-[#1A1A1A] text-[11px] font-mono uppercase tracking-[0.08em] cursor-pointer hover:border-[#0B4D5C] inline-flex items-center gap-2">
+              <label className="px-4 py-2.5 border border-[#D8C1A3] bg-[#FAF8F5] text-[#1A1A1A] text-[11px] font-mono uppercase tracking-[0.08em] cursor-pointer hover:border-[#0B4D5C] inline-flex items-center gap-2">
                 Espalda (opcional)
                 <input
                   type="file"
@@ -3128,8 +3128,8 @@ export const ModelsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify,
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {data.models.map((m) => (
-          <div key={m.id} className="bg-[#F6E8D4] border border-[#D8C1A3] overflow-hidden flex flex-col justify-between">
-            <div className="aspect-[3/4] bg-[#E5D2B7] overflow-hidden flex items-center justify-center">
+          <div key={m.id} className="bg-[#FFFFFF] border border-[#D8C1A3] overflow-hidden flex flex-col justify-between">
+            <div className="aspect-[3/4] bg-[#F2ECE3] overflow-hidden flex items-center justify-center">
               {m.imageUrl ? (
                 <img src={m.imageUrl} alt={m.name} className="w-full h-full object-cover object-top" />
               ) : (
@@ -3214,7 +3214,7 @@ export const ModelsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify,
 
       {pendingPhoto && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65">
-          <div className="w-full max-w-2xl bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+          <div className="w-full max-w-2xl bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
             <div className="border-b border-[#D8C1A3] pb-3">
               <h3 className="font-serif text-2xl text-[#1A1A1A]">
                 Confirmar imagen de {pendingPhoto.model.name}
@@ -3224,7 +3224,7 @@ export const ModelsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify,
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-1.5">
                 <p className="text-[10.5px] font-mono uppercase text-[#4F4438]">Fotografía anterior</p>
-                <div className="aspect-[3/4] bg-[#E5D2B7] border border-[#D8C1A3] flex items-center justify-center overflow-hidden">
+                <div className="aspect-[3/4] bg-[#F2ECE3] border border-[#D8C1A3] flex items-center justify-center overflow-hidden">
                   {pendingPhoto.model.imageUrl ? (
                     <img src={pendingPhoto.model.imageUrl} alt="Anterior" className="w-full h-full object-cover object-top" />
                   ) : (
@@ -3234,7 +3234,7 @@ export const ModelsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify,
               </div>
               <div className="space-y-1.5">
                 <p className="text-[10.5px] font-mono uppercase text-[#1A1A1A]">Nueva fotografía</p>
-                <div className="aspect-[3/4] bg-[#E5D2B7] border-2 border-[#0B4D5C] flex items-center justify-center overflow-hidden">
+                <div className="aspect-[3/4] bg-[#F2ECE3] border-2 border-[#0B4D5C] flex items-center justify-center overflow-hidden">
                   <img src={pendingPhoto.dataUrl} alt="Nueva" className="w-full h-full object-cover object-top" />
                 </div>
               </div>

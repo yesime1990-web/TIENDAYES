@@ -81,7 +81,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-0 md:p-6">
       <div className="fixed inset-0 bg-[#1A1A1A]/55 backdrop-blur-[2px]" onClick={onClose} />
-      <div className="relative z-10 w-full max-w-2xl h-full md:h-auto md:max-h-[88vh] bg-[#F6E8D4] border border-[#D8C1A3] overflow-y-auto">
+      <div className="relative z-10 w-full max-w-2xl h-full md:h-auto md:max-h-[88vh] bg-[#FFFFFF] border border-[#D8C1A3] overflow-y-auto">
         <div className="px-6 py-5 border-b border-[#D8C1A3] flex items-center justify-between">
           <div>
             <p {...tAttr('account.eyebrow')} className="text-[11px] tracking-[0.14em] uppercase text-[#4F4438]">
@@ -91,7 +91,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
               {user ? `Hola, ${user.name}` : mode === 'login' ? 'Iniciar sesión' : 'Crear cuenta YES'}
             </h2>
           </div>
-          <button type="button" onClick={onClose} className="p-2 text-[#1A1A1A] hover:bg-[#E5D2B7] cursor-pointer">
+          <button type="button" onClick={onClose} className="p-2 text-[#1A1A1A] hover:bg-[#F2ECE3] cursor-pointer">
             <X className="w-5 h-5" strokeWidth={1.6} />
           </button>
         </div>
@@ -134,20 +134,20 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="Nombre completo"
-                      className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                      className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
                     />
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <input
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="WhatsApp / Celular"
-                        className="bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                        className="bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
                       />
                       <input
                         value={city}
                         onChange={(e) => setCity(e.target.value)}
                         placeholder="Ciudad"
-                        className="bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                        className="bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
                       />
                     </div>
                   </>
@@ -158,7 +158,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Correo electrónico"
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
                 />
                 <input
                   required
@@ -167,7 +167,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder={mode === 'register' ? 'Contraseña (mínimo 8 caracteres)' : 'Contraseña'}
-                  className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-4 py-3 text-[13px]"
+                  className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-4 py-3 text-[13px]"
                 />
 
                 {error && (
@@ -187,7 +187,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
             </>
           ) : (
             <div className="space-y-6">
-              <div className="flex items-center justify-between p-4 bg-[#EFE0C9] border border-[#D8C1A3]">
+              <div className="flex items-center justify-between p-4 bg-[#FAF8F5] border border-[#D8C1A3]">
                 <div className="text-[13px]">
                   <p className="font-medium text-[#1A1A1A]">{user.email}</p>
                   <p className="text-[#4F4438]">{user.city || 'Colombia'} · {user.phone || 'Sin teléfono'}</p>

@@ -90,7 +90,7 @@ export const RichContentRenderer: React.FC<RichContentRendererProps> = ({
               <div
                 key={block.id}
                 style={style}
-                className="p-4 bg-[#EFE0C9] border-l-2 border-[#0B4D5C] text-[13.5px] leading-relaxed text-[#1A1A1A]"
+                className="p-4 bg-[#FAF8F5] border-l-2 border-[#0B4D5C] text-[13.5px] leading-relaxed text-[#1A1A1A]"
               >
                 {block.text}
               </div>

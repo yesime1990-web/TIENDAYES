@@ -235,7 +235,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
     placement === 'espalda' ? 'back' : placement === 'manga' ? 'sleeve' : 'front';
 
   return (
-    <section id="personalizar" className="py-20 md:py-28 bg-[#F6E8D4] border-b border-[#D8C1A3]">
+    <section id="personalizar" className="py-20 md:py-28 bg-[#FFFFFF] border-b border-[#D8C1A3]">
       <div className="max-w-[1440px] mx-auto px-5 md:px-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 pb-8 border-b border-[#D8C1A3]">
           <div>
@@ -261,7 +261,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
           {/* LEFT: Live interactive mockup stage */}
           <div className="lg:col-span-7">
             <div className="flex items-center justify-between mb-3">
-              <div className="flex items-center gap-1 bg-[#EFE0C9] p-1">
+              <div className="flex items-center gap-1 bg-[#FAF8F5] p-1">
                 {(['pecho', 'espalda', 'manga'] as const).map((pos) => (
                   <button
                     key={pos}
@@ -287,7 +287,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
               onPointerMove={handlePointerMove}
               onPointerUp={handlePointerUp}
               onPointerCancel={handlePointerUp}
-              className="relative aspect-[4/4.3] bg-[#EFE0C9] border border-[#D8C1A3] flex items-center justify-center p-4 md:p-8 cursor-move select-none touch-none"
+              className="relative aspect-[4/4.3] bg-[#FAF8F5] border border-[#D8C1A3] flex items-center justify-center p-4 md:p-8 cursor-move select-none touch-none"
             >
               <GarmentVisual
                 silhouette={silhouette}
@@ -358,7 +358,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                 className={`mt-4 p-3.5 border text-[12.5px] flex items-start gap-2.5 ${
                   dpiStatus === 'low'
                     ? 'bg-[#FBF3ED] border-[#C99B79] text-[#5C3016]'
-                    : 'bg-[#EFE0C9] border-[#D8C1A3] text-[#1A1A1A]'
+                    : 'bg-[#FAF8F5] border-[#D8C1A3] text-[#1A1A1A]'
                 }`}
               >
                 {dpiStatus === 'low' ? (
@@ -393,7 +393,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
           </div>
 
           {/* RIGHT: Controls */}
-          <div className="lg:col-span-5 bg-[#EFE0C9] border border-[#D8C1A3] p-6 md:p-7 space-y-6">
+          <div className="lg:col-span-5 bg-[#FAF8F5] border border-[#D8C1A3] p-6 md:p-7 space-y-6">
             {/* Garment type */}
             <div>
               <p className="text-[11px] tracking-[0.14em] uppercase text-[#4F4438] mb-2">
@@ -408,7 +408,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                     className={`py-2.5 px-2.5 border text-[12px] transition-colors cursor-pointer ${
                       silhouette === g.silhouette
                         ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                        : 'bg-[#F6E8D4] border-[#D8C1A3] text-[#1A1A1A] hover:border-[#0B4D5C]'
+                        : 'bg-[#FFFFFF] border-[#D8C1A3] text-[#1A1A1A] hover:border-[#0B4D5C]'
                     }`}
                   >
                     {g.label}
@@ -458,7 +458,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                         className={`min-w-[40px] h-9 px-2 border font-mono text-[11px] transition-colors cursor-pointer ${
                           size === s
                             ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                            : 'bg-[#F6E8D4] border-[#D8C1A3] text-[#1A1A1A]'
+                            : 'bg-[#FFFFFF] border-[#D8C1A3] text-[#1A1A1A]'
                         }`}
                       >
                         {s}
@@ -511,7 +511,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                       key={d.id}
                       type="button"
                       onClick={() => setSelectedDesignId(d.id)}
-                      className={`p-1.5 bg-[#F6E8D4] border aspect-square cursor-pointer ${
+                      className={`p-1.5 bg-[#FFFFFF] border aspect-square cursor-pointer ${
                         selectedDesignId === d.id
                           ? 'border-[#0B4D5C] ring-1 ring-[#0B4D5C]'
                           : 'border-[#D8C1A3]'
@@ -539,7 +539,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                   <button
                     type="button"
                     onClick={() => uploadInputRef.current?.click()}
-                    className="w-full py-5 border border-dashed border-[#9E978B] bg-[#F6E8D4] hover:border-[#0B4D5C] transition-colors flex flex-col items-center justify-center gap-1.5 text-[12px] text-[#4F4438] cursor-pointer"
+                    className="w-full py-5 border border-dashed border-[#9E978B] bg-[#FFFFFF] hover:border-[#0B4D5C] transition-colors flex flex-col items-center justify-center gap-1.5 text-[12px] text-[#4F4438] cursor-pointer"
                   >
                     <Upload className="w-4 h-4 text-[#1A1A1A]" strokeWidth={1.6} />
                     <span>
@@ -577,13 +577,13 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                 value={customText}
                 onChange={(e) => setCustomText(e.target.value)}
                 placeholder="Ej: Want It, Own It."
-                className="w-full bg-[#F6E8D4] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
+                className="w-full bg-[#FFFFFF] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px] text-[#1A1A1A]"
               />
               <div className="grid grid-cols-3 gap-2">
                 <select
                   value={textFont}
                   onChange={(e) => setTextFont(e.target.value as 'serif' | 'sans' | 'mono')}
-                  className="bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-2 text-[12px]"
+                  className="bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-2 text-[12px]"
                 >
                   <option value="serif">Serif Editorial</option>
                   <option value="sans">Sans Urbana</option>
@@ -594,7 +594,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                   value={textColor}
                   onChange={(e) => setTextColor(e.target.value)}
                   aria-label="Color del texto"
-                  className="w-full h-[34px] border border-[#D8C1A3] bg-[#F6E8D4] px-1 cursor-pointer"
+                  className="w-full h-[34px] border border-[#D8C1A3] bg-[#FFFFFF] px-1 cursor-pointer"
                 />
                 <input
                   type="number"
@@ -603,7 +603,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                   value={textSize}
                   onChange={(e) => setTextSize(Number(e.target.value))}
                   aria-label="Tamaño de texto"
-                  className="bg-[#F6E8D4] border border-[#D8C1A3] px-2.5 py-2 text-[12px] font-mono"
+                  className="bg-[#FFFFFF] border border-[#D8C1A3] px-2.5 py-2 text-[12px] font-mono"
                 />
               </div>
             </div>
@@ -643,7 +643,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
             </div>
 
             {saveMessage && (
-              <p className="text-[12px] text-[#1A1A1A] bg-[#F6E8D4] border border-[#D8C1A3] p-2.5">
+              <p className="text-[12px] text-[#1A1A1A] bg-[#FFFFFF] border border-[#D8C1A3] p-2.5">
                 {saveMessage}
               </p>
             )}
@@ -665,7 +665,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                     if (!baseProduct) return;
                     onTryOnCustom(baseProduct, buildConfig());
                   }}
-                  className="w-full py-3.5 bg-[#EFE0C9] border border-[#0B4D5C] text-[#1A1A1A] text-[11.5px] tracking-[0.12em] uppercase hover:bg-[#E7E2D8] transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full py-3.5 bg-[#FAF8F5] border border-[#0B4D5C] text-[#1A1A1A] text-[11.5px] tracking-[0.12em] uppercase hover:bg-[#E7E2D8] transition-colors flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Sparkles className="w-3.5 h-3.5" strokeWidth={1.6} />
                   Probar en YES Virtual Fitting
@@ -675,7 +675,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                 type="button"
                 disabled={saving}
                 onClick={handleSaveDesign}
-                className="w-full py-3 border border-[#D8C1A3] text-[#1A1A1A] text-[11.5px] tracking-[0.12em] uppercase hover:border-[#0B4D5C] hover:bg-[#E5D2B7] transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3 border border-[#D8C1A3] text-[#1A1A1A] text-[11.5px] tracking-[0.12em] uppercase hover:border-[#0B4D5C] hover:bg-[#F2ECE3] transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Bookmark className="w-3.5 h-3.5" strokeWidth={1.6} />
                 {saving ? 'Guardando...' : user ? 'Guardar en mi cuenta' : 'Inicia sesión para guardar'}

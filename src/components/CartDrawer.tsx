@@ -89,7 +89,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex justify-end">
       <div className="fixed inset-0 bg-[#1A1A1A]/50 backdrop-blur-[2px]" onClick={onClose} />
-      <aside className="relative z-10 w-full max-w-md bg-[#F6E8D4] h-full flex flex-col border-l border-[#D8C1A3]">
+      <aside className="relative z-10 w-full max-w-md bg-[#FFFFFF] h-full flex flex-col border-l border-[#D8C1A3]">
         {/* Header */}
         <div className="px-6 py-5 border-b border-[#D8C1A3] flex items-center justify-between">
           <div>
@@ -102,7 +102,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
             type="button"
             onClick={onClose}
             aria-label="Cerrar bolsa"
-            className="p-2 text-[#1A1A1A] hover:bg-[#E5D2B7] cursor-pointer"
+            className="p-2 text-[#1A1A1A] hover:bg-[#F2ECE3] cursor-pointer"
           >
             <X className="w-5 h-5" strokeWidth={1.6} />
           </button>
@@ -110,7 +110,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
         {/* Free shipping progress */}
         {items.length > 0 && (
-          <div className="px-6 py-3.5 bg-[#EFE0C9] border-b border-[#D8C1A3]">
+          <div className="px-6 py-3.5 bg-[#FAF8F5] border-b border-[#D8C1A3]">
             <div className="flex items-center gap-2 text-[12px] text-[#1A1A1A] mb-2">
               <Truck className="w-3.5 h-3.5 shrink-0" strokeWidth={1.6} />
               {remainingForFree === 0 ? (
@@ -154,7 +154,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
           ) : (
             items.map((item) => (
               <div key={item.key} className="py-5 flex gap-4">
-                <div className="w-20 h-24 bg-[#EFE0C9] border border-[#D8C1A3] shrink-0 overflow-hidden">
+                <div className="w-20 h-24 bg-[#FAF8F5] border border-[#D8C1A3] shrink-0 overflow-hidden">
                   <GarmentVisual
                     silhouette={item.customDesign?.silhouette || item.silhouette}
                     colorHex={item.colorHex}
@@ -210,7 +210,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                       <button
                         type="button"
                         onClick={() => onUpdateQty(item.key, -1)}
-                        className="px-2 py-1 text-[#1A1A1A] hover:bg-[#EFE0C9] cursor-pointer"
+                        className="px-2 py-1 text-[#1A1A1A] hover:bg-[#FAF8F5] cursor-pointer"
                       >
                         <Minus className="w-3 h-3" />
                       </button>
@@ -220,7 +220,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                       <button
                         type="button"
                         onClick={() => onUpdateQty(item.key, 1)}
-                        className="px-2 py-1 text-[#1A1A1A] hover:bg-[#EFE0C9] cursor-pointer"
+                        className="px-2 py-1 text-[#1A1A1A] hover:bg-[#FAF8F5] cursor-pointer"
                       >
                         <Plus className="w-3 h-3" />
                       </button>
@@ -237,10 +237,10 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
         {/* Footer totals */}
         {items.length > 0 && (
-          <div className="px-6 py-5 border-t border-[#D8C1A3] bg-[#EFE0C9] space-y-3">
+          <div className="px-6 py-5 border-t border-[#D8C1A3] bg-[#FAF8F5] space-y-3">
             {/* Promo code input */}
             {appliedPromo ? (
-              <div className="flex items-center justify-between gap-2 px-3 py-2 bg-[#F6E8D4] border border-[#0B4D5C] text-[12px]">
+              <div className="flex items-center justify-between gap-2 px-3 py-2 bg-[#FFFFFF] border border-[#0B4D5C] text-[12px]">
                 <span className="flex items-center gap-1.5 text-[#1A1A1A] truncate">
                   <Tag className="w-3.5 h-3.5 shrink-0" />
                   <strong className="font-mono">{appliedPromo.code}</strong>
@@ -264,7 +264,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                       setPromoError(null);
                     }}
                     placeholder={tx('cart.promoPlaceholder', 'Código promocional')}
-                    className="flex-1 bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[12px] font-mono uppercase"
+                    className="flex-1 bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[12px] font-mono uppercase"
                   />
                   <button
                     type="submit"

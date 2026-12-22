@@ -98,7 +98,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
 
   if (!model) {
     return (
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-8 text-[13px] text-[#4F4438]">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-8 text-[13px] text-[#4F4438]">
         Agrega primero al menos un modelo en &quot;Mis modelos&quot; para configurar máscaras y zonas de estampado.
       </div>
     );
@@ -240,7 +240,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
   return (
     <div className="space-y-6">
       {/* Header & Model Picker */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 flex flex-wrap items-end justify-between gap-4">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 flex flex-wrap items-end justify-between gap-4">
         <div className="flex flex-wrap items-end gap-4">
           <label className="text-[12.5px] space-y-1 min-w-[240px]">
             <span className="text-[#4F4438] font-mono uppercase text-[10.5px] tracking-[0.12em]">
@@ -249,7 +249,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
             <select
               value={model.id}
               onChange={(e) => setSelectedModelId(e.target.value)}
-              className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3 py-2.5 text-[13px]"
+              className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3 py-2.5 text-[13px]"
             >
               {state.models.map((m) => (
                 <option key={m.id} value={m.id}>
@@ -268,7 +268,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                 setPaintMode(false);
               }}
               className={`px-4 py-2.5 cursor-pointer ${
-                side === 'front' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#F6E8D4]'
+                side === 'front' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#FFFFFF]'
               }`}
             >
               Frente
@@ -281,7 +281,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                 setPaintMode(false);
               }}
               className={`px-4 py-2.5 cursor-pointer ${
-                side === 'back' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#F6E8D4]'
+                side === 'back' ? 'bg-[#0B4D5C] text-[#F6E8D4]' : 'bg-[#FFFFFF]'
               }`}
             >
               Espalda
@@ -302,7 +302,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* LEFT: Interactive Stage Preview */}
-        <div className="lg:col-span-5 bg-[#F6E8D4] border border-[#D8C1A3] p-5 space-y-4">
+        <div className="lg:col-span-5 bg-[#FFFFFF] border border-[#D8C1A3] p-5 space-y-4">
           <div className="flex items-center justify-between">
             <p className="text-[11px] font-mono uppercase tracking-[0.12em] text-[#4F4438]">
               Vista previa en vivo ({side === 'front' ? 'Frente' : 'Espalda'})
@@ -312,7 +312,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
             </span>
           </div>
 
-          <div className="relative aspect-[3/4] w-full bg-[#E5D2B7] border border-[#D8C1A3] overflow-hidden select-none">
+          <div className="relative aspect-[3/4] w-full bg-[#F2ECE3] border border-[#D8C1A3] overflow-hidden select-none">
             <img
               src={basePhotoUrl}
               alt={model.name}
@@ -379,7 +379,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
 
           {/* Paint controls */}
           {paintMode && (
-            <div className="p-3.5 bg-[#EFE0C9] border border-[#D8C1A3] space-y-3 text-[12px]">
+            <div className="p-3.5 bg-[#FAF8F5] border border-[#D8C1A3] space-y-3 text-[12px]">
               <p className="font-medium text-[#1A1A1A]">
                 Pinta únicamente sobre la tela de la camiseta (en blanco). Deja fuera rostro, cuello, cabello, manos y fondo.
               </p>
@@ -388,7 +388,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                   type="button"
                   onClick={() => setBrushTool('brush')}
                   className={`px-3 py-1.5 border flex items-center gap-1.5 cursor-pointer ${
-                    brushTool === 'brush' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] border-[#D8C1A3]'
+                    brushTool === 'brush' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] border-[#D8C1A3]'
                   }`}
                 >
                   <Brush className="w-3.5 h-3.5" /> Pintar
@@ -397,7 +397,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                   type="button"
                   onClick={() => setBrushTool('eraser')}
                   className={`px-3 py-1.5 border flex items-center gap-1.5 cursor-pointer ${
-                    brushTool === 'eraser' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#F6E8D4] border-[#D8C1A3]'
+                    brushTool === 'eraser' ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]' : 'bg-[#FFFFFF] border-[#D8C1A3]'
                   }`}
                 >
                   <Eraser className="w-3.5 h-3.5" /> Borrar
@@ -425,7 +425,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                 <button
                   type="button"
                   onClick={handleClearPaintedCanvas}
-                  className="px-3 py-1.5 border border-[#D8C1A3] bg-[#F6E8D4] text-[11px] cursor-pointer"
+                  className="px-3 py-1.5 border border-[#D8C1A3] bg-[#FFFFFF] text-[11px] cursor-pointer"
                 >
                   Limpiar lienzo
                 </button>
@@ -463,7 +463,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                       type="button"
                       onClick={() => setPreviewColorHex(c.hex)}
                       className={`inline-flex items-center gap-1.5 px-2.5 py-1 border text-[11px] cursor-pointer ${
-                        previewColorHex === c.hex ? 'border-[#0B4D5C] bg-[#EFE0C9] font-medium' : 'border-[#D8C1A3]'
+                        previewColorHex === c.hex ? 'border-[#0B4D5C] bg-[#FAF8F5] font-medium' : 'border-[#D8C1A3]'
                       }`}
                     >
                       <span
@@ -486,7 +486,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
         {/* RIGHT: Mask Upload + Print Zone Controls */}
         <div className="lg:col-span-7 space-y-6">
           {/* Shirt Mask Card */}
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <h3 className="font-serif text-xl text-[#1A1A1A]">
@@ -499,7 +499,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
               <button
                 type="button"
                 onClick={() => setPaintMode((v) => !v)}
-                className="px-4 py-2 border border-[#0B4D5C] text-[11.5px] uppercase tracking-[0.08em] flex items-center gap-1.5 cursor-pointer hover:bg-[#EFE0C9]"
+                className="px-4 py-2 border border-[#0B4D5C] text-[11.5px] uppercase tracking-[0.08em] flex items-center gap-1.5 cursor-pointer hover:bg-[#FAF8F5]"
               >
                 <Brush className="w-3.5 h-3.5" />
                 {paintMode ? 'Cerrar pincel' : 'Pintar máscara'}
@@ -522,13 +522,13 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                   />
                 </div>
               ) : (
-                <div className="w-20 h-24 bg-[#EFE0C9] border border-dashed border-[#B8B1A5] flex items-center justify-center text-[10px] text-[#4F4438] text-center p-1 shrink-0">
+                <div className="w-20 h-24 bg-[#FAF8F5] border border-dashed border-[#B8B1A5] flex items-center justify-center text-[10px] text-[#4F4438] text-center p-1 shrink-0">
                   Sin máscara
                 </div>
               )}
 
               <div className="space-y-2 text-[12px]">
-                <label className="inline-flex items-center gap-2 px-4 py-2 bg-[#EFE0C9] border border-[#D8C1A3] hover:border-[#0B4D5C] cursor-pointer">
+                <label className="inline-flex items-center gap-2 px-4 py-2 bg-[#FAF8F5] border border-[#D8C1A3] hover:border-[#0B4D5C] cursor-pointer">
                   <Upload className="w-3.5 h-3.5" />
                   <span>{activeMaskUrl ? 'Reemplazar archivo de máscara' : 'Subir archivo de máscara'}</span>
                   <input
@@ -577,7 +577,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
           </div>
 
           {/* Print Zones Editor */}
-          <div className="bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4">
+          <div className="bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <h3 className="font-serif text-xl text-[#1A1A1A]">Zonas de estampado del modelo</h3>
@@ -606,7 +606,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                   className={`px-3 py-1.5 text-[11.5px] border cursor-pointer ${
                     activeZoneKey === z.key
                       ? 'bg-[#0B4D5C] text-[#F6E8D4] border-[#0B4D5C]'
-                      : 'bg-[#EFE0C9] border-[#D8C1A3] text-[#4F4438]'
+                      : 'bg-[#FAF8F5] border-[#D8C1A3] text-[#4F4438]'
                   }`}
                 >
                   {z.label}
@@ -644,7 +644,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                       max={max}
                       value={currentZone[field]}
                       onChange={(e) => updateCurrentZone({ [field]: Number(e.target.value) || min })}
-                      className="w-16 bg-[#EFE0C9] border border-[#D8C1A3] px-2 py-1 font-mono text-[11.5px]"
+                      className="w-16 bg-[#FAF8F5] border border-[#D8C1A3] px-2 py-1 font-mono text-[11.5px]"
                     />
                   </div>
                 </label>
@@ -669,7 +669,7 @@ export const FittingMasksZonesTab: React.FC<Props> = ({ state, onRefresh, onNoti
                         onChange={(e) =>
                           setGarmentArea((prev) => ({ ...prev, [field]: Number(e.target.value) || 10 }))
                         }
-                        className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-2.5 py-1.5 font-mono"
+                        className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-2.5 py-1.5 font-mono"
                       />
                     </label>
                   ))}

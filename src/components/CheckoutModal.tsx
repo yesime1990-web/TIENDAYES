@@ -295,8 +295,8 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-0 md:p-6">
       <div className="fixed inset-0 bg-[#1A1A1A]/60 backdrop-blur-[2px]" onClick={onClose} />
-      <div className="relative z-10 w-full max-w-[1040px] h-full md:h-auto md:max-h-[92vh] bg-[#F6E8D4] border border-[#D8C1A3] overflow-y-auto">
-        <div className="sticky top-0 z-20 bg-[#F6E8D4] px-6 py-4 border-b border-[#D8C1A3] flex items-center justify-between">
+      <div className="relative z-10 w-full max-w-[1040px] h-full md:h-auto md:max-h-[92vh] bg-[#FFFFFF] border border-[#D8C1A3] overflow-y-auto">
+        <div className="sticky top-0 z-20 bg-[#FFFFFF] px-6 py-4 border-b border-[#D8C1A3] flex items-center justify-between">
           <div>
             <p {...tAttr('checkout.eyebrow')} className="text-[11px] tracking-[0.14em] uppercase text-[#4F4438]">
               {tx('checkout.eyebrow', 'Checkout Colombia')}
@@ -305,7 +305,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
               {tx('checkout.title', 'Finalizar pedido YES')}
             </h2>
           </div>
-          <button type="button" onClick={onClose} className="p-2 text-[#1A1A1A] hover:bg-[#E5D2B7] cursor-pointer">
+          <button type="button" onClick={onClose} className="p-2 text-[#1A1A1A] hover:bg-[#F2ECE3] cursor-pointer">
             <X className="w-5 h-5" strokeWidth={1.6} />
           </button>
         </div>
@@ -339,7 +339,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
               </button>
             </div>
 
-            <div className="p-4 bg-[#EFE0C9] border border-[#D8C1A3] flex items-start gap-3 text-[13px] text-[#1A1A1A]">
+            <div className="p-4 bg-[#FAF8F5] border border-[#D8C1A3] flex items-start gap-3 text-[13px] text-[#1A1A1A]">
               <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#C4512E]" />
               <div>
                 <p className="font-medium">
@@ -362,7 +362,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                   <p className="text-[#4F4438]">
                     Tipo: <strong>{snap.account.accountType}</strong>
                   </p>
-                  <div className="flex flex-wrap items-center gap-3 py-2 px-3 bg-[#EFE0C9] border border-[#D8C1A3]">
+                  <div className="flex flex-wrap items-center gap-3 py-2 px-3 bg-[#FAF8F5] border border-[#D8C1A3]">
                     <span className="font-mono text-base font-semibold text-[#1A1A1A] tracking-wide">
                       {snap.account.accountNumber}
                     </span>
@@ -394,7 +394,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                   )}
                 </div>
                 {snap.account.qrImageUrl && isSafeMediaUrl(snap.account.qrImageUrl) && (
-                  <div className="md:col-span-4 flex flex-col items-center p-3 border border-[#D8C1A3] bg-[#F6E8D4]">
+                  <div className="md:col-span-4 flex flex-col items-center p-3 border border-[#D8C1A3] bg-[#FFFFFF]">
                     <img
                       src={snap.account.qrImageUrl}
                       alt={`Código QR ${snap.account.entityName}`}
@@ -410,7 +410,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
 
             {/* Receipt upload form for manual/bank/wallet payments */}
             {isManualOrder && (
-              <form onSubmit={handleReceiptUpload} className="p-5 bg-[#EFE0C9] border border-[#D8C1A3] space-y-3">
+              <form onSubmit={handleReceiptUpload} className="p-5 bg-[#FAF8F5] border border-[#D8C1A3] space-y-3">
                 <div className="flex items-center gap-2 text-[12px] font-medium text-[#1A1A1A] uppercase tracking-[0.1em]">
                   <Upload className="w-4 h-4" />
                   Subir comprobante de pago (imagen o PDF)
@@ -424,14 +424,14 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                     required
                     accept="image/jpeg,image/png,image/webp,application/pdf"
                     onChange={(e) => setReceiptFile(e.target.files?.[0] || null)}
-                    className="bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[12px] file:mr-3 file:border-0 file:bg-[#0B4D5C] file:text-white file:px-3 file:py-1 file:text-[11px] file:uppercase file:cursor-pointer"
+                    className="bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[12px] file:mr-3 file:border-0 file:bg-[#0B4D5C] file:text-white file:px-3 file:py-1 file:text-[11px] file:uppercase file:cursor-pointer"
                   />
                   <input
                     type="text"
                     value={receiptNote}
                     onChange={(e) => setReceiptNote(e.target.value)}
                     placeholder="Nota opcional (últimos 4 dígitos, fecha u hora)"
-                    className="bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
+                    className="bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-2 text-[12.5px]"
                   />
                 </div>
                 {receiptStatus && (
@@ -514,14 +514,14 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                   value={customerName}
                   onChange={(e) => setCustomerName(e.target.value)}
                   placeholder="Nombre completo *"
-                  className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                  className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
                 />
                 <input
                   required
                   value={customerDocument}
                   onChange={(e) => setCustomerDocument(e.target.value)}
                   placeholder="Cédula o NIT *"
-                  className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                  className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
                 />
                 <input
                   required
@@ -529,19 +529,19 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                   value={customerEmail}
                   onChange={(e) => setCustomerEmail(e.target.value)}
                   placeholder="Correo electrónico *"
-                  className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                  className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
                 />
                 <input
                   required
                   value={customerPhone}
                   onChange={(e) => setCustomerPhone(e.target.value)}
                   placeholder="Celular / WhatsApp *"
-                  className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                  className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
                 />
                 <select
                   value={department}
                   onChange={(e) => setDepartment(e.target.value)}
-                  className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                  className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
                 >
                   {COLOMBIA_DEPARTMENTS.map((d) => (
                     <option key={d} value={d}>
@@ -554,7 +554,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
                   placeholder="Ciudad *"
-                  className="bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                  className="bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
                 />
               </div>
               <input
@@ -562,14 +562,14 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                 value={address}
                 onChange={(e) => setAddress(e.target.value)}
                 placeholder="Dirección completa, barrio y apartamento *"
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
               />
               <textarea
                 rows={2}
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder="Notas de entrega o indicaciones de personalización (opcional)"
-                className="w-full bg-[#EFE0C9] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
+                className="w-full bg-[#FAF8F5] border border-[#D8C1A3] px-3.5 py-2.5 text-[13px]"
               />
 
               <div className="pt-4 border-t border-[#D8C1A3]">
@@ -596,7 +596,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                           onClick={() => handleSelectMethod(method)}
                           className={`w-full p-3.5 border text-left flex items-center justify-between gap-3 transition-colors cursor-pointer ${
                             isSelected
-                              ? 'border-[#0B4D5C] bg-[#EFE0C9]'
+                              ? 'border-[#0B4D5C] bg-[#FAF8F5]'
                               : 'border-[#D8C1A3] hover:border-[#9E978B]'
                           }`}
                         >
@@ -642,7 +642,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                                 className={`w-full p-2.5 border text-left text-[12px] flex items-center justify-between cursor-pointer ${
                                   selectedAccountId === acc.id
                                     ? 'border-[#0B4D5C] bg-white'
-                                    : 'border-[#D8C1A3] bg-[#F6E8D4]'
+                                    : 'border-[#D8C1A3] bg-[#FFFFFF]'
                                 }`}
                               >
                                 <span className="font-medium text-[#1A1A1A]">
@@ -677,7 +677,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
             </div>
 
             {/* Summary */}
-            <div className="lg:col-span-5 bg-[#EFE0C9] p-6 md:p-8 flex flex-col justify-between gap-6">
+            <div className="lg:col-span-5 bg-[#FAF8F5] p-6 md:p-8 flex flex-col justify-between gap-6">
               <div>
                 <p className="text-[11px] tracking-[0.14em] uppercase text-[#4F4438] mb-4">
                   Resumen de compra
@@ -705,7 +705,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
 
                 <div className="mt-6 pt-4 border-t border-[#D8C1A3] space-y-2 text-[13px]">
                   {appliedPromo ? (
-                    <div className="flex items-center justify-between text-[12px] bg-[#F6E8D4] border border-[#0B4D5C] px-3 py-1.5 mb-2">
+                    <div className="flex items-center justify-between text-[12px] bg-[#FFFFFF] border border-[#0B4D5C] px-3 py-1.5 mb-2">
                       <span className="font-mono">{appliedPromo.code}</span>
                       <button
                         type="button"
@@ -725,7 +725,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                             setPromoMsg(null);
                           }}
                           placeholder="Código promocional"
-                          className="flex-1 bg-[#F6E8D4] border border-[#D8C1A3] px-3 py-1.5 text-[12px] font-mono uppercase"
+                          className="flex-1 bg-[#FFFFFF] border border-[#D8C1A3] px-3 py-1.5 text-[12px] font-mono uppercase"
                         />
                         <button
                           type="button"

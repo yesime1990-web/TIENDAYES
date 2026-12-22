@@ -59,7 +59,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex flex-col">
       <div className="fixed inset-0 bg-[#1A1A1A]/55 backdrop-blur-[2px]" onClick={onClose} />
-      <div className="relative z-10 bg-[#F6E8D4] border-b border-[#D8C1A3] max-h-[85vh] overflow-y-auto">
+      <div className="relative z-10 bg-[#FFFFFF] border-b border-[#D8C1A3] max-h-[85vh] overflow-y-auto">
         <div className="max-w-[1160px] mx-auto px-5 md:px-10 py-6 md:py-10">
           <div className="flex items-center gap-4 border-b border-[#0B4D5C] pb-4">
             <Search className="w-5 h-5 text-[#4F4438] shrink-0" strokeWidth={1.6} />
@@ -128,9 +128,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                         onSelectProduct(product);
                         onClose();
                       }}
-                      className="flex items-center gap-4 p-3 bg-[#EFE0C9] hover:bg-[#E5D2B7] transition-colors text-left cursor-pointer"
+                      className="flex items-center gap-4 p-3 bg-[#FAF8F5] hover:bg-[#F2ECE3] transition-colors text-left cursor-pointer"
                     >
-                      <div className="w-16 h-20 bg-[#F6E8D4] shrink-0 overflow-hidden">
+                      <div className="w-16 h-20 bg-[#FFFFFF] shrink-0 overflow-hidden">
                         <GarmentVisual
                           silhouette={product.silhouette}
                           colorHex={defaultColor?.hex || '#F3EFE7'}

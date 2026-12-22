@@ -188,7 +188,7 @@ export const InventoryTab: React.FC<InventoryTabProps> = ({ onNotify, onStoreCha
           { label: 'Existencias bajas', val: state.summary.lowStockCount, tone: 'text-[#8A5A1A]' },
           { label: 'Agotados', val: state.summary.outOfStockCount, tone: 'text-[#C4512E]' },
         ].map((k) => (
-          <div key={k.label} className="bg-[#F6E8D4] border border-[#D8C1A3] p-4">
+          <div key={k.label} className="bg-[#FFFFFF] border border-[#D8C1A3] p-4">
             <p className="text-[11px] uppercase tracking-[0.1em] text-[#4F4438]">{k.label}</p>
             <p className={`font-mono text-2xl tabular-nums mt-1.5 ${k.tone}`}>{k.val}</p>
           </div>
@@ -211,7 +211,7 @@ export const InventoryTab: React.FC<InventoryTabProps> = ({ onNotify, onStoreCha
             className={`px-3.5 py-1.5 text-[12px] border cursor-pointer ${
               filter === f.id
                 ? 'bg-[#0B4D5C] text-white border-[#0B4D5C]'
-                : 'bg-[#F6E8D4] border-[#D8C1A3] text-[#4F4438]'
+                : 'bg-[#FFFFFF] border-[#D8C1A3] text-[#4F4438]'
             }`}
           >
             {f.label}
@@ -220,9 +220,9 @@ export const InventoryTab: React.FC<InventoryTabProps> = ({ onNotify, onStoreCha
       </div>
 
       {/* Products Stock Table */}
-      <div className="bg-[#F6E8D4] border border-[#D8C1A3] overflow-x-auto">
+      <div className="bg-[#FFFFFF] border border-[#D8C1A3] overflow-x-auto">
         <table className="w-full text-[13px]">
-          <thead className="bg-[#E5D2B7] text-left text-[11px] uppercase tracking-[0.08em] text-[#4F4438]">
+          <thead className="bg-[#F2ECE3] text-left text-[11px] uppercase tracking-[0.08em] text-[#4F4438]">
             <tr>
               <th className="p-3">Producto</th>
               <th className="p-3">SKU</th>
@@ -301,9 +301,9 @@ export const InventoryTab: React.FC<InventoryTabProps> = ({ onNotify, onStoreCha
         <h2 className="text-[11.5px] font-mono uppercase tracking-[0.14em] text-[#4F4438]">
           Historial de movimientos ({state.movements.length})
         </h2>
-        <div className="bg-[#F6E8D4] border border-[#D8C1A3] overflow-x-auto">
+        <div className="bg-[#FFFFFF] border border-[#D8C1A3] overflow-x-auto">
           <table className="w-full text-[12px]">
-            <thead className="bg-[#EFE0C9] text-left text-[10.5px] uppercase text-[#4F4438]">
+            <thead className="bg-[#FAF8F5] text-left text-[10.5px] uppercase text-[#4F4438]">
               <tr>
                 <th className="p-2.5">Fecha</th>
                 <th className="p-2.5">Producto</th>
@@ -359,7 +359,7 @@ export const InventoryTab: React.FC<InventoryTabProps> = ({ onNotify, onStoreCha
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/60">
           <form
             onSubmit={handleAdjust}
-            className="w-full max-w-lg bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4"
+            className="w-full max-w-lg bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4"
           >
             <div className="flex items-start justify-between border-b border-[#D8C1A3] pb-3">
               <div>
@@ -466,7 +466,7 @@ export const InventoryTab: React.FC<InventoryTabProps> = ({ onNotify, onStoreCha
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/60">
           <form
             onSubmit={handleSaveVariants}
-            className="w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-[#F6E8D4] border border-[#D8C1A3] p-6 space-y-4"
+            className="w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-[#FFFFFF] border border-[#D8C1A3] p-6 space-y-4"
           >
             <div className="flex items-start justify-between border-b border-[#D8C1A3] pb-3">
               <div>
@@ -485,7 +485,7 @@ export const InventoryTab: React.FC<InventoryTabProps> = ({ onNotify, onStoreCha
             </p>
             <div className="overflow-x-auto border border-[#D8C1A3]">
               <table className="w-full text-[12px]">
-                <thead className="bg-[#E5D2B7] text-[10.5px] uppercase text-[#4F4438]">
+                <thead className="bg-[#F2ECE3] text-[10.5px] uppercase text-[#4F4438]">
                   <tr>
                     <th className="p-2.5 text-left">Talla</th>
                     {(variantTarget.colors.length > 0 ? variantTarget.colors : [{ name: 'Base', hex: '#F3EFE7', code: 'base' }]).map((col) => (
