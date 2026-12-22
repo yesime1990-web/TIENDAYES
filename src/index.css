@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-yes-paper: #F6E8D4;
+  --color-yes-ivory: #EFE0C9;
+  --color-yes-linen: #E5D2B7;
+  --color-yes-border: #D8C1A3;
+  --color-yes-stone: #4F4438;
+  --color-yes-charcoal: #1A1A1A;
+  --color-yes-obsidian: #1A1A1A;
+  --color-yes-bronze: #C4512E;
+  --color-yes-petrol: #0B4D5C;
+  --color-yes-petrol-dark: #083A45;
+  --color-yes-terracotta: #C4512E;
+  --color-yes-mustard: #D9A21B;
+  --color-yes-cream: #F6E8D4;
+  --color-yes-sand: #D8C1A3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--yes-bg, var(--color-yes-paper));
+    color: var(--yes-ink, var(--color-yes-obsidian));
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--yes-bg, var(--color-yes-paper));
+    color: var(--yes-ink, var(--color-yes-obsidian));
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.protected-art {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Subtle editorial motion */
+@keyframes fadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-rise {
+  animation: fadeRise 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Custom hairline scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(11, 77, 92, 0.28);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(11, 77, 92, 0.52);
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix YES — Want It, Own It.",
+  "description": "Moda urbana premium y diseño exclusivo de autor. Tienda editorial con colecciones limitadas, personalizador de camisetas y probador virtual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

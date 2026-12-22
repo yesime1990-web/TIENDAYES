@@ -1,0 +1,5897 @@
+{
+  "adminCredential": {
+    "username": "acuayenys",
+    "email": "yenys.sierra@cun.edu.co",
+    "passwordHash": "f2371d9758204ce8ddbf5645cd47385a36c75838c03eaf6b5144e352411a7107579499280a8f21acb9d796e05ec1ba2c1cdbf113f40b76744df384a0acd8fe47",
+    "salt": "5a170ce6319d31d902814286003aafab",
+    "claimedAt": "2026-12-21T00:11:16.547Z"
+  },
+  "nextOrderSeq": 1001,
+  "collections": [
+    {
+      "id": "col-art",
+      "slug": "art-collection",
+      "name": "ART COLLECTION",
+      "subtitle": "Ilustraciones de autor",
+      "description": "Piezas concebidas como obra portátil. Ilustraciones contemporáneas seriadas en algodón pesado de alto gramaje.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "la_luna",
+      "active": true,
+      "sortOrder": 1,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "col-urban",
+      "slug": "urban-essentials",
+      "name": "URBAN ESSENTIALS",
+      "subtitle": "Arquitectura minimalista",
+      "description": "Siluetas limpias, caída estructurada y tonos neutros pensados como la base atemporal de tu guardarropa.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "coverFocal": "male",
+      "active": true,
+      "sortOrder": 2,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "col-colombia",
+      "slug": "colombia-edition",
+      "name": "COLOMBIA EDITION",
+      "subtitle": "Herencia contemporánea",
+      "description": "Reinterpretación editorial de símbolos del Caribe y la cultura colombiana con estética limpia y sobria.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "cartagena_colonial",
+      "active": true,
+      "sortOrder": 3,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "col-woman",
+      "slug": "woman-collection",
+      "name": "WOMAN COLLECTION",
+      "subtitle": "Líneas femeninas",
+      "description": "Crop tops, tops entallados y camisetas de corte limpio con tacto sedoso y estampado de precisión.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "coverFocal": "female",
+      "active": true,
+      "sortOrder": 4,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "col-unisex",
+      "slug": "unisex-collection",
+      "name": "UNISEX COLLECTION",
+      "subtitle": "Sin etiquetas",
+      "description": "Patronaje oversize equilibrado y proporciones amplias diseñadas para vestirse con libertad y carácter.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "geometria_urbana",
+      "active": true,
+      "sortOrder": 5,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "col-limited",
+      "slug": "limited-edition",
+      "name": "LIMITED EDITION",
+      "subtitle": "Cápsula numerada",
+      "description": "Lanzamientos cortos con ilustraciones exclusivas de temporada. Cuando una tirada se agota, no vuelve a producirse.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "rostros_caribe",
+      "active": true,
+      "sortOrder": 6,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "col-christmas",
+      "slug": "christmas-new-year",
+      "name": "CHRISTMAS & NEW YEAR",
+      "subtitle": "Edición festiva",
+      "description": "Una celebración del estilo y la creatividad. Piezas especiales que reinterpretan la magia de las fiestas a través de ilustraciones originales y detalles con personalidad.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "la_luna",
+      "active": true,
+      "sortOrder": 7,
+      "viewCount": 0,
+      "createdAt": "2026-12-22T05:18:46.178Z"
+    },
+    {
+      "id": "col-yes-men",
+      "slug": "yes-men",
+      "name": "YES MEN",
+      "subtitle": "Línea masculina",
+      "description": "Carácter, expresión y estilo contemporáneo. Una selección de prendas masculinas que combina diseño original, identidad urbana y una estética sin convencionalismos.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "coverFocal": "male",
+      "active": true,
+      "sortOrder": 8,
+      "viewCount": 0,
+      "createdAt": "2026-12-22T05:18:46.178Z"
+    },
+    {
+      "id": "col-cartagena",
+      "slug": "cartagena-sol-mar-arena",
+      "name": "CARTAGENA — SOL, MAR & ARENA",
+      "subtitle": "Esencia del Caribe",
+      "description": "La esencia del Caribe convertida en expresión visual. Una colección inspirada en la arquitectura, la luz, los colores y la atmósfera inconfundible de Cartagena.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "cartagena_colonial",
+      "active": true,
+      "sortOrder": 9,
+      "viewCount": 0,
+      "createdAt": "2026-12-22T05:18:46.178Z"
+    },
+    {
+      "id": "col-barranquilla",
+      "slug": "barranquilla-carnavalera",
+      "name": "BARRANQUILLA — CARNAVALERA",
+      "subtitle": "Energía y cultura",
+      "description": "Una mirada artística a la energía del Carnaval. Cultura, movimiento y expresión se encuentran en diseños que celebran la fuerza visual y el carácter de Barranquilla.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "rostros_caribe",
+      "active": true,
+      "sortOrder": 10,
+      "viewCount": 0,
+      "createdAt": "2026-12-22T05:18:46.178Z"
+    },
+    {
+      "id": "col-oversized",
+      "slug": "oversized",
+      "name": "OVERSIZED",
+      "subtitle": "Siluetas amplias",
+      "description": "Volúmenes amplios, siluetas relajadas y actitud contemporánea. Una propuesta donde la comodidad se encuentra con el diseño y la expresión personal.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "coverFocal": "artwork",
+      "artworkKey": "geometria_urbana",
+      "active": true,
+      "sortOrder": 11,
+      "viewCount": 0,
+      "createdAt": "2026-12-22T05:18:46.178Z"
+    },
+    {
+      "id": "col-yes-signature",
+      "slug": "yes-signature",
+      "name": "YES SIGNATURE",
+      "subtitle": "Esencia creativa",
+      "description": "La esencia creativa de YES. Ilustraciones de autor, composiciones exclusivas y detalles cuidadosamente concebidos para quienes encuentran en la moda una forma de expresión.",
+      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "coverFocal": "female",
+      "active": true,
+      "sortOrder": 12,
+      "viewCount": 0,
+      "createdAt": "2026-12-22T05:18:46.178Z"
+    }
+  ],
+  "designs": [
+    {
+      "id": "des-la-luna",
+      "title": "La Luna Caribe",
+      "category": "Ilustración de Autor",
+      "authorNote": "Homenaje al cielo nocturno del Caribe con perfil escultórico y flor de cayena.",
+      "artworkKey": "la_luna",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Obra de Autor Protegida",
+      "tags": [
+        "art",
+        "caribe",
+        "mujer",
+        "luna"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "des-cartagena",
+      "title": "Cartagena Colonial",
+      "category": "Colombia Edition",
+      "authorNote": "Trazo de tinta arquitectónica inspirado en la cúpula y brisa de la ciudad amurallada.",
+      "artworkKey": "cartagena_colonial",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Obra de Autor Protegida",
+      "tags": [
+        "colombia",
+        "cartagena",
+        "arquitectura"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "des-nativa",
+      "title": "Nativa Contemporánea",
+      "category": "Limited Edition",
+      "authorNote": "Composición en contraste cromático sobre fuerza, memoria y belleza ancestral.",
+      "artworkKey": "nativa",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Obra de Autor Protegida",
+      "tags": [
+        "limited",
+        "art",
+        "colombia"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "des-rostros",
+      "title": "Rostros de Cartagena",
+      "category": "Colombia Edition",
+      "authorNote": "Mosaico cubista que reúne luz tropical, madera y geometría urbana.",
+      "artworkKey": "rostros_caribe",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Obra de Autor Protegida",
+      "tags": [
+        "colombia",
+        "limited",
+        "color"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "des-escudo",
+      "title": "Escudo Monograma YES",
+      "category": "Urban Essentials",
+      "authorNote": "Insignia geométrica oficial de la casa. Trazo arquitectónico de precisión.",
+      "artworkKey": "yes_emblem",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Identidad Oficial",
+      "tags": [
+        "essentials",
+        "unisex",
+        "minimal"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "des-botanica",
+      "title": "Botánica de Sal",
+      "category": "Art Collection",
+      "authorNote": "Líneas finas de palma y sol costero en composición editorial monocroma.",
+      "artworkKey": "botanica_sal",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Obra de Autor Protegida",
+      "tags": [
+        "art",
+        "woman",
+        "minimal"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "des-geometria",
+      "title": "Geometría Urbana 04",
+      "category": "Unisex Collection",
+      "authorNote": "Equilibrio de planos negros, marfil y líneas continuas sobre algodón crudo.",
+      "artworkKey": "geometria_urbana",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Obra de Autor Protegida",
+      "tags": [
+        "unisex",
+        "essentials",
+        "minimal"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "des-sol-mar",
+      "title": "Sol y Marea",
+      "category": "Limited Edition",
+      "authorNote": "Grabado solar de líneas horizontales y tipografía sutil de taller.",
+      "artworkKey": "sol_marea",
+      "hasPrivateMaster": true,
+      "watermarkText": "© YES — Obra de Autor Protegida",
+      "tags": [
+        "limited",
+        "caribe",
+        "verano"
+      ],
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    }
+  ],
+  "models": [
+    {
+      "id": "mod-mateo",
+      "name": "Mateo",
+      "gender": "masculino",
+      "location": "Cartagena, CO",
+      "imageUrl": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "defaultGarmentColor": "#9D7B5A",
+      "garmentArea": {
+        "top": 43,
+        "left": 26,
+        "width": 47,
+        "height": 42
+      },
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "line": "editorial",
+      "bodyType": "atletica",
+      "skinTone": "moreno",
+      "hairStyle": "Rizado corto",
+      "heightLabel": "1.84 m",
+      "supportedViews": [
+        "front"
+      ]
+    },
+    {
+      "id": "mod-valentina",
+      "name": "Valentina",
+      "gender": "femenino",
+      "location": "Cartagena, CO",
+      "imageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "defaultGarmentColor": "#F3EFE7",
+      "garmentArea": {
+        "top": 47,
+        "left": 28,
+        "width": 40,
+        "height": 39
+      },
+      "active": true,
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "line": "natural",
+      "bodyType": "media",
+      "skinTone": "claro",
+      "hairStyle": "Largo recogido",
+      "heightLabel": "1.68 m",
+      "supportedViews": [
+        "front"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "sku": "YES-ART-001",
+      "name": "Camiseta Oversize La Luna Caribe",
+      "collectionId": "col-art",
+      "category": "camisetas",
+      "subcategory": "Oversize",
+      "silhouette": "camiseta_oversize",
+      "description": "Camiseta oversize confeccionada en algodón peinado de 240 gsm con caída estructurada e ilustración exclusiva de autor en serigrafía de tacto cero.",
+      "editorialStory": "Parte de la serie inaugural ART COLLECTION. Cada trazo de La Luna Caribe se imprime con tintas ecológicas base agua para mantener la transpirabilidad y suavidad natural del tejido.",
+      "priceCop": 149000,
+      "stock": 28,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        },
+        {
+          "name": "Gris Ceniza",
+          "hex": "#7A7874",
+          "code": "ash"
+        }
+      ],
+      "composition": "100% Algodón orgánico peinado — 240 gsm",
+      "careInstructions": "Lavar al revés con agua fría. No usar blanqueador. Secar a la sombra.",
+      "grammage": "240 gsm",
+      "fit": "Oversize estructurado (hombro caído)",
+      "defaultColorCode": "ivory",
+      "designIds": [
+        "des-la-luna",
+        "des-botanica",
+        "des-escudo"
+      ],
+      "featuredDesignId": "des-la-luna",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-02",
+      "sku": "YES-COL-002",
+      "name": "Camiseta Cartagena Colonial",
+      "collectionId": "col-colombia",
+      "category": "camisetas",
+      "subcategory": "Unisex",
+      "silhouette": "camiseta_clasica",
+      "description": "Edición dedicada a la arquitectura del Caribe colombiano. Cuello acanalado de 2.5 cm y estampado de precisión editorial.",
+      "editorialStory": "Reinterpretamos los balcones, palmas y cúpulas históricas con lenguaje minimalista y monocromático para llevar a Colombia con sofisticación contemporánea.",
+      "priceCop": 135000,
+      "stock": 34,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        },
+        {
+          "name": "Gris Ceniza",
+          "hex": "#7A7874",
+          "code": "ash"
+        },
+        {
+          "name": "Oliva Mineral",
+          "hex": "#4B5046",
+          "code": "olive"
+        },
+        {
+          "name": "Azul Pizarra",
+          "hex": "#2F3D4B",
+          "code": "slate"
+        }
+      ],
+      "composition": "100% Algodón Pima colombiano — 220 gsm",
+      "careInstructions": "Lavar con colores similares en ciclo suave. Planchar por el revés.",
+      "grammage": "220 gsm",
+      "fit": "Regular unisex contemporáneo",
+      "defaultColorCode": "ivory",
+      "designIds": [
+        "des-cartagena",
+        "des-rostros",
+        "des-la-luna"
+      ],
+      "featuredDesignId": "des-cartagena",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-03",
+      "sku": "YES-ESS-003",
+      "name": "Camiseta Básica Atelier 260",
+      "collectionId": "col-urban",
+      "category": "camisetas",
+      "subcategory": "Básicas premium",
+      "silhouette": "camiseta_clasica",
+      "description": "Nuestra pieza esencial de corte impecable. Tejido grueso pre-encogido con tacto seco de boutique y opción de monograma discreto.",
+      "editorialStory": "Desarrollada tras meses de pruebas de patronaje para lograr una camiseta que mantenga su estructura cuello y hombros lavado tras lavado.",
+      "priceCop": 109000,
+      "stock": 60,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        },
+        {
+          "name": "Gris Ceniza",
+          "hex": "#7A7874",
+          "code": "ash"
+        },
+        {
+          "name": "Oliva Mineral",
+          "hex": "#4B5046",
+          "code": "olive"
+        },
+        {
+          "name": "Azul Pizarra",
+          "hex": "#2F3D4B",
+          "code": "slate"
+        }
+      ],
+      "composition": "100% Algodón heavyweight pre-encogido — 260 gsm",
+      "careInstructions": "Lavar en frío. No usar secadora para preservar la caída.",
+      "grammage": "260 gsm",
+      "fit": "Boxy limpio de uso diario",
+      "defaultColorCode": "sand",
+      "designIds": [
+        "des-escudo",
+        "des-geometria"
+      ],
+      "featuredDesignId": "des-escudo",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-04",
+      "sku": "YES-LIM-004",
+      "name": "Camiseta Cápsula Nativa",
+      "collectionId": "col-limited",
+      "category": "camisetas",
+      "subcategory": "Oversize",
+      "silhouette": "camiseta_oversize",
+      "description": "Lanzamiento de edición numerada (100 piezas). Ilustración de gran formato en espalda o pecho sobre algodón negro profundo o marfil.",
+      "editorialStory": "Nativa celebra la fuerza escultórica y la riqueza visual del Caribe. Cada prenda incluye etiqueta interior de tirada limitada.",
+      "priceCop": 169000,
+      "stock": 11,
+      "available": true,
+      "customizable": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        }
+      ],
+      "composition": "100% Algodón orgánico lavado a la enzima — 250 gsm",
+      "careInstructions": "Lavar al revés a mano o ciclo delicado frío.",
+      "grammage": "250 gsm",
+      "fit": "Oversize de galería",
+      "defaultColorCode": "black",
+      "designIds": [
+        "des-nativa",
+        "des-rostros"
+      ],
+      "featuredDesignId": "des-nativa",
+      "isLimited": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-05",
+      "sku": "YES-HOM-005",
+      "name": "Camiseta Hombre Geometría 04",
+      "collectionId": "col-unisex",
+      "category": "camisetas",
+      "subcategory": "Hombre",
+      "silhouette": "camiseta_clasica",
+      "description": "Patronaje masculino equilibrado con hombro recto y gráfica arquitectónica minimalista en pecho.",
+      "editorialStory": "Inspirada en los contrastes de luz sobre muros coloniales y arquitectura brutalista urbana.",
+      "priceCop": 129000,
+      "stock": 25,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        },
+        {
+          "name": "Gris Ceniza",
+          "hex": "#7A7874",
+          "code": "ash"
+        },
+        {
+          "name": "Oliva Mineral",
+          "hex": "#4B5046",
+          "code": "olive"
+        }
+      ],
+      "composition": "100% Algodón peinado de fibra larga — 230 gsm",
+      "careInstructions": "Lavar en frío y secar colgado.",
+      "grammage": "230 gsm",
+      "fit": "Relaxed fit masculino",
+      "defaultColorCode": "black",
+      "designIds": [
+        "des-geometria",
+        "des-escudo",
+        "des-sol-mar"
+      ],
+      "featuredDesignId": "des-geometria",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-06",
+      "sku": "YES-WOM-006",
+      "name": "Crop Top Botánica de Sal",
+      "collectionId": "col-woman",
+      "category": "tops",
+      "subcategory": "Crop tops",
+      "silhouette": "crop_top",
+      "description": "Crop top estructurado en rib de algodón con elástico sutil. Ideal para siluetas de tiro alto y capas ligeras.",
+      "editorialStory": "Pensado para el clima cálido y el estilo urbano sofisticado, con estampado lineal en tinta suave de alta durabilidad.",
+      "priceCop": 95000,
+      "stock": 22,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        }
+      ],
+      "composition": "94% Algodón peinado, 6% Elastano — 210 gsm",
+      "careInstructions": "Lavar al revés con agua fría. No retorcer.",
+      "grammage": "210 gsm",
+      "fit": "Entallado suave (largo cintura)",
+      "defaultColorCode": "ivory",
+      "designIds": [
+        "des-botanica",
+        "des-la-luna",
+        "des-escudo"
+      ],
+      "featuredDesignId": "des-botanica",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-07",
+      "sku": "YES-WOM-007",
+      "name": "Top Femenino Sol y Marea",
+      "collectionId": "col-woman",
+      "category": "tops",
+      "subcategory": "Tops femeninos",
+      "silhouette": "top_femenino",
+      "description": "Top de corte minimalista con escote limpio y caída fluida. Ilustración de autor en formato central discreto.",
+      "editorialStory": "Una prenda versátil que transita del día al atardecer con elegancia serena.",
+      "priceCop": 99000,
+      "stock": 19,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Azul Pizarra",
+          "hex": "#2F3D4B",
+          "code": "slate"
+        }
+      ],
+      "composition": "95% Algodón orgánico, 5% Spandex — 200 gsm",
+      "careInstructions": "Lavado delicado en frío.",
+      "grammage": "200 gsm",
+      "fit": "Ajustado cómodo",
+      "defaultColorCode": "black",
+      "designIds": [
+        "des-sol-mar",
+        "des-botanica"
+      ],
+      "featuredDesignId": "des-sol-mar",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-08",
+      "sku": "YES-WOM-008",
+      "name": "Camiseta Mujer Rostros del Caribe",
+      "collectionId": "col-colombia",
+      "category": "camisetas",
+      "subcategory": "Mujer",
+      "silhouette": "camiseta_mujer",
+      "description": "Camiseta de corte femenino refinado con manga levemente acampanada y obra a todo color de la edición Colombia.",
+      "editorialStory": "Cada pieza rinde tributo al arte y la expresividad de las calles de Cartagena.",
+      "priceCop": 139000,
+      "stock": 18,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        }
+      ],
+      "composition": "100% Algodón Pima suave — 200 gsm",
+      "careInstructions": "Lavar al revés en ciclo frío.",
+      "grammage": "200 gsm",
+      "fit": "Semi-entallado femenino",
+      "defaultColorCode": "ivory",
+      "designIds": [
+        "des-rostros",
+        "des-la-luna",
+        "des-nativa"
+      ],
+      "featuredDesignId": "des-rostros",
+      "isLimited": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-09",
+      "sku": "YES-CUS-009",
+      "name": "Camiseta Personalizada Atelier",
+      "collectionId": "col-urban",
+      "category": "camisetas",
+      "subcategory": "Personalizadas",
+      "silhouette": "camiseta_oversize",
+      "description": "Lienzo en blanco de máxima calidad para tu propia ilustración, logo o composición tipográfica en pecho, espalda o manga.",
+      "editorialStory": "Diseñada específicamente para el estudio de personalización YES: tejido denso y superficie lisa que garantiza máxima nitidez de impresión.",
+      "priceCop": 155000,
+      "stock": 100,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        },
+        {
+          "name": "Gris Ceniza",
+          "hex": "#7A7874",
+          "code": "ash"
+        },
+        {
+          "name": "Oliva Mineral",
+          "hex": "#4B5046",
+          "code": "olive"
+        },
+        {
+          "name": "Azul Pizarra",
+          "hex": "#2F3D4B",
+          "code": "slate"
+        }
+      ],
+      "composition": "100% Algodón peinado premium — 250 gsm",
+      "careInstructions": "Lavar al revés en agua fría.",
+      "grammage": "250 gsm",
+      "fit": "Oversize o clásico (configurable en estudio)",
+      "defaultColorCode": "ivory",
+      "designIds": [
+        "des-escudo",
+        "des-cartagena",
+        "des-la-luna",
+        "des-geometria"
+      ],
+      "featuredDesignId": "des-escudo",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-10",
+      "sku": "YES-ACC-010",
+      "name": "Tote Bag Lienzo Cartagena",
+      "collectionId": "col-colombia",
+      "category": "accesorios",
+      "subcategory": "Tote bags",
+      "silhouette": "tote_bag",
+      "description": "Bolsa de lienzo crudo grueso con asas reforzadas de hombro y bolsillo interior oculto. Estampado editorial de autor.",
+      "editorialStory": "Inspirada en los recorridos diarios entre taller, estudio y ciudad.",
+      "priceCop": 79000,
+      "stock": 42,
+      "available": true,
+      "customizable": true,
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        }
+      ],
+      "composition": "100% Lona de algodón crudo — 340 gsm",
+      "careInstructions": "Limpiar con paño húmedo o lavar a mano en frío.",
+      "grammage": "340 gsm",
+      "fit": "40 x 44 x 10 cm (capacidad laptop 16\")",
+      "defaultColorCode": "ivory",
+      "designIds": [
+        "des-cartagena",
+        "des-escudo",
+        "des-botanica"
+      ],
+      "featuredDesignId": "des-cartagena",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-11",
+      "sku": "YES-ACC-011",
+      "name": "Gorra Monograma YES",
+      "collectionId": "col-urban",
+      "category": "accesorios",
+      "subcategory": "Gorras",
+      "silhouette": "gorra",
+      "description": "Gorra de sarga de algodón lavada con visera curva y escudo YES bordado en alto relieve.",
+      "editorialStory": "Un acento silencioso de carácter urbano con hebilla metálica cepillada.",
+      "priceCop": 89000,
+      "stock": 30,
+      "available": true,
+      "customizable": false,
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        },
+        {
+          "name": "Oliva Mineral",
+          "hex": "#4B5046",
+          "code": "olive"
+        },
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        }
+      ],
+      "composition": "100% Sarga de algodón cepillado",
+      "careInstructions": "Limpiar localmente a mano. No lavar en lavadora.",
+      "fit": "Ajustable con correa trasera",
+      "defaultColorCode": "black",
+      "designIds": [
+        "des-escudo"
+      ],
+      "featuredDesignId": "des-escudo",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-12",
+      "sku": "YES-ACC-012",
+      "name": "Bolso Atelier Minimal",
+      "collectionId": "col-woman",
+      "category": "accesorios",
+      "subcategory": "Bolsos",
+      "silhouette": "bolso",
+      "description": "Bolso bandolera estructurado en lona impermeable negra o arena con herrajes mate y estampa tonal YES.",
+      "editorialStory": "Compacto, funcional y de líneas depuradas para acompañarte todos los días.",
+      "priceCop": 129000,
+      "stock": 16,
+      "available": true,
+      "customizable": false,
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        },
+        {
+          "name": "Arena Cartagena",
+          "hex": "#9D7B5A",
+          "code": "sand"
+        },
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        }
+      ],
+      "composition": "Lona técnica de algodón encerado + forro interno",
+      "careInstructions": "Limpiar con paño suave húmedo.",
+      "fit": "24 x 18 x 7 cm",
+      "defaultColorCode": "black",
+      "designIds": [
+        "des-escudo",
+        "des-geometria"
+      ],
+      "featuredDesignId": "des-escudo",
+      "isLimited": false,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    },
+    {
+      "id": "prod-13",
+      "sku": "YES-ACC-013",
+      "name": "Pañuelo Textil Obra Caribe",
+      "collectionId": "col-limited",
+      "category": "accesorios",
+      "subcategory": "Accesorios textiles",
+      "silhouette": "panuelo",
+      "description": "Pañuelo cuadrado estampado con arte exclusivo YES para cuello, bolso o cabello.",
+      "editorialStory": "Pieza de conversación producida en micro-lote con terminación enrollada a mano.",
+      "priceCop": 69000,
+      "stock": 14,
+      "available": true,
+      "customizable": false,
+      "sizes": [
+        "Única"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Atelier",
+          "hex": "#F3EFE7",
+          "code": "ivory"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#161616",
+          "code": "black"
+        }
+      ],
+      "composition": "Sarga de viscosa y seda — tacto fluido",
+      "careInstructions": "Lavado suave en frío. Planchar a baja temperatura.",
+      "fit": "65 x 65 cm",
+      "defaultColorCode": "ivory",
+      "designIds": [
+        "des-rostros",
+        "des-botanica"
+      ],
+      "featuredDesignId": "des-rostros",
+      "isLimited": true,
+      "createdAt": "2026-12-20T02:25:26.988Z"
+    }
+  ],
+  "orders": [],
+  "users": [],
+  "customDesigns": [],
+  "newsletter": [],
+  "community": [
+    {
+      "id": "com-1",
+      "authorHandle": "@mateo.atelier",
+      "city": "Cartagena",
+      "caption": "Básica Atelier 260 en Arena Cartagena. Caída impecable y frescura todo el día.",
+      "imageUrl": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "productName": "Camiseta Básica Atelier 260",
+      "authorized": true
+    },
+    {
+      "id": "com-2",
+      "authorHandle": "@valentina.studio",
+      "city": "Medellín",
+      "caption": "Marfil Atelier con mi Tote Lienzo Cartagena. Minimalismo que se nota en la tela.",
+      "imageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "productName": "Tote Bag Lienzo Cartagena",
+      "authorized": true
+    }
+  ],
+  "fittingSessions": [],
+  "adminUsers": [
+    {
+      "id": "adm-owner-f99fee49",
+      "username": "acuayenys",
+      "name": "Administrador Principal YES",
+      "email": "yenys.sierra@cun.edu.co",
+      "role": "owner",
+      "permissions": [
+        "dashboard",
+        "appearance",
+        "hero",
+        "collections",
+        "products",
+        "designs",
+        "models",
+        "tryon",
+        "promotions",
+        "orders",
+        "customers",
+        "media",
+        "pages",
+        "seo",
+        "settings",
+        "users",
+        "audit",
+        "payments",
+        "typography"
+      ],
+      "passwordHash": "f2371d9758204ce8ddbf5645cd47385a36c75838c03eaf6b5144e352411a7107579499280a8f21acb9d796e05ec1ba2c1cdbf113f40b76744df384a0acd8fe47",
+      "salt": "5a170ce6319d31d902814286003aafab",
+      "active": true,
+      "createdAt": "2026-12-21T00:11:16.547Z",
+      "lastLoginAt": "2026-12-22T14:06:26.150Z"
+    }
+  ],
+  "passwordResets": [
+    {
+      "id": "rst_b99840efce",
+      "identifier": "test_nonexistent",
+      "tokenHash": "534c9eced8cc927def1f8ed7f61cbf33214a061da6e59ddcb3c47cf027775c1a",
+      "status": "pending",
+      "createdAt": "2026-12-20T03:02:07.576Z",
+      "expiresAt": "2026-12-20T03:32:07.576Z"
+    }
+  ],
+  "savedThemes": [
+    {
+      "id": "theme-cartagena-oficial",
+      "name": "Cartagena · Colombia (Oficial)",
+      "preset": "arena_caribe",
+      "bgColor": "#F6E8D4",
+      "surfaceColor": "#EFE0C9",
+      "inkColor": "#1A1A1A",
+      "mutedInkColor": "#4F4438",
+      "accentColor": "#C4512E",
+      "buttonBgColor": "#0B4D5C",
+      "buttonTextColor": "#F6E8D4",
+      "borderColor": "#D8C1A3",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Manrope",
+      "titleScale": "editorial",
+      "buttonStyle": "sharp",
+      "spacingDensity": "balanced",
+      "logoDarkUrl": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "logoLightUrl": "/assets/aistudio/yes_logo_cebcaf10.png"
+    },
+    {
+      "id": "theme-galeria-marfil",
+      "name": "Galería Marfil",
+      "preset": "galeria_marfil",
+      "bgColor": "#FAFAFA",
+      "surfaceColor": "#F4F1EC",
+      "inkColor": "#0E0E0D",
+      "mutedInkColor": "#6F6B64",
+      "accentColor": "#9D7B5A",
+      "buttonBgColor": "#0E0E0D",
+      "buttonTextColor": "#FAFAFA",
+      "borderColor": "#E2DDD4",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Manrope",
+      "titleScale": "editorial",
+      "buttonStyle": "sharp",
+      "spacingDensity": "balanced",
+      "logoDarkUrl": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "logoLightUrl": "/assets/aistudio/yes_logo_cebcaf10.png"
+    },
+    {
+      "id": "theme-obsidiana",
+      "name": "Obsidiana Nocturna",
+      "preset": "obsidiana",
+      "bgColor": "#10100E",
+      "surfaceColor": "#181816",
+      "inkColor": "#F5F2EB",
+      "mutedInkColor": "#A9A398",
+      "accentColor": "#C8B094",
+      "buttonBgColor": "#F5F2EB",
+      "buttonTextColor": "#10100E",
+      "borderColor": "#2B2A26",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Manrope",
+      "titleScale": "editorial",
+      "buttonStyle": "sharp",
+      "spacingDensity": "balanced",
+      "logoDarkUrl": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "logoLightUrl": "/assets/aistudio/yes_logo_cebcaf10.png"
+    },
+    {
+      "id": "theme-arena-caribe",
+      "name": "Arena Cartagena",
+      "preset": "arena_caribe",
+      "bgColor": "#F7F3EC",
+      "surfaceColor": "#ECE4D6",
+      "inkColor": "#211C17",
+      "mutedInkColor": "#6E6154",
+      "accentColor": "#8B5E3C",
+      "buttonBgColor": "#211C17",
+      "buttonTextColor": "#F7F3EC",
+      "borderColor": "#D8CEBD",
+      "headingFont": "Playfair Display",
+      "bodyFont": "Manrope",
+      "titleScale": "normal",
+      "buttonStyle": "soft",
+      "spacingDensity": "airy",
+      "logoDarkUrl": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "logoLightUrl": "/assets/aistudio/yes_logo_cebcaf10.png"
+    },
+    {
+      "id": "theme-mineral-urbano",
+      "name": "Mineral Urbano",
+      "preset": "mineral_urbano",
+      "bgColor": "#F4F4F2",
+      "surfaceColor": "#E8E9E5",
+      "inkColor": "#141716",
+      "mutedInkColor": "#5D6360",
+      "accentColor": "#4B5046",
+      "buttonBgColor": "#141716",
+      "buttonTextColor": "#F4F4F2",
+      "borderColor": "#D3D6D0",
+      "headingFont": "Manrope",
+      "bodyFont": "Inter",
+      "titleScale": "compact",
+      "buttonStyle": "sharp",
+      "spacingDensity": "compact",
+      "logoDarkUrl": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "logoLightUrl": "/assets/aistudio/yes_logo_cebcaf10.png"
+    }
+  ],
+  "siteVersions": [],
+  "pages": [
+    {
+      "id": "page-envios",
+      "slug": "envios",
+      "title": "Información de envíos",
+      "category": "envios",
+      "content": "Realizamos envíos a todo Colombia desde nuestro taller en Cartagena.\n\nCiudades principales (Bogotá, Medellín, Cali, Barranquilla, Cartagena): 2 a 4 días hábiles.\nMunicipios intermedios y zonas rurales: 4 a 7 días hábiles.\nPrendas personalizadas: 3 a 5 días hábiles adicionales de confección.",
+      "visible": true,
+      "createdAt": "2026-12-20T03:01:25.471Z",
+      "updatedAt": "2026-12-20T03:01:25.471Z"
+    },
+    {
+      "id": "page-cambios",
+      "slug": "cambios-y-devoluciones",
+      "title": "Política de cambios y devoluciones",
+      "category": "legal",
+      "content": "Aceptamos cambios por talla o garantía de confección dentro de los 30 días calendario posteriores a la entrega.\n\nLa prenda debe estar sin usar, sin lavar y con sus etiquetas originales intactas. Las piezas personalizadas solo aplican para cambio por defecto de fabricación o error de impresión atribuible a YES.",
+      "visible": true,
+      "createdAt": "2026-12-20T03:01:25.471Z",
+      "updatedAt": "2026-12-20T03:01:25.471Z"
+    },
+    {
+      "id": "page-privacidad",
+      "slug": "privacidad",
+      "title": "Política de privacidad y datos",
+      "category": "legal",
+      "content": "Protegemos la información personal de nuestros clientes y únicamente la utilizamos para gestionar pedidos, envíos y atención.\n\nLas fotografías cargadas en YES Virtual Fitting se procesan en bóveda privada, no se usan para entrenamiento sin autorización y pueden eliminarse en cualquier momento. Se purgan automáticamente después del periodo de retención configurado.",
+      "visible": true,
+      "createdAt": "2026-12-20T03:01:25.471Z",
+      "updatedAt": "2026-12-20T03:01:25.471Z"
+    },
+    {
+      "id": "page-terminos",
+      "slug": "terminos",
+      "title": "Términos y condiciones",
+      "category": "legal",
+      "content": "Todas las ilustraciones, marcas, logotipos y fotografías publicadas en esta tienda son propiedad intelectual exclusiva de YES.\n\nLos precios se expresan en Pesos Colombianos (COP). La confirmación de compra está sujeta a la verificación real del pago en la pasarela o transferencia bancaria.",
+      "visible": true,
+      "createdAt": "2026-12-20T03:01:25.471Z",
+      "updatedAt": "2026-12-20T03:01:25.471Z"
+    }
+  ],
+  "promotions": [],
+  "mediaLibrary": [
+    {
+      "id": "med-logo-yes",
+      "filename": "yes_logo_cebcaf10.png",
+      "originalName": "Logo Oficial YES",
+      "url": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "folder": "Identidad",
+      "type": "image",
+      "mimeType": "image/png",
+      "sizeBytes": 0,
+      "isSystemAsset": true,
+      "createdAt": "2026-12-20T03:01:25.471Z"
+    },
+    {
+      "id": "med-model-mateo",
+      "filename": "Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "originalName": "Modelo Mateo — Cartagena",
+      "url": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "folder": "Modelos",
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 0,
+      "isSystemAsset": true,
+      "createdAt": "2026-12-20T03:01:25.471Z"
+    },
+    {
+      "id": "med-model-valentina",
+      "filename": "Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "originalName": "Modelo Valentina — Cartagena",
+      "url": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "folder": "Modelos",
+      "type": "image",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 0,
+      "isSystemAsset": true,
+      "createdAt": "2026-12-20T03:01:25.471Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud_24a8220bd2",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "login",
+      "summary": "Inicio de sesión (owner)",
+      "createdAt": "2026-12-22T14:06:26.150Z"
+    },
+    {
+      "id": "aud_339132ac28",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "logout",
+      "summary": "Cierre de sesión administrativo",
+      "createdAt": "2026-12-22T05:18:50.760Z"
+    },
+    {
+      "id": "aud_e98c2c8b2d",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "login",
+      "summary": "Inicio de sesión (owner)",
+      "createdAt": "2026-12-22T05:18:50.721Z"
+    },
+    {
+      "id": "aud_4c93100248",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "logout",
+      "summary": "Cierre de sesión administrativo",
+      "createdAt": "2026-12-21T00:11:16.638Z"
+    },
+    {
+      "id": "aud_68fec6048d",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "login",
+      "summary": "Inicio de sesión (owner)",
+      "createdAt": "2026-12-21T00:11:16.631Z"
+    },
+    {
+      "id": "aud_40ca72f918",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "logout",
+      "summary": "Cierre de sesión administrativo",
+      "createdAt": "2026-12-21T00:11:16.566Z"
+    },
+    {
+      "id": "aud_7c9c8290ce",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "claim_owner",
+      "summary": "Cuenta principal reclamada (acuayenys / yenys.sierra@cun.edu.co)",
+      "createdAt": "2026-12-21T00:11:16.548Z"
+    },
+    {
+      "id": "aud_4d414ab153",
+      "actor": "test_nonexistent",
+      "actorRole": "unknown",
+      "module": "Seguridad",
+      "action": "password_reset_request",
+      "summary": "Solicitud de recuperación de contraseña registrada para test_nonexistent",
+      "createdAt": "2026-12-20T03:02:07.576Z"
+    }
+  ],
+  "tryOnSettings": {
+    "enabled": true,
+    "maxPerHour": 8,
+    "retentionHours": 24,
+    "allowedProductIds": [],
+    "policyNote": "Las fotografías se procesan de forma privada, con autorización explícita y borrado automático al vencer el tiempo de retención."
+  },
+  "publishedSite": {
+    "theme": {
+      "id": "theme-cartagena-oficial",
+      "name": "Cartagena · Colombia (Oficial)",
+      "preset": "arena_caribe",
+      "bgColor": "#F6E8D4",
+      "surfaceColor": "#EFE0C9",
+      "inkColor": "#1A1A1A",
+      "mutedInkColor": "#4F4438",
+      "accentColor": "#C4512E",
+      "buttonBgColor": "#0B4D5C",
+      "buttonTextColor": "#F6E8D4",
+      "borderColor": "#D8C1A3",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Manrope",
+      "titleScale": "editorial",
+      "buttonStyle": "sharp",
+      "spacingDensity": "balanced",
+      "logoDarkUrl": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "logoLightUrl": "/assets/aistudio/yes_logo_cebcaf10.png"
+    },
+    "hero": {
+      "layout": "diptych",
+      "eyebrow": "Moda urbana premium · Diseño de autor",
+      "titleLine1": "YES",
+      "titleLine2": "Want It, Own It.",
+      "description": "Moda con identidad propia. Diseños exclusivos. Arte que puedes vestir. Prendas que expresan quién eres.",
+      "primaryCtaLabel": "Descubrir colecciones",
+      "primaryCtaTarget": "colecciones",
+      "secondaryCtaLabel": "Personaliza tu prenda",
+      "secondaryCtaTarget": "personalizar",
+      "tertiaryLabel": "Ir al probador virtual",
+      "tertiaryTarget": "probador",
+      "footerCaption": "Cartagena · Bogotá · Envíos Colombia",
+      "textPosition": "left",
+      "overlayOpacity": 40,
+      "leftImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "leftImageLabel": "Woman & Tote",
+      "leftImageTitle": "Marfil Atelier",
+      "rightImageUrl": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "rightImageLabel": "Urban Essentials",
+      "rightImageTitle": "Heavyweight 260",
+      "mobileImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "videoUrl": "",
+      "promoTag": ""
+    },
+    "sections": [
+      {
+        "id": "sec-hero",
+        "type": "hero",
+        "label": "Portada principal (Hero)",
+        "visible": true
+      },
+      {
+        "id": "sec-collections",
+        "type": "collections",
+        "label": "Colecciones",
+        "visible": true
+      },
+      {
+        "id": "sec-catalog",
+        "type": "catalog",
+        "label": "Catálogo de productos",
+        "visible": true
+      },
+      {
+        "id": "sec-tryon",
+        "type": "tryon",
+        "label": "YES Virtual Fitting",
+        "visible": true
+      },
+      {
+        "id": "sec-customizer",
+        "type": "customizer",
+        "label": "Personaliza tu prenda",
+        "visible": true
+      },
+      {
+        "id": "sec-story",
+        "type": "story",
+        "label": "Nuestra historia y comunidad",
+        "visible": true
+      }
+    ],
+    "navLinks": [
+      {
+        "id": "nav-inicio",
+        "label": "Inicio",
+        "target": "inicio",
+        "visible": true
+      },
+      {
+        "id": "nav-colecciones",
+        "label": "Colecciones",
+        "target": "colecciones",
+        "visible": true
+      },
+      {
+        "id": "nav-catalogo",
+        "label": "Catálogo",
+        "target": "catalogo",
+        "visible": true
+      },
+      {
+        "id": "nav-probador",
+        "label": "Probador",
+        "target": "probador",
+        "visible": true
+      },
+      {
+        "id": "nav-personalizar",
+        "label": "Personalizar",
+        "target": "personalizar",
+        "visible": true
+      },
+      {
+        "id": "nav-historia",
+        "label": "Historia",
+        "target": "historia",
+        "visible": true
+      }
+    ],
+    "footer": {
+      "aboutText": "Moda urbana premium e ilustraciones exclusivas de autor. Prendas con identidad propia desde Colombia.",
+      "shippingLines": [
+        "Ciudades principales: 2 a 4 días hábiles.",
+        "Prendas personalizadas: 3 a 5 días hábiles de confección.",
+        "Cambios por talla o defecto dentro de 30 días.",
+        "Pagos en COP vía Wompi, Mercado Pago, PSE y transferencia."
+      ],
+      "legalTitle": "Propiedad creativa",
+      "legalText": "Todas las ilustraciones, composiciones y piezas de autor son propiedad intelectual exclusiva de YES.",
+      "legalSubtext": "Los archivos maestros de producción se almacenan en acceso privado exclusivo para taller.",
+      "copyrightText": "© 2026 YES — Want It, Own It. Todos los derechos reservados."
+    },
+    "seo": {
+      "title": "YES — WANT IT, OWN IT. | Moda Urbana Premium y Diseño de Autor",
+      "description": "Boutique colombiana de moda urbana premium, camisetas personalizadas, ilustraciones exclusivas de autor, tops y probador virtual YES Virtual Fitting.",
+      "keywords": "moda urbana colombia, camisetas oversize, diseño de autor, yes, cartagena, probador virtual",
+      "ogImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "canonicalUrl": "",
+      "robotsIndex": true,
+      "googleAnalyticsId": "",
+      "metaPixelId": ""
+    },
+    "general": {
+      "businessName": "YES",
+      "slogan": "WANT IT, OWN IT.",
+      "currency": "COP",
+      "country": "Colombia",
+      "taxRatePercent": 0,
+      "shippingStandardCop": 16000,
+      "freeShippingThresholdCop": 280000,
+      "coverageZones": "Cartagena, Bogotá, Medellín, Cali, Barranquilla y todo Colombia.",
+      "contactEmail": "contacto@yesatelier.co",
+      "whatsapp": "",
+      "instagramUrl": "",
+      "tiktokUrl": "",
+      "domain": "",
+      "wompiEnabled": true,
+      "mercadopagoEnabled": true,
+      "transferEnabled": true
+    }
+  },
+  "draftSite": {
+    "theme": {
+      "id": "theme-cartagena-oficial",
+      "name": "Cartagena · Colombia (Oficial)",
+      "preset": "arena_caribe",
+      "bgColor": "#F6E8D4",
+      "surfaceColor": "#EFE0C9",
+      "inkColor": "#1A1A1A",
+      "mutedInkColor": "#4F4438",
+      "accentColor": "#C4512E",
+      "buttonBgColor": "#0B4D5C",
+      "buttonTextColor": "#F6E8D4",
+      "borderColor": "#D8C1A3",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Manrope",
+      "titleScale": "editorial",
+      "buttonStyle": "sharp",
+      "spacingDensity": "balanced",
+      "logoDarkUrl": "/assets/aistudio/yes_logo_cebcaf10.png",
+      "logoLightUrl": "/assets/aistudio/yes_logo_cebcaf10.png"
+    },
+    "hero": {
+      "layout": "diptych",
+      "eyebrow": "Moda urbana premium · Diseño de autor",
+      "titleLine1": "YES",
+      "titleLine2": "Want It, Own It.",
+      "description": "Moda con identidad propia. Diseños exclusivos. Arte que puedes vestir. Prendas que expresan quién eres.",
+      "primaryCtaLabel": "Descubrir colecciones",
+      "primaryCtaTarget": "colecciones",
+      "secondaryCtaLabel": "Personaliza tu prenda",
+      "secondaryCtaTarget": "personalizar",
+      "tertiaryLabel": "Ir al probador virtual",
+      "tertiaryTarget": "probador",
+      "footerCaption": "Cartagena · Bogotá · Envíos Colombia",
+      "textPosition": "left",
+      "overlayOpacity": 40,
+      "leftImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "leftImageLabel": "Woman & Tote",
+      "leftImageTitle": "Marfil Atelier",
+      "rightImageUrl": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "rightImageLabel": "Urban Essentials",
+      "rightImageTitle": "Heavyweight 260",
+      "mobileImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "videoUrl": "",
+      "promoTag": ""
+    },
+    "sections": [
+      {
+        "id": "sec-hero",
+        "type": "hero",
+        "label": "Portada principal (Hero)",
+        "visible": true
+      },
+      {
+        "id": "sec-collections",
+        "type": "collections",
+        "label": "Colecciones",
+        "visible": true
+      },
+      {
+        "id": "sec-catalog",
+        "type": "catalog",
+        "label": "Catálogo de productos",
+        "visible": true
+      },
+      {
+        "id": "sec-tryon",
+        "type": "tryon",
+        "label": "YES Virtual Fitting",
+        "visible": true
+      },
+      {
+        "id": "sec-customizer",
+        "type": "customizer",
+        "label": "Personaliza tu prenda",
+        "visible": true
+      },
+      {
+        "id": "sec-story",
+        "type": "story",
+        "label": "Nuestra historia y comunidad",
+        "visible": true
+      }
+    ],
+    "navLinks": [
+      {
+        "id": "nav-inicio",
+        "label": "Inicio",
+        "target": "inicio",
+        "visible": true
+      },
+      {
+        "id": "nav-colecciones",
+        "label": "Colecciones",
+        "target": "colecciones",
+        "visible": true
+      },
+      {
+        "id": "nav-catalogo",
+        "label": "Catálogo",
+        "target": "catalogo",
+        "visible": true
+      },
+      {
+        "id": "nav-probador",
+        "label": "Probador",
+        "target": "probador",
+        "visible": true
+      },
+      {
+        "id": "nav-personalizar",
+        "label": "Personalizar",
+        "target": "personalizar",
+        "visible": true
+      },
+      {
+        "id": "nav-historia",
+        "label": "Historia",
+        "target": "historia",
+        "visible": true
+      }
+    ],
+    "footer": {
+      "aboutText": "Moda urbana premium e ilustraciones exclusivas de autor. Prendas con identidad propia desde Colombia.",
+      "shippingLines": [
+        "Ciudades principales: 2 a 4 días hábiles.",
+        "Prendas personalizadas: 3 a 5 días hábiles de confección.",
+        "Cambios por talla o defecto dentro de 30 días.",
+        "Pagos en COP vía Wompi, Mercado Pago, PSE y transferencia."
+      ],
+      "legalTitle": "Propiedad creativa",
+      "legalText": "Todas las ilustraciones, composiciones y piezas de autor son propiedad intelectual exclusiva de YES.",
+      "legalSubtext": "Los archivos maestros de producción se almacenan en acceso privado exclusivo para taller.",
+      "copyrightText": "© 2026 YES — Want It, Own It. Todos los derechos reservados."
+    },
+    "seo": {
+      "title": "YES — WANT IT, OWN IT. | Moda Urbana Premium y Diseño de Autor",
+      "description": "Boutique colombiana de moda urbana premium, camisetas personalizadas, ilustraciones exclusivas de autor, tops y probador virtual YES Virtual Fitting.",
+      "keywords": "moda urbana colombia, camisetas oversize, diseño de autor, yes, cartagena, probador virtual",
+      "ogImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "canonicalUrl": "",
+      "robotsIndex": true,
+      "googleAnalyticsId": "",
+      "metaPixelId": ""
+    },
+    "general": {
+      "businessName": "YES",
+      "slogan": "WANT IT, OWN IT.",
+      "currency": "COP",
+      "country": "Colombia",
+      "taxRatePercent": 0,
+      "shippingStandardCop": 16000,
+      "freeShippingThresholdCop": 280000,
+      "coverageZones": "Cartagena, Bogotá, Medellín, Cali, Barranquilla y todo Colombia.",
+      "contactEmail": "contacto@yesatelier.co",
+      "whatsapp": "",
+      "instagramUrl": "",
+      "tiktokUrl": "",
+      "domain": "",
+      "wompiEnabled": true,
+      "mercadopagoEnabled": true,
+      "transferEnabled": true
+    }
+  },
+  "publishedAt": "2026-12-20T03:01:25.580Z",
+  "fittingLogs": [],
+  "publishedFitting": {
+    "colors": [
+      {
+        "id": "fcol-ivory",
+        "code": "ivory",
+        "name": "Marfil Atelier",
+        "hex": "#F3EFE7",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 1,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-black",
+        "code": "black",
+        "name": "Negro Carbón",
+        "hex": "#161616",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 2,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-sand",
+        "code": "sand",
+        "name": "Arena Cartagena",
+        "hex": "#9D7B5A",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 3,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-ash",
+        "code": "ash",
+        "name": "Gris Ceniza",
+        "hex": "#7A7874",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 4,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-olive",
+        "code": "olive",
+        "name": "Oliva Mineral",
+        "hex": "#4B5046",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": false,
+        "sortOrder": 5,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-slate",
+        "code": "slate",
+        "name": "Azul Pizarra",
+        "hex": "#2F3D4B",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": false,
+        "sortOrder": 6,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      }
+    ],
+    "garments": [
+      {
+        "id": "fgar-prod-01",
+        "productId": "prod-01",
+        "sku": "YES-ART-001",
+        "name": "Camiseta Oversize La Luna Caribe",
+        "category": "Camisetas oversize",
+        "silhouette": "camiseta_oversize",
+        "fitType": "Oversize estructurado (hombro caído)",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 240 gsm",
+        "composition": "100% Algodón orgánico peinado — 240 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 149000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-la-luna",
+          "des-botanica",
+          "des-escudo"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": true,
+        "sortOrder": 1,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-02",
+        "productId": "prod-02",
+        "sku": "YES-COL-002",
+        "name": "Camiseta Cartagena Colonial",
+        "category": "Camisetas clásicas",
+        "silhouette": "camiseta_clasica",
+        "fitType": "Regular unisex contemporáneo",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 220 gsm",
+        "composition": "100% Algodón Pima colombiano — 220 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 135000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-cartagena",
+          "des-rostros",
+          "des-la-luna"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": true,
+        "sortOrder": 2,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-03",
+        "productId": "prod-03",
+        "sku": "YES-ESS-003",
+        "name": "Camiseta Básica Atelier 260",
+        "category": "Camisetas clásicas",
+        "silhouette": "camiseta_clasica",
+        "fitType": "Boxy limpio de uso diario",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 260 gsm",
+        "composition": "100% Algodón heavyweight pre-encogido — 260 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 109000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-escudo",
+          "des-geometria"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": true,
+        "sortOrder": 3,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-04",
+        "productId": "prod-04",
+        "sku": "YES-LIM-004",
+        "name": "Camiseta Cápsula Nativa",
+        "category": "Camisetas oversize",
+        "silhouette": "camiseta_oversize",
+        "fitType": "Oversize de galería",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 250 gsm",
+        "composition": "100% Algodón orgánico lavado a la enzima — 250 gsm",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 169000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-nativa",
+          "des-rostros"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 4,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-05",
+        "productId": "prod-05",
+        "sku": "YES-HOM-005",
+        "name": "Camiseta Hombre Geometría 04",
+        "category": "Camisetas clásicas",
+        "silhouette": "camiseta_clasica",
+        "fitType": "Relaxed fit masculino",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 230 gsm",
+        "composition": "100% Algodón peinado de fibra larga — 230 gsm",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 129000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-geometria",
+          "des-escudo",
+          "des-sol-mar"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 5,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-06",
+        "productId": "prod-06",
+        "sku": "YES-WOM-006",
+        "name": "Crop Top Botánica de Sal",
+        "category": "Crop tops",
+        "silhouette": "crop_top",
+        "fitType": "Entallado suave (largo cintura)",
+        "neckType": "Redondo suave",
+        "sleeveType": "Corta ajustada",
+        "material": "Algodón 210 gsm",
+        "composition": "94% Algodón peinado, 6% Elastano — 210 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "priceCop": 95000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-botanica",
+          "des-la-luna",
+          "des-escudo"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 6,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-07",
+        "productId": "prod-07",
+        "sku": "YES-WOM-007",
+        "name": "Top Femenino Sol y Marea",
+        "category": "Tops",
+        "silhouette": "top_femenino",
+        "fitType": "Ajustado cómodo",
+        "neckType": "Redondo suave",
+        "sleeveType": "Corta ajustada",
+        "material": "Algodón 200 gsm",
+        "composition": "95% Algodón orgánico, 5% Spandex — 200 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "priceCop": 99000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-sol-mar",
+          "des-botanica"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 7,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-08",
+        "productId": "prod-08",
+        "sku": "YES-WOM-008",
+        "name": "Camiseta Mujer Rostros del Caribe",
+        "category": "Camisetas femeninas",
+        "silhouette": "camiseta_mujer",
+        "fitType": "Semi-entallado femenino",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 200 gsm",
+        "composition": "100% Algodón Pima suave — 200 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "priceCop": 139000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-rostros",
+          "des-la-luna",
+          "des-nativa"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 8,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-09",
+        "productId": "prod-09",
+        "sku": "YES-CUS-009",
+        "name": "Camiseta Personalizada Atelier",
+        "category": "Camisetas oversize",
+        "silhouette": "camiseta_oversize",
+        "fitType": "Oversize o clásico (configurable en estudio)",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 250 gsm",
+        "composition": "100% Algodón peinado premium — 250 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 155000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-escudo",
+          "des-cartagena",
+          "des-la-luna",
+          "des-geometria"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 9,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-10",
+        "productId": "prod-10",
+        "sku": "YES-ACC-010",
+        "name": "Tote Bag Lienzo Cartagena",
+        "category": "Otras prendas",
+        "silhouette": "tote_bag",
+        "fitType": "40 x 44 x 10 cm (capacidad laptop 16\")",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 340 gsm",
+        "composition": "100% Lona de algodón crudo — 340 gsm",
+        "sizes": [
+          "Única"
+        ],
+        "priceCop": 79000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "Única"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "Única"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "Única"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-cartagena",
+          "des-escudo",
+          "des-botanica"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 10,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      }
+    ],
+    "appearance": {
+      "title": "YES Virtual Fitting",
+      "subtitle": "Your style. Your identity. Your YES.",
+      "welcomeText": "Descubre cómo luce cada prenda antes de hacerla tuya. Selecciona solo los elementos disponibles en nuestro catálogo publicado.",
+      "coverImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "bgColor": "#F6E8D4",
+      "surfaceColor": "#EFE0C9",
+      "inkColor": "#1A1A1A",
+      "accentColor": "#C4512E",
+      "buttonBgColor": "#0B4D5C",
+      "buttonTextColor": "#F6E8D4",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Manrope",
+      "buttonStyle": "sharp",
+      "visibleCategories": [
+        "Camisetas",
+        "Camisetas oversize",
+        "Camisetas clásicas",
+        "Camisetas femeninas",
+        "Crop tops",
+        "Tops",
+        "Blusas",
+        "Sudaderas",
+        "Hoodies",
+        "Buzos",
+        "Otras prendas"
+      ],
+      "modelOrderIds": [
+        "mod-mateo",
+        "mod-valentina"
+      ],
+      "garmentOrderIds": [
+        "fgar-prod-01",
+        "fgar-prod-02",
+        "fgar-prod-03",
+        "fgar-prod-04",
+        "fgar-prod-05",
+        "fgar-prod-06",
+        "fgar-prod-07",
+        "fgar-prod-08",
+        "fgar-prod-09",
+        "fgar-prod-10"
+      ],
+      "featuredDesignIds": [
+        "des-la-luna",
+        "des-cartagena",
+        "des-nativa",
+        "des-rostros"
+      ],
+      "featuredColorIds": [
+        "fcol-ivory",
+        "fcol-black",
+        "fcol-sand",
+        "fcol-ash"
+      ],
+      "showSelfUpload": true,
+      "showModelsTab": true,
+      "showCompareMode": true,
+      "showSizeSelector": true,
+      "showFrontBackToggle": true
+    },
+    "enabledModelIds": [
+      "mod-mateo",
+      "mod-valentina"
+    ],
+    "enabledDesignIds": [
+      "des-la-luna",
+      "des-cartagena",
+      "des-nativa",
+      "des-rostros",
+      "des-escudo",
+      "des-botanica",
+      "des-geometria",
+      "des-sol-mar"
+    ],
+    "modelCategories": [
+      "Editorial",
+      "Natural y diverso",
+      "Urbano",
+      "Cápsula"
+    ],
+    "garmentCategories": [
+      "Camisetas",
+      "Camisetas oversize",
+      "Camisetas clásicas",
+      "Camisetas femeninas",
+      "Crop tops",
+      "Tops",
+      "Blusas",
+      "Sudaderas",
+      "Hoodies",
+      "Buzos",
+      "Otras prendas"
+    ],
+    "designCategories": [
+      "Ilustración de Autor",
+      "Colombia Edition",
+      "Limited Edition",
+      "Urban Essentials",
+      "Art Collection",
+      "Unisex Collection"
+    ],
+    "updatedAt": "2026-12-21T00:08:04.885Z"
+  },
+  "draftFitting": {
+    "colors": [
+      {
+        "id": "fcol-ivory",
+        "code": "ivory",
+        "name": "Marfil Atelier",
+        "hex": "#F3EFE7",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 1,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-black",
+        "code": "black",
+        "name": "Negro Carbón",
+        "hex": "#161616",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 2,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-sand",
+        "code": "sand",
+        "name": "Arena Cartagena",
+        "hex": "#9D7B5A",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 3,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-ash",
+        "code": "ash",
+        "name": "Gris Ceniza",
+        "hex": "#7A7874",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": true,
+        "sortOrder": 4,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-olive",
+        "code": "olive",
+        "name": "Oliva Mineral",
+        "hex": "#4B5046",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": false,
+        "sortOrder": 5,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fcol-slate",
+        "code": "slate",
+        "name": "Azul Pizarra",
+        "hex": "#2F3D4B",
+        "fabricImageUrl": "",
+        "active": true,
+        "featured": false,
+        "sortOrder": 6,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      }
+    ],
+    "garments": [
+      {
+        "id": "fgar-prod-01",
+        "productId": "prod-01",
+        "sku": "YES-ART-001",
+        "name": "Camiseta Oversize La Luna Caribe",
+        "category": "Camisetas oversize",
+        "silhouette": "camiseta_oversize",
+        "fitType": "Oversize estructurado (hombro caído)",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 240 gsm",
+        "composition": "100% Algodón orgánico peinado — 240 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 149000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-la-luna",
+          "des-botanica",
+          "des-escudo"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": true,
+        "sortOrder": 1,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-02",
+        "productId": "prod-02",
+        "sku": "YES-COL-002",
+        "name": "Camiseta Cartagena Colonial",
+        "category": "Camisetas clásicas",
+        "silhouette": "camiseta_clasica",
+        "fitType": "Regular unisex contemporáneo",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 220 gsm",
+        "composition": "100% Algodón Pima colombiano — 220 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 135000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-cartagena",
+          "des-rostros",
+          "des-la-luna"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": true,
+        "sortOrder": 2,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-03",
+        "productId": "prod-03",
+        "sku": "YES-ESS-003",
+        "name": "Camiseta Básica Atelier 260",
+        "category": "Camisetas clásicas",
+        "silhouette": "camiseta_clasica",
+        "fitType": "Boxy limpio de uso diario",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 260 gsm",
+        "composition": "100% Algodón heavyweight pre-encogido — 260 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 109000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-escudo",
+          "des-geometria"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": true,
+        "sortOrder": 3,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-04",
+        "productId": "prod-04",
+        "sku": "YES-LIM-004",
+        "name": "Camiseta Cápsula Nativa",
+        "category": "Camisetas oversize",
+        "silhouette": "camiseta_oversize",
+        "fitType": "Oversize de galería",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 250 gsm",
+        "composition": "100% Algodón orgánico lavado a la enzima — 250 gsm",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 169000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-nativa",
+          "des-rostros"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 4,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-05",
+        "productId": "prod-05",
+        "sku": "YES-HOM-005",
+        "name": "Camiseta Hombre Geometría 04",
+        "category": "Camisetas clásicas",
+        "silhouette": "camiseta_clasica",
+        "fitType": "Relaxed fit masculino",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 230 gsm",
+        "composition": "100% Algodón peinado de fibra larga — 230 gsm",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 129000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-geometria",
+          "des-escudo",
+          "des-sol-mar"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 5,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-06",
+        "productId": "prod-06",
+        "sku": "YES-WOM-006",
+        "name": "Crop Top Botánica de Sal",
+        "category": "Crop tops",
+        "silhouette": "crop_top",
+        "fitType": "Entallado suave (largo cintura)",
+        "neckType": "Redondo suave",
+        "sleeveType": "Corta ajustada",
+        "material": "Algodón 210 gsm",
+        "composition": "94% Algodón peinado, 6% Elastano — 210 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "priceCop": 95000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-botanica",
+          "des-la-luna",
+          "des-escudo"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 6,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-07",
+        "productId": "prod-07",
+        "sku": "YES-WOM-007",
+        "name": "Top Femenino Sol y Marea",
+        "category": "Tops",
+        "silhouette": "top_femenino",
+        "fitType": "Ajustado cómodo",
+        "neckType": "Redondo suave",
+        "sleeveType": "Corta ajustada",
+        "material": "Algodón 200 gsm",
+        "composition": "95% Algodón orgánico, 5% Spandex — 200 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "priceCop": 99000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-sol-mar",
+          "des-botanica"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 7,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-08",
+        "productId": "prod-08",
+        "sku": "YES-WOM-008",
+        "name": "Camiseta Mujer Rostros del Caribe",
+        "category": "Camisetas femeninas",
+        "silhouette": "camiseta_mujer",
+        "fitType": "Semi-entallado femenino",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 200 gsm",
+        "composition": "100% Algodón Pima suave — 200 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ],
+        "priceCop": 139000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-rostros",
+          "des-la-luna",
+          "des-nativa"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 8,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-09",
+        "productId": "prod-09",
+        "sku": "YES-CUS-009",
+        "name": "Camiseta Personalizada Atelier",
+        "category": "Camisetas oversize",
+        "silhouette": "camiseta_oversize",
+        "fitType": "Oversize o clásico (configurable en estudio)",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 250 gsm",
+        "composition": "100% Algodón peinado premium — 250 gsm",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "priceCop": 155000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-ash",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-olive",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-slate",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-escudo",
+          "des-cartagena",
+          "des-la-luna",
+          "des-geometria"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 9,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      },
+      {
+        "id": "fgar-prod-10",
+        "productId": "prod-10",
+        "sku": "YES-ACC-010",
+        "name": "Tote Bag Lienzo Cartagena",
+        "category": "Otras prendas",
+        "silhouette": "tote_bag",
+        "fitType": "40 x 44 x 10 cm (capacidad laptop 16\")",
+        "neckType": "Cuello rib reforzado",
+        "sleeveType": "Corta estructurada",
+        "material": "Algodón 340 gsm",
+        "composition": "100% Lona de algodón crudo — 340 gsm",
+        "sizes": [
+          "Única"
+        ],
+        "priceCop": 79000,
+        "frontImageUrl": "",
+        "backImageUrl": "",
+        "detailImageUrls": [],
+        "colorConfigs": [
+          {
+            "colorId": "fcol-ivory",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "Única"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-black",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "Única"
+            ],
+            "active": true
+          },
+          {
+            "colorId": "fcol-sand",
+            "referenceImageUrl": "",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "Única"
+            ],
+            "active": true
+          }
+        ],
+        "allowedDesignIds": [
+          "des-cartagena",
+          "des-escudo",
+          "des-botanica"
+        ],
+        "allowedModelIds": [
+          "mod-mateo",
+          "mod-valentina"
+        ],
+        "active": true,
+        "featured": false,
+        "sortOrder": 10,
+        "createdAt": "2026-12-21T00:08:04.885Z"
+      }
+    ],
+    "appearance": {
+      "title": "YES Virtual Fitting",
+      "subtitle": "Your style. Your identity. Your YES.",
+      "welcomeText": "Descubre cómo luce cada prenda antes de hacerla tuya. Selecciona solo los elementos disponibles en nuestro catálogo publicado.",
+      "coverImageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "bgColor": "#F6E8D4",
+      "surfaceColor": "#EFE0C9",
+      "inkColor": "#1A1A1A",
+      "accentColor": "#C4512E",
+      "buttonBgColor": "#0B4D5C",
+      "buttonTextColor": "#F6E8D4",
+      "headingFont": "Cormorant Garamond",
+      "bodyFont": "Manrope",
+      "buttonStyle": "sharp",
+      "visibleCategories": [
+        "Camisetas",
+        "Camisetas oversize",
+        "Camisetas clásicas",
+        "Camisetas femeninas",
+        "Crop tops",
+        "Tops",
+        "Blusas",
+        "Sudaderas",
+        "Hoodies",
+        "Buzos",
+        "Otras prendas"
+      ],
+      "modelOrderIds": [
+        "mod-mateo",
+        "mod-valentina"
+      ],
+      "garmentOrderIds": [
+        "fgar-prod-01",
+        "fgar-prod-02",
+        "fgar-prod-03",
+        "fgar-prod-04",
+        "fgar-prod-05",
+        "fgar-prod-06",
+        "fgar-prod-07",
+        "fgar-prod-08",
+        "fgar-prod-09",
+        "fgar-prod-10"
+      ],
+      "featuredDesignIds": [
+        "des-la-luna",
+        "des-cartagena",
+        "des-nativa",
+        "des-rostros"
+      ],
+      "featuredColorIds": [
+        "fcol-ivory",
+        "fcol-black",
+        "fcol-sand",
+        "fcol-ash"
+      ],
+      "showSelfUpload": true,
+      "showModelsTab": true,
+      "showCompareMode": true,
+      "showSizeSelector": true,
+      "showFrontBackToggle": true
+    },
+    "enabledModelIds": [
+      "mod-mateo",
+      "mod-valentina"
+    ],
+    "enabledDesignIds": [
+      "des-la-luna",
+      "des-cartagena",
+      "des-nativa",
+      "des-rostros",
+      "des-escudo",
+      "des-botanica",
+      "des-geometria",
+      "des-sol-mar"
+    ],
+    "modelCategories": [
+      "Editorial",
+      "Natural y diverso",
+      "Urbano",
+      "Cápsula"
+    ],
+    "garmentCategories": [
+      "Camisetas",
+      "Camisetas oversize",
+      "Camisetas clásicas",
+      "Camisetas femeninas",
+      "Crop tops",
+      "Tops",
+      "Blusas",
+      "Sudaderas",
+      "Hoodies",
+      "Buzos",
+      "Otras prendas"
+    ],
+    "designCategories": [
+      "Ilustración de Autor",
+      "Colombia Edition",
+      "Limited Edition",
+      "Urban Essentials",
+      "Art Collection",
+      "Unisex Collection"
+    ],
+    "updatedAt": "2026-12-21T00:08:04.885Z",
+    "fittingTypography": {
+      "enabledFontIds": [
+        "font-cormorant",
+        "font-manrope",
+        "font-ibm-mono",
+        "font-playfair",
+        "font-inter",
+        "font-dm-sans",
+        "font-lora",
+        "font-space-grotesk",
+        "font-bodoni",
+        "font-libre-baskerville",
+        "font-montserrat"
+      ],
+      "defaultFontFamily": "Cormorant Garamond",
+      "defaultTextSize": 16,
+      "defaultTextColor": "#141413",
+      "defaultTextAlign": "center",
+      "allowBold": true,
+      "allowItalic": true,
+      "presets": [
+        {
+          "id": "txt-yes",
+          "text": "Want It, Own It.",
+          "active": true
+        },
+        {
+          "id": "txt-limited",
+          "text": "Edición Limitada YES",
+          "active": true
+        },
+        {
+          "id": "txt-cartagena",
+          "text": "Cartagena · Colombia",
+          "active": true
+        }
+      ]
+    }
+  },
+  "fittingPublishedAt": "2026-12-21T00:08:04.885Z",
+  "paymentMethods": [
+    {
+      "id": "pm-transferencia",
+      "code": "transferencia",
+      "name": "Transferencia bancaria",
+      "kind": "bank_transfer",
+      "provider": "manual",
+      "description": "Transferencia directa desde tu banco. Requiere comprobante para verificación.",
+      "instructions": "Transfiere el valor exacto y adjunta tu comprobante en imagen o PDF.",
+      "buyerMessage": "Tu pedido quedará en revisión hasta que confirmemos el ingreso en cuenta.",
+      "conditions": "Verificación manual en horario hábil.",
+      "requiresReceipt": true,
+      "featured": false,
+      "active": true,
+      "sortOrder": 1,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-consignacion",
+      "code": "consignacion",
+      "name": "Consignación bancaria",
+      "kind": "deposit",
+      "provider": "manual",
+      "description": "Consignación en corresponsal o sucursal bancaria.",
+      "instructions": "Conserva el tirilla o recibo de consignación y adjunta una fotografía legible.",
+      "buyerMessage": "El pedido se confirma únicamente tras validar la consignación.",
+      "conditions": "Sujeto a verificación bancaria.",
+      "requiresReceipt": true,
+      "featured": false,
+      "active": true,
+      "sortOrder": 2,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-nequi",
+      "code": "nequi",
+      "name": "Nequi",
+      "kind": "wallet",
+      "provider": "manual",
+      "description": "Pago rápido desde tu billetera Nequi.",
+      "instructions": "Envía el monto exacto al número configurado y sube el comprobante de la transacción.",
+      "buyerMessage": "El pago queda pendiente de verificación manual.",
+      "conditions": "Incluye el número de pedido en el mensaje si tu app lo permite.",
+      "requiresReceipt": true,
+      "featured": true,
+      "active": true,
+      "sortOrder": 3,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-daviplata",
+      "code": "daviplata",
+      "name": "Daviplata",
+      "kind": "wallet",
+      "provider": "manual",
+      "description": "Pago desde tu billetera digital Daviplata.",
+      "instructions": "Realiza el envío al número Daviplata habilitado y adjunta el soporte.",
+      "buyerMessage": "Pendiente de confirmación por nuestro equipo financiero.",
+      "conditions": "",
+      "requiresReceipt": true,
+      "featured": false,
+      "active": true,
+      "sortOrder": 4,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-pse",
+      "code": "pse",
+      "name": "PSE",
+      "kind": "gateway_pse",
+      "provider": "wompi",
+      "description": "Débito en línea desde tu cuenta bancaria a través de pasarela segura.",
+      "instructions": "Serás dirigido al flujo seguro del proveedor electrónico configurado.",
+      "buyerMessage": "La confirmación ocurre automáticamente vía webhook firmado.",
+      "conditions": "Requiere credenciales activas del proveedor.",
+      "requiresReceipt": false,
+      "featured": false,
+      "active": true,
+      "sortOrder": 5,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-debito",
+      "code": "tarjeta_debito",
+      "name": "Tarjetas débito",
+      "kind": "gateway_card",
+      "provider": "wompi",
+      "description": "Pago electrónico con tarjeta débito procesado por pasarela.",
+      "instructions": "El cobro se procesa fuera de YES en la pasarela segura.",
+      "buyerMessage": "YES nunca almacena datos completos ni códigos de seguridad de tarjetas.",
+      "conditions": "",
+      "requiresReceipt": false,
+      "featured": false,
+      "active": true,
+      "sortOrder": 6,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-credito",
+      "code": "tarjeta_credito",
+      "name": "Tarjetas crédito",
+      "kind": "gateway_card",
+      "provider": "wompi",
+      "description": "Visa, Mastercard o Amex mediante pasarela segura.",
+      "instructions": "El cobro se procesa en la pasarela electrónica autorizada.",
+      "buyerMessage": "Confirmación instantánea únicamente tras respuesta segura del proveedor.",
+      "conditions": "",
+      "requiresReceipt": false,
+      "featured": false,
+      "active": true,
+      "sortOrder": 7,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-wompi",
+      "code": "wompi",
+      "name": "Wompi",
+      "kind": "gateway_wompi",
+      "provider": "wompi",
+      "description": "Bancolombia, Nequi, PSE y tarjetas con Wompi Colombia.",
+      "instructions": "Procesamiento directo con Wompi (requiere llaves en el servidor).",
+      "buyerMessage": "No se simula ningún cobro si la pasarela no está conectada.",
+      "conditions": "",
+      "requiresReceipt": false,
+      "featured": true,
+      "active": true,
+      "sortOrder": 8,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "pm-mercadopago",
+      "code": "mercadopago",
+      "name": "Mercado Pago",
+      "kind": "gateway_mercadopago",
+      "provider": "mercadopago",
+      "description": "Saldo, cuotas y medios locales con Mercado Pago.",
+      "instructions": "Procesamiento electrónico mediante Mercado Pago.",
+      "buyerMessage": "Confirmación real validada por el servidor.",
+      "conditions": "",
+      "requiresReceipt": false,
+      "featured": false,
+      "active": true,
+      "sortOrder": 9,
+      "accountIds": [],
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    }
+  ],
+  "bankAccounts": [],
+  "paymentReceipts": [],
+  "paymentTransactions": [],
+  "customFonts": [
+    {
+      "id": "font-cormorant",
+      "family": "Cormorant Garamond",
+      "label": "Cormorant Garamond (Editorial Serif)",
+      "source": "google",
+      "weights": "400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-manrope",
+      "family": "Manrope",
+      "label": "Manrope (Minimal Sans)",
+      "source": "google",
+      "weights": "300;400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-ibm-mono",
+      "family": "IBM Plex Mono",
+      "label": "IBM Plex Mono (Technical Mono)",
+      "source": "google",
+      "weights": "400;500;600",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-playfair",
+      "family": "Playfair Display",
+      "label": "Playfair Display (Luxury Serif)",
+      "source": "google",
+      "weights": "400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-inter",
+      "family": "Inter",
+      "label": "Inter (Modern Sans)",
+      "source": "google",
+      "weights": "300;400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-dm-sans",
+      "family": "DM Sans",
+      "label": "DM Sans (Contemporary)",
+      "source": "google",
+      "weights": "400;500;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-lora",
+      "family": "Lora",
+      "label": "Lora (Classic Serif)",
+      "source": "google",
+      "weights": "400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-space-grotesk",
+      "family": "Space Grotesk",
+      "label": "Space Grotesk (Urban Studio)",
+      "source": "google",
+      "weights": "400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-bodoni",
+      "family": "Bodoni Moda",
+      "label": "Bodoni Moda (High Fashion)",
+      "source": "google",
+      "weights": "400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-libre-baskerville",
+      "family": "Libre Baskerville",
+      "label": "Libre Baskerville (Atelier Serif)",
+      "source": "google",
+      "weights": "400;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "font-montserrat",
+      "family": "Montserrat",
+      "label": "Montserrat (Geometric)",
+      "source": "google",
+      "weights": "300;400;500;600;700",
+      "active": true,
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    }
+  ],
+  "typographyThemes": [
+    {
+      "id": "theme-editorial-luxury",
+      "name": "Editorial Luxury",
+      "description": "Serif clásica de alta moda con sans minimalista y acentos mono.",
+      "isBuiltin": true,
+      "elements": {
+        "logo": {
+          "fontFamily": "Cormorant Garamond",
+          "sizeDesktop": 28,
+          "sizeTablet": 24,
+          "sizeMobile": 22,
+          "weight": 600,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.08,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "heroTitle": {
+          "fontFamily": "Cormorant Garamond",
+          "sizeDesktop": 72,
+          "sizeTablet": 52,
+          "sizeMobile": 38,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.02,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "subtitle": {
+          "fontFamily": "Cormorant Garamond",
+          "sizeDesktop": 22,
+          "sizeTablet": 19,
+          "sizeMobile": 17,
+          "weight": 400,
+          "color": "#8A765F",
+          "lineHeight": 1.35,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": true,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "headings": {
+          "fontFamily": "Cormorant Garamond",
+          "sizeDesktop": 44,
+          "sizeTablet": 34,
+          "sizeMobile": 28,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.08,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "productDesc": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 14,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5B5750",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "collectionDesc": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5B5750",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "infoText": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#5B5750",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "buttons": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 12,
+          "sizeTablet": 12,
+          "sizeMobile": 11.5,
+          "weight": 600,
+          "color": "#FAFAFA",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "navMenu": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 12,
+          "sizeTablet": 11.5,
+          "sizeMobile": 13,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.1,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "prices": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 14,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "promoTags": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 11,
+          "sizeTablet": 11,
+          "sizeMobile": 10.5,
+          "weight": 500,
+          "color": "#8A765F",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "forms": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13.5,
+          "sizeMobile": 14,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "footer": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 13,
+          "sizeTablet": 12.5,
+          "sizeMobile": 12.5,
+          "weight": 400,
+          "color": "#5B5750",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "cart": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "checkout": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "editorial": {
+          "fontFamily": "Cormorant Garamond",
+          "sizeDesktop": 19,
+          "sizeTablet": 17,
+          "sizeMobile": 16,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "newsletter": {
+          "fontFamily": "Manrope",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5B5750",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "center",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        }
+      },
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "theme-modern-minimal",
+      "name": "Modern Minimal",
+      "description": "Líneas limpias contemporáneas con Inter y DM Sans.",
+      "isBuiltin": true,
+      "elements": {
+        "logo": {
+          "fontFamily": "DM Sans",
+          "sizeDesktop": 28,
+          "sizeTablet": 24,
+          "sizeMobile": 22,
+          "weight": 600,
+          "color": "#111110",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.08,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "heroTitle": {
+          "fontFamily": "DM Sans",
+          "sizeDesktop": 72,
+          "sizeTablet": 52,
+          "sizeMobile": 38,
+          "weight": 500,
+          "color": "#111110",
+          "lineHeight": 1.02,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "subtitle": {
+          "fontFamily": "DM Sans",
+          "sizeDesktop": 22,
+          "sizeTablet": 19,
+          "sizeMobile": 17,
+          "weight": 400,
+          "color": "#7A6E5D",
+          "lineHeight": 1.35,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": true,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "headings": {
+          "fontFamily": "DM Sans",
+          "sizeDesktop": 44,
+          "sizeTablet": 34,
+          "sizeMobile": 28,
+          "weight": 500,
+          "color": "#111110",
+          "lineHeight": 1.08,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "productDesc": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 14,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5A5A56",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "collectionDesc": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5A5A56",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "infoText": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#5A5A56",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "buttons": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 12,
+          "sizeTablet": 12,
+          "sizeMobile": 11.5,
+          "weight": 600,
+          "color": "#FAFAFA",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "navMenu": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 12,
+          "sizeTablet": 11.5,
+          "sizeMobile": 13,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.1,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "prices": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 14,
+          "weight": 500,
+          "color": "#111110",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "promoTags": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 11,
+          "sizeTablet": 11,
+          "sizeMobile": 10.5,
+          "weight": 500,
+          "color": "#7A6E5D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "forms": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13.5,
+          "sizeMobile": 14,
+          "weight": 400,
+          "color": "#111110",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "footer": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 13,
+          "sizeTablet": 12.5,
+          "sizeMobile": 12.5,
+          "weight": 400,
+          "color": "#5A5A56",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "cart": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#111110",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "checkout": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#111110",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "editorial": {
+          "fontFamily": "DM Sans",
+          "sizeDesktop": 19,
+          "sizeTablet": 17,
+          "sizeMobile": 16,
+          "weight": 400,
+          "color": "#111110",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "newsletter": {
+          "fontFamily": "Inter",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5A5A56",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "center",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        }
+      },
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "theme-urban-contemporary",
+      "name": "Urban Contemporary",
+      "description": "Carácter urbano arquitectónico con Space Grotesk y Montserrat.",
+      "isBuiltin": true,
+      "elements": {
+        "logo": {
+          "fontFamily": "Space Grotesk",
+          "sizeDesktop": 28,
+          "sizeTablet": 24,
+          "sizeMobile": 22,
+          "weight": 600,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.08,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "heroTitle": {
+          "fontFamily": "Space Grotesk",
+          "sizeDesktop": 72,
+          "sizeTablet": 52,
+          "sizeMobile": 38,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.02,
+          "letterSpacing": 0.02,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "subtitle": {
+          "fontFamily": "Space Grotesk",
+          "sizeDesktop": 22,
+          "sizeTablet": 19,
+          "sizeMobile": 17,
+          "weight": 400,
+          "color": "#6F6354",
+          "lineHeight": 1.35,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": true,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "headings": {
+          "fontFamily": "Space Grotesk",
+          "sizeDesktop": 44,
+          "sizeTablet": 34,
+          "sizeMobile": 28,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.08,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "productDesc": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 14,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#4A4946",
+          "lineHeight": 1.65,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "collectionDesc": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#4A4946",
+          "lineHeight": 1.65,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "infoText": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#4A4946",
+          "lineHeight": 1.65,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "buttons": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 12,
+          "sizeTablet": 12,
+          "sizeMobile": 11.5,
+          "weight": 600,
+          "color": "#FAFAFA",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "navMenu": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 12,
+          "sizeTablet": 11.5,
+          "sizeMobile": 13,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.1,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "prices": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 14,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "promoTags": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 11,
+          "sizeTablet": 11,
+          "sizeMobile": 10.5,
+          "weight": 500,
+          "color": "#6F6354",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "forms": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13.5,
+          "sizeMobile": 14,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "footer": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 13,
+          "sizeTablet": 12.5,
+          "sizeMobile": 12.5,
+          "weight": 400,
+          "color": "#4A4946",
+          "lineHeight": 1.65,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "cart": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "checkout": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "editorial": {
+          "fontFamily": "Space Grotesk",
+          "sizeDesktop": 19,
+          "sizeTablet": 17,
+          "sizeMobile": 16,
+          "weight": 400,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "newsletter": {
+          "fontFamily": "Montserrat",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#4A4946",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.02,
+          "textTransform": "none",
+          "textAlign": "center",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        }
+      },
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    },
+    {
+      "id": "theme-artistic-studio",
+      "name": "Artistic Studio",
+      "description": "Contraste de pasarela con Bodoni Moda y Lora.",
+      "isBuiltin": true,
+      "elements": {
+        "logo": {
+          "fontFamily": "Bodoni Moda",
+          "sizeDesktop": 28,
+          "sizeTablet": 24,
+          "sizeMobile": 22,
+          "weight": 600,
+          "color": "#161513",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.08,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "heroTitle": {
+          "fontFamily": "Bodoni Moda",
+          "sizeDesktop": 72,
+          "sizeTablet": 52,
+          "sizeMobile": 38,
+          "weight": 500,
+          "color": "#161513",
+          "lineHeight": 1.02,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "subtitle": {
+          "fontFamily": "Bodoni Moda",
+          "sizeDesktop": 22,
+          "sizeTablet": 19,
+          "sizeMobile": 17,
+          "weight": 400,
+          "color": "#8A765F",
+          "lineHeight": 1.35,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": true,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "headings": {
+          "fontFamily": "Bodoni Moda",
+          "sizeDesktop": 44,
+          "sizeTablet": 34,
+          "sizeMobile": 28,
+          "weight": 500,
+          "color": "#161513",
+          "lineHeight": 1.08,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "productDesc": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 14,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5C564E",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "collectionDesc": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5C564E",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "infoText": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#5C564E",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "buttons": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 12,
+          "sizeTablet": 12,
+          "sizeMobile": 11.5,
+          "weight": 600,
+          "color": "#FAFAFA",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "navMenu": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 12,
+          "sizeTablet": 11.5,
+          "sizeMobile": 13,
+          "weight": 500,
+          "color": "#0E0E0D",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.1,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "prices": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 15,
+          "sizeTablet": 14,
+          "sizeMobile": 14,
+          "weight": 500,
+          "color": "#161513",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "promoTags": {
+          "fontFamily": "IBM Plex Mono",
+          "sizeDesktop": 11,
+          "sizeTablet": 11,
+          "sizeMobile": 10.5,
+          "weight": 500,
+          "color": "#8A765F",
+          "lineHeight": 1.55,
+          "letterSpacing": 0.14,
+          "textTransform": "uppercase",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "forms": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13.5,
+          "sizeMobile": 14,
+          "weight": 400,
+          "color": "#161513",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "footer": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 13,
+          "sizeTablet": 12.5,
+          "sizeMobile": 12.5,
+          "weight": 400,
+          "color": "#5C564E",
+          "lineHeight": 1.65,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "cart": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#161513",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "checkout": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 13.5,
+          "sizeTablet": 13,
+          "sizeMobile": 13,
+          "weight": 400,
+          "color": "#161513",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "editorial": {
+          "fontFamily": "Bodoni Moda",
+          "sizeDesktop": 19,
+          "sizeTablet": 17,
+          "sizeMobile": 16,
+          "weight": 400,
+          "color": "#161513",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "left",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        },
+        "newsletter": {
+          "fontFamily": "Lora",
+          "sizeDesktop": 14,
+          "sizeTablet": 13.5,
+          "sizeMobile": 13.5,
+          "weight": 400,
+          "color": "#5C564E",
+          "lineHeight": 1.55,
+          "letterSpacing": 0,
+          "textTransform": "none",
+          "textAlign": "center",
+          "italic": false,
+          "bold": false,
+          "underline": false,
+          "paragraphSpacing": 12
+        }
+      },
+      "createdAt": "2026-12-21T00:08:04.887Z"
+    }
+  ],
+  "publishedTypography": {
+    "elements": {
+      "logo": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 28,
+        "sizeTablet": 24,
+        "sizeMobile": 22,
+        "weight": 600,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.08,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "heroTitle": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 72,
+        "sizeTablet": 52,
+        "sizeMobile": 38,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.02,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "subtitle": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 22,
+        "sizeTablet": 19,
+        "sizeMobile": 17,
+        "weight": 400,
+        "color": "#8A765F",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": true,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "headings": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 44,
+        "sizeTablet": 34,
+        "sizeMobile": 28,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.08,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "productDesc": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 14,
+        "sizeTablet": 14,
+        "sizeMobile": 13.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "collectionDesc": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 15,
+        "sizeTablet": 14,
+        "sizeMobile": 13.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "infoText": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 14,
+        "sizeTablet": 13.5,
+        "sizeMobile": 13,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "buttons": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 12,
+        "sizeTablet": 12,
+        "sizeMobile": 11.5,
+        "weight": 600,
+        "color": "#FAFAFA",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.14,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "navMenu": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 12,
+        "sizeTablet": 11.5,
+        "sizeMobile": 13,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.1,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "prices": {
+        "fontFamily": "IBM Plex Mono",
+        "sizeDesktop": 15,
+        "sizeTablet": 14,
+        "sizeMobile": 14,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "promoTags": {
+        "fontFamily": "IBM Plex Mono",
+        "sizeDesktop": 11,
+        "sizeTablet": 11,
+        "sizeMobile": 10.5,
+        "weight": 500,
+        "color": "#8A765F",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.14,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "forms": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13.5,
+        "sizeTablet": 13.5,
+        "sizeMobile": 14,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "footer": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13,
+        "sizeTablet": 12.5,
+        "sizeMobile": 12.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "cart": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13.5,
+        "sizeTablet": 13,
+        "sizeMobile": 13,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "checkout": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13.5,
+        "sizeTablet": 13,
+        "sizeMobile": 13,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "editorial": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 19,
+        "sizeTablet": 17,
+        "sizeMobile": 16,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "newsletter": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 14,
+        "sizeTablet": 13.5,
+        "sizeMobile": 13.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "center",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      }
+    },
+    "sectionOverrides": {},
+    "richContents": [
+      {
+        "id": "rc-story",
+        "key": "story",
+        "title": "Nuestra historia",
+        "category": "historia",
+        "blocks": [
+          {
+            "id": "b-story-1",
+            "type": "heading",
+            "text": "Arte urbano que puedes vestir."
+          },
+          {
+            "id": "b-story-2",
+            "type": "paragraph",
+            "text": "YES nació con una convicción clara: una camiseta no es un lienzo genérico, es una pieza de identidad cultural y confección consciente."
+          }
+        ],
+        "updatedAt": "2026-12-21T00:08:04.888Z"
+      },
+      {
+        "id": "rc-materials",
+        "key": "materials",
+        "title": "Información de materiales",
+        "category": "materiales",
+        "blocks": [
+          {
+            "id": "b-mat-1",
+            "type": "subheading",
+            "text": "Algodón de alto gramaje"
+          },
+          {
+            "id": "b-mat-2",
+            "type": "list",
+            "items": [
+              "Algodón peinado 230–260 gsm pre-encogido.",
+              "Cuellos en rib reforzado que conservan su forma.",
+              "Tintas suaves al tacto de larga duración."
+            ]
+          }
+        ],
+        "updatedAt": "2026-12-21T00:08:04.888Z"
+      },
+      {
+        "id": "rc-shipping",
+        "key": "shipping",
+        "title": "Información de envíos",
+        "category": "envios",
+        "blocks": [
+          {
+            "id": "b-ship-1",
+            "type": "paragraph",
+            "text": "Realizamos envíos a toda Colombia con seguimiento de guía desde nuestro taller."
+          }
+        ],
+        "updatedAt": "2026-12-21T00:08:04.888Z"
+      }
+    ],
+    "activeThemeId": "theme-editorial-luxury",
+    "updatedAt": "2026-12-21T00:08:04.888Z"
+  },
+  "draftTypography": {
+    "elements": {
+      "logo": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 28,
+        "sizeTablet": 24,
+        "sizeMobile": 22,
+        "weight": 600,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.08,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "heroTitle": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 72,
+        "sizeTablet": 52,
+        "sizeMobile": 38,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.02,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "subtitle": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 22,
+        "sizeTablet": 19,
+        "sizeMobile": 17,
+        "weight": 400,
+        "color": "#8A765F",
+        "lineHeight": 1.35,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": true,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "headings": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 44,
+        "sizeTablet": 34,
+        "sizeMobile": 28,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.08,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "productDesc": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 14,
+        "sizeTablet": 14,
+        "sizeMobile": 13.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "collectionDesc": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 15,
+        "sizeTablet": 14,
+        "sizeMobile": 13.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "infoText": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 14,
+        "sizeTablet": 13.5,
+        "sizeMobile": 13,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "buttons": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 12,
+        "sizeTablet": 12,
+        "sizeMobile": 11.5,
+        "weight": 600,
+        "color": "#FAFAFA",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.14,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "navMenu": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 12,
+        "sizeTablet": 11.5,
+        "sizeMobile": 13,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.1,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "prices": {
+        "fontFamily": "IBM Plex Mono",
+        "sizeDesktop": 15,
+        "sizeTablet": 14,
+        "sizeMobile": 14,
+        "weight": 500,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "promoTags": {
+        "fontFamily": "IBM Plex Mono",
+        "sizeDesktop": 11,
+        "sizeTablet": 11,
+        "sizeMobile": 10.5,
+        "weight": 500,
+        "color": "#8A765F",
+        "lineHeight": 1.55,
+        "letterSpacing": 0.14,
+        "textTransform": "uppercase",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "forms": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13.5,
+        "sizeTablet": 13.5,
+        "sizeMobile": 14,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "footer": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13,
+        "sizeTablet": 12.5,
+        "sizeMobile": 12.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.65,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "cart": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13.5,
+        "sizeTablet": 13,
+        "sizeMobile": 13,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "checkout": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 13.5,
+        "sizeTablet": 13,
+        "sizeMobile": 13,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "editorial": {
+        "fontFamily": "Cormorant Garamond",
+        "sizeDesktop": 19,
+        "sizeTablet": 17,
+        "sizeMobile": 16,
+        "weight": 400,
+        "color": "#0E0E0D",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "left",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      },
+      "newsletter": {
+        "fontFamily": "Manrope",
+        "sizeDesktop": 14,
+        "sizeTablet": 13.5,
+        "sizeMobile": 13.5,
+        "weight": 400,
+        "color": "#5B5750",
+        "lineHeight": 1.55,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "textAlign": "center",
+        "italic": false,
+        "bold": false,
+        "underline": false,
+        "paragraphSpacing": 12
+      }
+    },
+    "sectionOverrides": {},
+    "richContents": [
+      {
+        "id": "rc-story",
+        "key": "story",
+        "title": "Nuestra historia",
+        "category": "historia",
+        "blocks": [
+          {
+            "id": "b-story-1",
+            "type": "heading",
+            "text": "Arte urbano que puedes vestir."
+          },
+          {
+            "id": "b-story-2",
+            "type": "paragraph",
+            "text": "YES nació con una convicción clara: una camiseta no es un lienzo genérico, es una pieza de identidad cultural y confección consciente."
+          }
+        ],
+        "updatedAt": "2026-12-21T00:08:04.888Z"
+      },
+      {
+        "id": "rc-materials",
+        "key": "materials",
+        "title": "Información de materiales",
+        "category": "materiales",
+        "blocks": [
+          {
+            "id": "b-mat-1",
+            "type": "subheading",
+            "text": "Algodón de alto gramaje"
+          },
+          {
+            "id": "b-mat-2",
+            "type": "list",
+            "items": [
+              "Algodón peinado 230–260 gsm pre-encogido.",
+              "Cuellos en rib reforzado que conservan su forma.",
+              "Tintas suaves al tacto de larga duración."
+            ]
+          }
+        ],
+        "updatedAt": "2026-12-21T00:08:04.888Z"
+      },
+      {
+        "id": "rc-shipping",
+        "key": "shipping",
+        "title": "Información de envíos",
+        "category": "envios",
+        "blocks": [
+          {
+            "id": "b-ship-1",
+            "type": "paragraph",
+            "text": "Realizamos envíos a toda Colombia con seguimiento de guía desde nuestro taller."
+          }
+        ],
+        "updatedAt": "2026-12-21T00:08:04.888Z"
+      }
+    ],
+    "activeThemeId": "theme-editorial-luxury",
+    "updatedAt": "2026-12-21T00:08:04.888Z"
+  },
+  "typographyPublishedAt": "2026-12-21T00:08:04.888Z",
+  "typographyVersions": [],
+  "typographyLogs": [],
+  "fittingAccessories": [],
+  "inventoryMovements": [],
+  "adminNotifications": [],
+  "notificationSettings": {
+    "lowStockThreshold": 5,
+    "alertEmail": "",
+    "emailEnabled": false,
+    "whatsappPhone": "",
+    "whatsappEnabled": false,
+    "notifyOnNewOrder": true,
+    "notifyOnPaymentConfirmed": true,
+    "notifyOnOrderCanceled": true,
+    "notifyOnNewCustomer": true,
+    "notifyOnLowStock": true
+  },
+  "announcements": [],
+  "shippingZones": []
+}
