@@ -419,6 +419,7 @@ export interface FittingConfigSummary {
   enabled?: boolean;
   activeProvider: string | null;
   selectedProviderSetting: string;
+  missingEnvVars?: string[];
   timeoutMs: number;
   maxPerHour: number;
   retentionHours: number;

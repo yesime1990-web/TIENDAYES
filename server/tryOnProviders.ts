@@ -5,6 +5,7 @@ export type TryOnProviderName = 'fashn' | 'replicate' | 'custom' | 'gemini';
 export interface TryOnGenerateInput {
   personImageBase64: string;
   personImageMimeType: string;
+  garmentName?: string;
   garmentDescription: string;
   garmentColorName: string;
   garmentColorHex: string;
@@ -17,6 +18,8 @@ export interface TryOnGenerateInput {
   customText?: string;
   placement?: 'pecho' | 'espalda' | 'manga';
   garmentImageUrl?: string;
+  garmentImageBase64?: string;
+  garmentImageMimeType?: string;
 }
 
 export interface TryOnGenerateResult {
@@ -54,25 +57,69 @@ export function isAllowedExternalHttpsUrl(rawUrl: string): boolean {
   }
 }
 
+function resolveGarmentImageRef(input: TryOnGenerateInput): string | undefined {
+  if (input.garmentImageBase64 && input.garmentImageMimeType) {
+    return `data:${input.garmentImageMimeType};base64,${input.garmentImageBase64}`;
+  }
+  if (input.garmentImageUrl && isAllowedExternalHttpsUrl(input.garmentImageUrl)) {
+    return input.garmentImageUrl;
+  }
+  return undefined;
+}
+
+function mapFashnCategory(garmentCategory: string): 'tops' | 'bottoms' | 'one-pieces' | 'auto' {
+  const c = (garmentCategory || '').toLowerCase();
+  if (/pantal[oó]n|jean|short|falda|bermuda|bottom/.test(c)) return 'bottoms';
+  if (/vestido|enterizo|mono|jumpsuit|dress|one-piece/.test(c)) return 'one-pieces';
+  if (/camiseta|top|crop|camisa|buzo|hoodie|sudadera|chaqueta|chaleco|polo|blusa/.test(c)) return 'tops';
+  return 'auto';
+}
+
+function abortableDelay(ms: number, signal: AbortSignal): Promise<void> {
+  if (signal.aborted) return Promise.reject(new Error('Tiempo de espera agotado.'));
+  return new Promise((resolve, reject) => {
+    const onAbort = () => {
+      clearTimeout(timer);
+      reject(new Error('Tiempo de espera agotado.'));
+    };
+    const timer = setTimeout(() => {
+      signal.removeEventListener('abort', onAbort);
+      resolve();
+    }, ms);
+    signal.addEventListener('abort', onAbort, { once: true });
+  });
+}
+
 function buildStrictFidelityPrompt(input: TryOnGenerateInput): string {
-  const viewText = input.view === 'back' ? 'rear/back view' : 'front view';
+  const viewText =
+    input.view === 'back' ? 'rear/back view' : input.view === 'profile' ? 'side profile view' : 'front view';
   const printLocation =
     input.placement === 'espalda'
       ? 'centered on the upper back'
       : input.placement === 'manga'
       ? 'on the sleeve'
       : 'centered on the chest';
-  const designClause = input.designTitle
+  const hasRealGarmentPhoto = Boolean(input.garmentImageBase64 && input.garmentImageMimeType);
+  const hasDesignImage = Boolean(input.designImageBase64 && input.designImageMimeType);
+
+  const garmentReferenceClause = hasRealGarmentPhoto
+    ? `IMAGE 1 is the customer/model photograph. IMAGE 2 is the exact real YES product photograph ("${input.garmentName || input.garmentDescription}"). Replace ONLY the worn matching garment on the person in IMAGE 1 with the exact garment shown in IMAGE 2, faithfully preserving its real cut, fit (${input.garmentSilhouette}), neckline, sleeves, seams, fabric weight, color tone (${input.garmentColorName} ${input.garmentColorHex}), woven YES collar tag details when visible, and any existing graphics or pattern.`
+    : `Dress the person in IMAGE 1 in the exact YES garment: ${input.garmentDescription} (${input.garmentSilhouette}), color ${input.garmentColorName} (${input.garmentColorHex}).`;
+
+  const designClause = hasDesignImage
+    ? `IMAGE ${hasRealGarmentPhoto ? '3' : '2'} is the exact YES graphic artwork "${input.designTitle || 'original artwork'}". Apply it ${printLocation} with zero deformation, preserving original colors, proportions, and crisp screen-print ink texture aligned with fabric folds.`
+    : input.designTitle
     ? `Preserve the exact YES original graphic artwork "${input.designTitle}" ${printLocation} with zero deformation, zero reinterpretation, and zero added elements.`
-    : 'Keep the garment clean and free of invented logos or extra graphics.';
+    : 'Do not invent extra logos or unrelated graphics.';
+
   const textClause = input.customText
     ? `Include the exact printed text "${input.customText}" faithfully aligned with the garment folds.`
     : '';
 
   return [
     `Photorealistic fashion editorial virtual try-on (${viewText}).`,
-    `Dress the person in the exact YES garment: ${input.garmentDescription} (${input.garmentSilhouette}), color ${input.garmentColorName} (${input.garmentColorHex}).`,
-    `STRICT IDENTITY PRESERVATION: keep the exact person's face, hair, skin tone, body proportions, posture, hands, background, and ambient lighting unchanged.`,
+    garmentReferenceClause,
+    `STRICT IDENTITY PRESERVATION: keep the exact person's face, expression, hair, skin tone, body proportions, posture, hands, accessories, background, and ambient lighting from IMAGE 1 unchanged.`,
     `REALISTIC GARMENT PHYSICS: render natural cotton drape, realistic folds, creases, shadows, collar rib, sleeves, seams, and weave texture.`,
     designClause,
     textClause,
@@ -80,6 +127,20 @@ function buildStrictFidelityPrompt(input: TryOnGenerateInput): string {
   ]
     .filter(Boolean)
     .join(' ');
+}
+
+function mapProviderHttpError(providerLabel: string, status: number, bodyText: string): string {
+  const snippet = bodyText.slice(0, 180).replace(/\s+/g, ' ').trim();
+  if (status === 401 || status === 403) {
+    return `${providerLabel} rechazó la clave API (HTTP ${status}). Verifica TRYON_API_KEY en Settings > Secrets.`;
+  }
+  if (status === 402) {
+    return `${providerLabel} requiere saldo o créditos activos en la cuenta (HTTP 402).`;
+  }
+  if (status === 429) {
+    return `${providerLabel} alcanzó el límite temporal de solicitudes (HTTP 429). Intenta de nuevo en unos momentos.`;
+  }
+  return `${providerLabel} devolvió HTTP ${status}${snippet ? `: ${snippet}` : '.'}`;
 }
 
 async function fetchImageUrlAsBuffer(url: string, signal: AbortSignal): Promise<{ buffer: Buffer; mimeType: string }> {
@@ -112,6 +173,7 @@ class CustomHttpVtonProvider implements VirtualTryOnProvider {
       throw new Error('El proveedor personalizado (TRYON_API_URL / TRYON_API_KEY) no está configurado.');
     }
 
+    const garmentImage = resolveGarmentImageRef(input);
     const res = await fetch(url, {
       method: 'POST',
       signal,
@@ -121,7 +183,7 @@ class CustomHttpVtonProvider implements VirtualTryOnProvider {
       },
       body: JSON.stringify({
         model_image: `data:${input.personImageMimeType};base64,${input.personImageBase64}`,
-        garment_image: input.garmentImageUrl || undefined,
+        garment_image: garmentImage,
         design_image:
           input.designImageBase64 && input.designImageMimeType
             ? `data:${input.designImageMimeType};base64,${input.designImageBase64}`
@@ -135,7 +197,7 @@ class CustomHttpVtonProvider implements VirtualTryOnProvider {
 
     if (!res.ok) {
       const txt = await res.text();
-      throw new Error(`Proveedor externo respondió HTTP ${res.status}: ${txt.slice(0, 180)}`);
+      throw new Error(mapProviderHttpError('Proveedor externo', res.status, txt));
     }
 
     const data = (await res.json()) as {
@@ -187,8 +249,14 @@ class FashnProvider implements VirtualTryOnProvider {
     const started = Date.now();
     const apiKey = (process.env.TRYON_API_KEY || '').trim();
     const endpoint = (process.env.TRYON_API_URL || '').trim() || 'https://api.fashn.ai/v1/run';
+    const modelName = (process.env.TRYON_FASHN_MODEL || '').trim() || 'tryon-v1.6';
     if (!apiKey || !isAllowedExternalHttpsUrl(endpoint)) {
       throw new Error('FASHN requiere TRYON_API_KEY válida.');
+    }
+
+    const garmentImage = resolveGarmentImageRef(input);
+    if (!garmentImage) {
+      throw new Error('No se encontró la fotografía real de la prenda seleccionada para generar la prueba virtual.');
     }
 
     const runRes = await fetch(endpoint, {
@@ -199,18 +267,26 @@ class FashnProvider implements VirtualTryOnProvider {
         Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
-        model_image: `data:${input.personImageMimeType};base64,${input.personImageBase64}`,
-        garment_image: input.garmentImageUrl || undefined,
-        category: input.garmentCategory === 'tops' ? 'tops' : 'tops',
+        model_name: modelName,
+        inputs: {
+          model_image: `data:${input.personImageMimeType};base64,${input.personImageBase64}`,
+          garment_image: garmentImage,
+          category: mapFashnCategory(input.garmentCategory),
+        },
       }),
     });
 
     if (!runRes.ok) {
       const errTxt = await runRes.text();
-      throw new Error(`FASHN devolvió HTTP ${runRes.status}: ${errTxt.slice(0, 180)}`);
+      throw new Error(mapProviderHttpError('FASHN', runRes.status, errTxt));
     }
 
-    const runData = (await runRes.json()) as { id?: string; output?: string[] };
+    const runData = (await runRes.json()) as { id?: string; output?: string[]; error?: string | { message?: string } };
+    if (runData.error) {
+      const msg = typeof runData.error === 'string' ? runData.error : runData.error.message;
+      throw new Error(msg || 'FASHN rechazó la solicitud.');
+    }
+
     if (Array.isArray(runData.output) && runData.output[0]) {
       const downloaded = await fetchImageUrlAsBuffer(runData.output[0], signal);
       return {
@@ -225,10 +301,10 @@ class FashnProvider implements VirtualTryOnProvider {
       throw new Error('FASHN no devolvió identificador de predicción.');
     }
 
-    // Poll prediction status within caller timeout signal
-    const statusUrl = `https://api.fashn.ai/v1/status/${encodeURIComponent(runData.id)}`;
-    for (let attempt = 0; attempt < 25; attempt++) {
-      await new Promise((resolve) => setTimeout(resolve, 1500));
+    const baseOrigin = new URL(endpoint).origin;
+    const statusUrl = `${baseOrigin}/v1/status/${encodeURIComponent(runData.id)}`;
+    for (let attempt = 0; attempt < 30; attempt++) {
+      await abortableDelay(1500, signal);
       const pollRes = await fetch(statusUrl, {
         signal,
         headers: { Authorization: `Bearer ${apiKey}` },
@@ -237,7 +313,7 @@ class FashnProvider implements VirtualTryOnProvider {
       const poll = (await pollRes.json()) as {
         status?: string;
         output?: string[];
-        error?: { message?: string };
+        error?: { message?: string } | string;
       };
       if (poll.status === 'completed' && Array.isArray(poll.output) && poll.output[0]) {
         const downloaded = await fetchImageUrlAsBuffer(poll.output[0], signal);
@@ -249,7 +325,8 @@ class FashnProvider implements VirtualTryOnProvider {
         };
       }
       if (poll.status === 'failed') {
-        throw new Error(poll.error?.message || 'La generación falló en el proveedor FASHN.');
+        const msg = typeof poll.error === 'string' ? poll.error : poll.error?.message;
+        throw new Error(msg || 'La generación falló en el proveedor FASHN.');
       }
     }
 
@@ -269,9 +346,25 @@ class ReplicateVtonProvider implements VirtualTryOnProvider {
     const apiKey = (process.env.TRYON_API_KEY || '').trim();
     const endpoint =
       (process.env.TRYON_API_URL || '').trim() || 'https://api.replicate.com/v1/predictions';
+    const version = (process.env.TRYON_REPLICATE_VERSION || '').trim();
     if (!apiKey || !isAllowedExternalHttpsUrl(endpoint)) {
       throw new Error('Replicate requiere TRYON_API_KEY válida.');
     }
+
+    const garmentImage = resolveGarmentImageRef(input);
+    if (!garmentImage) {
+      throw new Error('No se encontró la fotografía real de la prenda seleccionada para enviar a Replicate.');
+    }
+
+    const payload: Record<string, unknown> = {
+      input: {
+        human_img: `data:${input.personImageMimeType};base64,${input.personImageBase64}`,
+        garm_img: garmentImage,
+        garment_des: buildStrictFidelityPrompt(input),
+        category: mapFashnCategory(input.garmentCategory) === 'bottoms' ? 'lower_body' : 'upper_body',
+      },
+    };
+    if (version) payload.version = version;
 
     const res = await fetch(endpoint, {
       method: 'POST',
@@ -280,18 +373,12 @@ class ReplicateVtonProvider implements VirtualTryOnProvider {
         'Content-Type': 'application/json',
         Authorization: `Token ${apiKey}`,
       },
-      body: JSON.stringify({
-        input: {
-          human_img: `data:${input.personImageMimeType};base64,${input.personImageBase64}`,
-          garm_img: input.garmentImageUrl,
-          garment_des: buildStrictFidelityPrompt(input),
-        },
-      }),
+      body: JSON.stringify(payload),
     });
 
     if (!res.ok) {
       const txt = await res.text();
-      throw new Error(`Replicate devolvió HTTP ${res.status}: ${txt.slice(0, 180)}`);
+      throw new Error(mapProviderHttpError('Replicate', res.status, txt));
     }
 
     const pred = (await res.json()) as {
@@ -314,8 +401,8 @@ class ReplicateVtonProvider implements VirtualTryOnProvider {
       throw new Error('Replicate no devolvió una URL de seguimiento válida.');
     }
 
-    for (let attempt = 0; attempt < 25; attempt++) {
-      await new Promise((resolve) => setTimeout(resolve, 1500));
+    for (let attempt = 0; attempt < 30; attempt++) {
+      await abortableDelay(1500, signal);
       const pollRes = await fetch(pred.urls.get, {
         signal,
         headers: { Authorization: `Token ${apiKey}` },
@@ -350,9 +437,10 @@ class GeminiImageTryOnProvider implements VirtualTryOnProvider {
   readonly name: TryOnProviderName = 'gemini';
 
   isConfigured(): boolean {
+    const key = (process.env.GEMINI_API_KEY || '').trim();
     return (
       (process.env.TRYON_GEMINI_ENABLED || '').toLowerCase() === 'true' &&
-      Boolean((process.env.GEMINI_API_KEY || '').trim())
+      Boolean(key && key !== 'MY_GEMINI_API_KEY')
     );
   }
 
@@ -363,6 +451,7 @@ class GeminiImageTryOnProvider implements VirtualTryOnProvider {
     }
     if (signal.aborted) throw new Error('Solicitud cancelada por tiempo de espera.');
 
+    const modelName = (process.env.TRYON_GEMINI_MODEL || '').trim() || 'gemini-3.1-flash-lite-image';
     const ai = new GoogleGenAI({
       apiKey: process.env.GEMINI_API_KEY,
       httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
@@ -379,6 +468,16 @@ class GeminiImageTryOnProvider implements VirtualTryOnProvider {
       },
     ];
 
+    // Attach the real YES garment product photograph as IMAGE 2
+    if (input.garmentImageBase64 && input.garmentImageMimeType) {
+      contentBlocks.push({
+        type: 'image',
+        data: input.garmentImageBase64,
+        mime_type: input.garmentImageMimeType,
+      });
+    }
+
+    // Attach optional custom/library graphic artwork as IMAGE 3
     if (input.designImageBase64 && input.designImageMimeType) {
       contentBlocks.push({
         type: 'image',
@@ -392,27 +491,41 @@ class GeminiImageTryOnProvider implements VirtualTryOnProvider {
       text: buildStrictFidelityPrompt(input),
     });
 
-    const interaction = await ai.interactions.create({
-      model: 'gemini-3.1-flash-lite-image',
-      input: contentBlocks,
-      response_format: {
-        type: 'image',
-        aspect_ratio: '3:4',
-      },
-      store: false,
-    });
+    try {
+      const interaction = await ai.interactions.create({
+        model: modelName,
+        input: contentBlocks,
+        response_format: {
+          type: 'image',
+          aspect_ratio: '3:4',
+        },
+        store: false,
+      });
 
-    const outputImage = interaction.output_image;
-    if (!outputImage?.data) {
-      throw new Error('El modelo de imagen no devolvió una fotografía generada.');
+      const outputImage = interaction.output_image;
+      if (!outputImage?.data) {
+        throw new Error('El modelo de imagen no devolvió una fotografía generada. Intenta con otra foto con buena iluminación frontal.');
+      }
+
+      return {
+        imageBuffer: Buffer.from(outputImage.data, 'base64'),
+        mimeType: outputImage.mime_type || 'image/png',
+        provider: this.name,
+        latencyMs: Date.now() - started,
+      };
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      if (/PERMISSION_DENIED|API_KEY_INVALID|403|401/i.test(msg)) {
+        throw new Error('La clave de Gemini no tiene permisos para generar imágenes. Verifica GEMINI_API_KEY en Settings > Secrets.');
+      }
+      if (/RESOURCE_EXHAUSTED|429|quota|billing/i.test(msg)) {
+        throw new Error('La clave de Gemini alcanzó el límite de cuota o requiere facturación activa para generación de imágenes (Settings > Secrets).');
+      }
+      if (/NOT_FOUND|404/i.test(msg)) {
+        throw new Error(`Modelo de imagen no disponible (${modelName}). Revisa TRYON_GEMINI_MODEL en Settings > Secrets.`);
+      }
+      throw err instanceof Error ? err : new Error('No se pudo generar la prueba virtual con Gemini.');
     }
-
-    return {
-      imageBuffer: Buffer.from(outputImage.data, 'base64'),
-      mimeType: outputImage.mime_type || 'image/png',
-      provider: this.name,
-      latencyMs: Date.now() - started,
-    };
   }
 }
 
@@ -429,23 +542,49 @@ export function resolveActiveTryOnProvider(): VirtualTryOnProvider | null {
     const candidate = PROVIDERS[configuredChoice as TryOnProviderName];
     return candidate.isConfigured() ? candidate : null;
   }
-  // Auto selection priority
-  const order: TryOnProviderName[] = ['custom', 'fashn', 'replicate', 'gemini'];
+  // Auto selection priority: specialized VTON providers first, then Gemini image editing
+  const order: TryOnProviderName[] = ['fashn', 'replicate', 'custom', 'gemini'];
   for (const name of order) {
     if (PROVIDERS[name].isConfigured()) return PROVIDERS[name];
   }
   return null;
 }
 
+function getMissingEnvVarsForSelection(selected: string): string[] {
+  const hasTryOnKey = Boolean((process.env.TRYON_API_KEY || '').trim());
+  const hasTryOnUrl = Boolean((process.env.TRYON_API_URL || '').trim() && isAllowedExternalHttpsUrl(process.env.TRYON_API_URL!.trim()));
+  const hasGeminiKey = Boolean((process.env.GEMINI_API_KEY || '').trim() && (process.env.GEMINI_API_KEY || '').trim() !== 'MY_GEMINI_API_KEY');
+  const geminiEnabled = (process.env.TRYON_GEMINI_ENABLED || '').toLowerCase() === 'true';
+
+  if (selected === 'fashn' || selected === 'replicate') {
+    return hasTryOnKey ? [] : ['TRYON_API_KEY'];
+  }
+  if (selected === 'custom') {
+    const missing: string[] = [];
+    if (!hasTryOnUrl) missing.push('TRYON_API_URL');
+    if (!hasTryOnKey) missing.push('TRYON_API_KEY');
+    return missing;
+  }
+  if (selected === 'gemini') {
+    const missing: string[] = [];
+    if (!geminiEnabled) missing.push('TRYON_GEMINI_ENABLED');
+    if (!hasGeminiKey) missing.push('GEMINI_API_KEY');
+    return missing;
+  }
+  return ['TRYON_PROVIDER', 'TRYON_API_KEY'];
+}
+
 export function getTryOnConfigSummary() {
   const active = resolveActiveTryOnProvider();
+  const selectedProviderSetting = (process.env.TRYON_PROVIDER || 'auto').trim().toLowerCase();
   return {
     configured: Boolean(active),
     activeProvider: active?.name || null,
-    selectedProviderSetting: (process.env.TRYON_PROVIDER || 'auto').trim().toLowerCase(),
+    selectedProviderSetting,
+    missingEnvVars: active ? [] : getMissingEnvVarsForSelection(selectedProviderSetting),
     timeoutMs: Math.max(10000, Math.min(120000, Number(process.env.TRYON_TIMEOUT_MS) || 45000)),
     maxPerHour: Math.max(1, Math.min(100, Number(process.env.TRYON_MAX_PER_HOUR) || 8)),
     retentionHours: Math.max(1, Math.min(168, Number(process.env.TRYON_RETENTION_HOURS) || 24)),
-    supportedProviders: ['custom', 'fashn', 'replicate', 'gemini'],
+    supportedProviders: ['fashn', 'replicate', 'custom', 'gemini'],
   };
 }

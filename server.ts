@@ -1184,18 +1184,33 @@ async function createApp() {
     }
 
     const summary = getTryOnConfigSummary();
-    const rateKey = getRateLimitKey(req, ownerHash);
-    if (getRemainingFittingQuota(rateKey, summary.maxPerHour) <= 0) {
-      res.status(429).json({
-        error: `Alcanzaste el límite de ${summary.maxPerHour} generaciones por hora. Intenta de nuevo más tarde.`,
-        remainingQuota: 0,
+    const store = await getStore();
+    const maxPerHour = store.tryOnSettings.maxPerHour || summary.maxPerHour;
+    const retentionHours = store.tryOnSettings.retentionHours || summary.retentionHours;
+
+    if (!store.tryOnSettings.enabled) {
+      res.status(503).json({ error: 'El probador virtual se encuentra desactivado temporalmente.' });
+      return;
+    }
+
+    // Check active AI provider BEFORE processing or storing any personal photograph
+    const activeProvider = resolveActiveTryOnProvider();
+    if (!activeProvider) {
+      res.status(503).json({
+        configured: false,
+        requiredSecrets: summary.missingEnvVars,
+        error:
+          'El motor real de prueba virtual con IA aún está pendiente de configurar en el servidor. Configura TRYON_PROVIDER + TRYON_API_KEY (FASHN, Replicate o API HTTPS propia), o activa TRYON_GEMINI_ENABLED=true con facturación en GEMINI_API_KEY. Ninguna fotografía personal fue almacenada.',
       });
       return;
     }
 
-    const store = await getStore();
-    if (!store.tryOnSettings.enabled) {
-      res.status(503).json({ error: 'El probador virtual se encuentra desactivado temporalmente.' });
+    const rateKey = getRateLimitKey(req, ownerHash);
+    if (getRemainingFittingQuota(rateKey, maxPerHour) <= 0) {
+      res.status(429).json({
+        error: `Alcanzaste el límite de ${maxPerHour} generaciones por hora. Intenta de nuevo más tarde.`,
+        remainingQuota: 0,
+      });
       return;
     }
 
@@ -1212,6 +1227,7 @@ async function createApp() {
             silhouette: fittingGarment.silhouette,
             composition: fittingGarment.composition || fittingGarment.material || 'Algodón premium',
             frontImageUrl: fittingGarment.frontImageUrl || '',
+            backImageUrl: fittingGarment.backImageUrl || '',
             defaultColorCode: 'custom',
             colors: [{ name: sanitizeString(body.colorName, 60) || 'Estándar', hex: '#F3EFE7', code: 'custom' }],
           }
@@ -1221,7 +1237,6 @@ async function createApp() {
       return;
     }
 
-    const activeProvider = resolveActiveTryOnProvider();
     const mode: 'self' | 'model' = body.mode === 'self' ? 'self' : 'model';
     const rawView = body.view;
     const view: 'front' | 'back' | 'profile' =
@@ -1229,23 +1244,56 @@ async function createApp() {
     const design = store.designs.find((d) => d.id === body.designId);
     const model = store.models.find((m) => m.id === body.modelId);
 
-    // Save user-uploaded photo into PRIVATE fitting vault (never public /api/media!)
-    let sourceFilename: string | undefined;
-    let sourceMimeType: string | undefined;
+    // Helper: safely read local /assets/... or /api/media/... image strictly inside base directories
+    const publicAssetsDir = path.resolve(process.cwd(), 'public', 'assets');
+    const loadSafeLocalImage = async (rawUrl?: string | null): Promise<{ base64: string; mimeType: string } | null> => {
+      if (!rawUrl || typeof rawUrl !== 'string') return null;
+      let target: string | null = null;
+      if (rawUrl.startsWith('/assets/')) {
+        target = resolveInsideDir(publicAssetsDir, rawUrl.slice('/assets/'.length));
+      } else if (rawUrl.startsWith('/api/media/')) {
+        target = resolveInsideDir(UPLOADS_DIR, rawUrl.slice('/api/media/'.length));
+      }
+      if (!target) return null;
+      try {
+        const buf = await fs.readFile(target);
+        if (buf.length === 0) return null;
+        const lower = target.toLowerCase();
+        const mimeType = lower.endsWith('.png')
+          ? 'image/png'
+          : lower.endsWith('.webp')
+          ? 'image/webp'
+          : 'image/jpeg';
+        return { base64: buf.toString('base64'), mimeType };
+      } catch {
+        return null;
+      }
+    };
+
+    // Process uploaded customer photo strictly in memory (never written to disk!)
     let personBase64 = '';
     let personMimeType = 'image/jpeg';
 
     try {
       if (mode === 'self') {
-        if (typeof body.personImageDataUrl !== 'string' || !body.personImageDataUrl.startsWith('data:image/')) {
+        if (typeof body.personImageDataUrl !== 'string') {
           res.status(400).json({ error: 'Sube una fotografía JPG, JPEG, PNG o WEBP válida.' });
           return;
         }
-        const saved = await saveDataUrlImage(body.personImageDataUrl, 'private_fitting');
-        sourceFilename = saved.filename;
-        sourceMimeType = saved.mimeType;
-        personBase64 = saved.base64;
-        personMimeType = saved.mimeType;
+        const match = body.personImageDataUrl.match(/^data:(image\/(?:jpeg|jpg|png|webp));base64,([A-Za-z0-9+/=\s]+)$/i);
+        if (!match) {
+          res.status(400).json({ error: 'Formato no soportado. Usa JPG, JPEG, PNG o WEBP.' });
+          return;
+        }
+        const normalizedMime = match[1].toLowerCase() === 'image/jpg' ? 'image/jpeg' : match[1].toLowerCase();
+        const rawBase64 = match[2].replace(/\s+/g, '');
+        const approxBytes = Math.floor((rawBase64.length * 3) / 4);
+        if (approxBytes === 0 || approxBytes > 8 * 1024 * 1024) {
+          res.status(400).json({ error: 'La fotografía supera el máximo permitido de 8 MB o está dañada.' });
+          return;
+        }
+        personMimeType = normalizedMime;
+        personBase64 = rawBase64;
       } else if (model) {
         const chosenUrl =
           view === 'back' && model.backImageUrl
@@ -1253,19 +1301,10 @@ async function createApp() {
             : view === 'profile' && model.profileImageUrl
             ? model.profileImageUrl
             : model.imageUrl;
-        const relPath = chosenUrl.startsWith('/assets/')
-          ? path.resolve(process.cwd(), 'public', chosenUrl.slice(1))
-          : chosenUrl.startsWith('/api/media/')
-          ? resolveInsideDir(UPLOADS_DIR, chosenUrl.replace('/api/media/', ''))
-          : null;
-        if (relPath) {
-          const buf = await fs.readFile(relPath);
-          personBase64 = buf.toString('base64');
-          personMimeType = relPath.toLowerCase().endsWith('.png')
-            ? 'image/png'
-            : relPath.toLowerCase().endsWith('.webp')
-            ? 'image/webp'
-            : 'image/jpeg';
+        const loaded = await loadSafeLocalImage(chosenUrl);
+        if (loaded) {
+          personBase64 = loaded.base64;
+          personMimeType = loaded.mimeType;
         }
       }
     } catch (uploadErr) {
@@ -1275,67 +1314,73 @@ async function createApp() {
       return;
     }
 
-    const now = new Date();
-    const expiresAt = new Date(now.getTime() + summary.retentionHours * 60 * 60 * 1000).toISOString();
-
-    if (!activeProvider) {
-      const record: VirtualFittingSessionRecord = {
-        id: `fit_${crypto.randomBytes(8).toString('hex')}`,
-        ownerKeyHash: ownerHash,
-        mode,
-        modelId: model?.id,
-        productId: product.id,
-        productName: product.name,
-        colorCode: sanitizeString(body.colorCode, 30) || product.defaultColorCode,
-        colorName: sanitizeString(body.colorName, 60) || product.colors[0]?.name || 'Marfil Atelier',
-        colorHex: /^#[0-9a-fA-F]{6}$/.test(body.colorHex) ? body.colorHex : '#F3EFE7',
-        size: sanitizeString(body.size, 12) || 'M',
-        view,
-        designId: design?.id,
-        designTitle: design?.title,
-        customDesign: body.customDesign && typeof body.customDesign === 'object' ? body.customDesign : undefined,
-        consentAccepted: true,
-        noAiTrainingAccepted: Boolean(body.noAiTrainingAccepted),
-        sourceFilename,
-        sourceMimeType,
-        status: 'unconfigured',
-        errorMessage:
-          'Proveedor externo de virtual try-on IA no configurado todavía (TRYON_PROVIDER / TRYON_API_KEY o TRYON_GEMINI_ENABLED=true).',
-        createdAt: now.toISOString(),
-        expiresAt,
-      };
-      store.fittingSessions.unshift(record);
-      await persistStore(store);
-
-      res.status(503).json({
-        configured: false,
-        session: toSafeFittingResponse(record),
-        requiredSecrets: ['TRYON_PROVIDER', 'TRYON_API_KEY', 'TRYON_API_URL'],
-        error:
-          'El motor real de prueba virtual con IA aún no tiene credenciales activas en el servidor. Configura TRYON_PROVIDER + TRYON_API_KEY (FASHN, Replicate o API HTTPS propia), o activa TRYON_GEMINI_ENABLED=true con facturación en GEMINI_API_KEY. No se muestra ninguna simulación estática como resultado de IA.',
-      });
-      return;
-    }
-
     if (!personBase64) {
       res.status(400).json({ error: 'No se encontró una fotografía base válida para generar la prueba.' });
       return;
     }
 
-    recordFittingQuotaHit(rateKey);
+    // Resolve the exact REAL garment photo for the selected color and view
+    const requestedColorId = typeof body.colorId === 'string' ? body.colorId : '';
+    const requestedColorCode = typeof body.colorCode === 'string' ? body.colorCode.toLowerCase() : '';
+    const matchedColorCfg = fittingGarment?.colorConfigs?.find((cc) => {
+      if (!cc.active) return false;
+      if (requestedColorId && cc.colorId === requestedColorId) return true;
+      if (requestedColorCode) {
+        const catalogColor = store.publishedFitting.colors.find((c) => c.id === cc.colorId);
+        return catalogColor?.code?.toLowerCase() === requestedColorCode;
+      }
+      return false;
+    });
 
+    const garmentPhotoCandidates = [
+      view === 'back' ? matchedColorCfg?.backReferenceImageUrl : matchedColorCfg?.referenceImageUrl,
+      view === 'back' ? fittingGarment?.backImageUrl : fittingGarment?.frontImageUrl,
+      view === 'back' ? product.backImageUrl : product.frontImageUrl,
+      matchedColorCfg?.referenceImageUrl,
+      fittingGarment?.frontImageUrl,
+      product.frontImageUrl,
+    ].filter((u): u is string => typeof u === 'string' && u.trim().length > 0);
+
+    let garmentImageBase64: string | undefined;
+    let garmentImageMimeType: string | undefined;
+    let garmentImageUrl: string | undefined;
+
+    for (const candidateUrl of garmentPhotoCandidates) {
+      const localImg = await loadSafeLocalImage(candidateUrl);
+      if (localImg) {
+        garmentImageBase64 = localImg.base64;
+        garmentImageMimeType = localImg.mimeType;
+        break;
+      }
+      if (!garmentImageUrl && isAllowedExternalVtonUrl(candidateUrl)) {
+        garmentImageUrl = candidateUrl;
+      }
+    }
+
+    // Resolve optional custom uploaded artwork OR published library artwork image
     let designBase64: string | undefined;
     let designMimeType: string | undefined;
     if (
       typeof body.customDesign?.uploadedDataUrl === 'string' &&
       body.customDesign.uploadedDataUrl.startsWith('data:image/')
     ) {
-      const m = body.customDesign.uploadedDataUrl.match(/^data:(image\/[a-zA-Z0-9+\-]+);base64,(.+)$/);
+      const m = body.customDesign.uploadedDataUrl.match(/^data:(image\/(?:jpeg|jpg|png|webp));base64,([A-Za-z0-9+/=\s]+)$/i);
       if (m) {
-        designMimeType = m[1];
-        designBase64 = m[2];
+        designMimeType = m[1].toLowerCase() === 'image/jpg' ? 'image/jpeg' : m[1].toLowerCase();
+        designBase64 = m[2].replace(/\s+/g, '');
+      }
+    } else if (design?.previewImageUrl) {
+      const loadedDesign = await loadSafeLocalImage(design.previewImageUrl);
+      if (loadedDesign) {
+        designBase64 = loadedDesign.base64;
+        designMimeType = loadedDesign.mimeType;
       }
     }
+
+    const now = new Date();
+    const expiresAt = new Date(now.getTime() + retentionHours * 60 * 60 * 1000).toISOString();
+
+    recordFittingQuotaHit(rateKey);
 
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), summary.timeoutMs);
@@ -1345,6 +1390,7 @@ async function createApp() {
         {
           personImageBase64: personBase64,
           personImageMimeType: personMimeType,
+          garmentName: product.name,
           garmentDescription: `${product.name} — ${product.composition}`,
           garmentColorName: sanitizeString(body.colorName, 60) || product.colors[0]?.name || 'Neutro',
           garmentColorHex: /^#[0-9a-fA-F]{6}$/.test(body.colorHex) ? body.colorHex : '#F3EFE7',
@@ -1356,10 +1402,9 @@ async function createApp() {
           designImageMimeType: designMimeType,
           customText: sanitizeString(body.customDesign?.customText, 80) || undefined,
           placement: body.customDesign?.placement || (view === 'back' ? 'espalda' : 'pecho'),
-          garmentImageUrl:
-            product.frontImageUrl && isAllowedExternalVtonUrl(product.frontImageUrl)
-              ? product.frontImageUrl
-              : undefined,
+          garmentImageUrl,
+          garmentImageBase64,
+          garmentImageMimeType,
         },
         controller.signal
       );
@@ -1384,8 +1429,6 @@ async function createApp() {
         customDesign: body.customDesign && typeof body.customDesign === 'object' ? body.customDesign : undefined,
         consentAccepted: true,
         noAiTrainingAccepted: Boolean(body.noAiTrainingAccepted),
-        sourceFilename,
-        sourceMimeType,
         resultFilename: savedResult.filename,
         resultMimeType: savedResult.mimeType,
         provider: generated.provider,
@@ -1400,7 +1443,7 @@ async function createApp() {
       res.json({
         configured: true,
         session: toSafeFittingResponse(record),
-        remainingQuota: getRemainingFittingQuota(rateKey, summary.maxPerHour),
+        remainingQuota: getRemainingFittingQuota(rateKey, maxPerHour),
       });
     } catch (genErr) {
       clearTimeout(timer);
@@ -1427,8 +1470,6 @@ async function createApp() {
         designTitle: design?.title,
         consentAccepted: true,
         noAiTrainingAccepted: Boolean(body.noAiTrainingAccepted),
-        sourceFilename,
-        sourceMimeType,
         provider: activeProvider.name,
         status: 'failed',
         errorMessage: message,
@@ -1442,7 +1483,7 @@ async function createApp() {
         configured: true,
         session: toSafeFittingResponse(failedRecord),
         error: message,
-        remainingQuota: getRemainingFittingQuota(rateKey, summary.maxPerHour),
+        remainingQuota: getRemainingFittingQuota(rateKey, maxPerHour),
       });
     }
   });

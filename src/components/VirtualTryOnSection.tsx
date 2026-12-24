@@ -615,6 +615,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
       }
     };
     reader.readAsDataURL(file);
+    e.target.value = '';
   };
 
   const loadPrivateResultAsset = async (sessionId: string) => {
@@ -671,6 +672,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
           personImageDataUrl: mode === 'self' ? uploadedPhotoUrl : undefined,
           garmentId: activeGarment.id,
           productId: activeGarment.productId || undefined,
+          colorId: activeColorOption?.color.id || undefined,
           colorCode: activeColor.code,
           colorName: activeColor.name,
           colorHex: activeColor.hex,
@@ -1415,6 +1417,9 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                         onClick={() => {
                           setUploadedPhotoUrl(null);
                           setActiveAiBlobUrl(null);
+                          setActiveAiSession(null);
+                          setShowResultTab('preview');
+                          if (fileInputRef.current) fileInputRef.current.value = '';
                         }}
                         className="w-full py-2 text-[11.5px] text-[#C4512E] border border-[#D8C1A3] hover:border-[#C4512E] flex items-center justify-center gap-1.5 cursor-pointer"
                       >
@@ -1757,11 +1762,14 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
 
                 {/* Honest AI Provider Status Line */}
                 <div
-                  className="p-3.5 border border-[#D8C1A3] flex flex-wrap items-center justify-between gap-2 text-[11.5px] text-[#4F4438]"
-                  style={surfaceStyle}
+                  className={`p-3.5 border flex flex-wrap items-center justify-between gap-2 text-[11.5px] ${
+                    config?.configured || integrations.tryOnAiConfigured
+                      ? 'border-[#0B4D5C]/40 text-[#0B4D5C] bg-[#F2F7F8]'
+                      : 'border-[#C99B79] text-[#5C3016] bg-[#FBF3ED]'
+                  }`}
                 >
-                  <span className="flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5" style={{ color: appearance.accentColor }} />
+                  <span className="flex items-center gap-1.5 font-medium">
+                    <Sparkles className="w-3.5 h-3.5 shrink-0" />
                     {config?.configured || integrations.tryOnAiConfigured
                       ? `Proveedor IA activo: ${(config?.activeProvider || integrations.activeTryOnProvider || 'externo').toUpperCase()}`
                       : 'Proveedor IA pendiente de configurar (TRYON_PROVIDER / TRYON_API_KEY)'}
@@ -1772,6 +1780,22 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                     </span>
                   )}
                 </div>
+
+                {showResultTab === 'ai_result' && activeAiBlobUrl && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setShowResultTab('preview');
+                      setGenNotice('Tu fotografía sigue cargada. Elige otra prenda y presiona "Ver resultado IA".');
+                      garmentSelectRef.current?.focus();
+                    }}
+                    style={{ borderRadius: buttonRadius }}
+                    className="w-full py-2.5 border border-[#0B4D5C] bg-[#FFFFFF] text-[#0B4D5C] text-[11.5px] tracking-[0.12em] uppercase hover:bg-[#0B4D5C] hover:text-[#F6E8D4] transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" />
+                    Probar otra prenda con esta foto
+                  </button>
+                )}
               </div>
 
               {/* RIGHT: Garment, Colors, Sizes, Privacy & Actions */}
@@ -2238,8 +2262,8 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                   </label>
                   {showPrivacyInfo && (
                     <p className="pt-2 border-t border-[#D8C1A3] text-[11px] leading-relaxed text-[#4F4438]">
-                      Las fotografías personales se almacenan en una bóveda privada fuera del directorio público. Se purgan automáticamente cada{' '}
-                      <strong>{config?.retentionHours || 24} horas</strong> y puedes eliminarlas en cualquier momento con un clic.
+                      Tu fotografía original se procesa únicamente en memoria para generar la prueba y no se almacena en el disco del servidor. Solo el resultado generado se guarda de forma privada y se elimina automáticamente cada{' '}
+                      <strong>{config?.retentionHours || 24} horas</strong> (o al instante cuando presiones eliminar).
                     </p>
                   )}
                 </div>

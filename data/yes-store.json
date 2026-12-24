@@ -1076,20 +1076,23 @@
         {
           "name": "Negro Carbón",
           "hex": "#161616",
-          "code": "black"
+          "code": "black",
+          "imageUrl": "/assets/aistudio/Bandana_geom_trica_ne_n_sobre_negro_26db7617.png"
         }
       ],
       "composition": "Sarga de viscosa y seda — tacto fluido",
       "careInstructions": "Lavado suave en frío. Planchar a baja temperatura.",
       "fit": "65 x 65 cm",
-      "defaultColorCode": "ivory",
+      "defaultColorCode": "black",
       "designIds": [
         "des-rostros",
         "des-botanica"
       ],
       "featuredDesignId": "des-rostros",
       "isLimited": true,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Bandana_geom_trica_ne_n_sobre_negro_26db7617.png",
+      "updatedAt": "2026-12-24T13:29:02.877Z"
     }
   ],
   "orders": [],
@@ -1257,7 +1260,7 @@
       "salt": "5a170ce6319d31d902814286003aafab",
       "active": true,
       "createdAt": "2026-12-21T00:11:16.547Z",
-      "lastLoginAt": "2026-12-22T14:06:26.150Z"
+      "lastLoginAt": "2026-12-24T13:28:42.206Z"
     }
   ],
   "passwordResets": [
@@ -1455,6 +1458,15 @@
     }
   ],
   "auditLogs": [
+    {
+      "id": "aud_014c90b7ab",
+      "actor": "acuayenys",
+      "actorRole": "owner",
+      "module": "Seguridad",
+      "action": "login",
+      "summary": "Inicio de sesión (owner)",
+      "createdAt": "2026-12-24T13:28:42.207Z"
+    },
     {
       "id": "aud_24a8220bd2",
       "actor": "acuayenys",
