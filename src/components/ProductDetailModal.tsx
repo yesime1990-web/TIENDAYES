@@ -86,6 +86,8 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                 artworkKey={activeDesign?.artworkKey}
                 designPreviewUrl={activeDesign?.previewImageUrl}
                 externalPhotoUrl={view === 'front' ? product.frontImageUrl : product.backImageUrl}
+                tintPhoto={product.category !== 'accesorios' && view === 'front' && !activeColor.imageUrl && Boolean(product.frontImageUrl)}
+                nativePhotoHex={product.colors.find((c) => c.imageUrl === product.frontImageUrl)?.hex || '#F3EFE7'}
                 watermarked
                 alt={product.name}
               />

@@ -2,6 +2,7 @@ import React from 'react';
 import type { GarmentSilhouette } from '../types';
 import { isLightHex, isSafeMediaUrl } from '../lib/format';
 import { AuthorArtworkSvg } from './AuthorArtworks';
+import { TintedStudioGarment } from './TintedStudioGarment';
 
 interface GarmentVisualProps {
   silhouette: GarmentSilhouette;
@@ -21,6 +22,9 @@ interface GarmentVisualProps {
   watermarked?: boolean;
   className?: string;
   externalPhotoUrl?: string;
+  tintPhoto?: boolean;
+  nativePhotoHex?: string;
+  allowOverlayOnPhoto?: boolean;
   alt?: string;
 }
 
@@ -42,17 +46,25 @@ export const GarmentVisual: React.FC<GarmentVisualProps> = ({
   watermarked = false,
   className = '',
   externalPhotoUrl,
+  tintPhoto = false,
+  nativePhotoHex,
+  allowOverlayOnPhoto = false,
   alt = 'Prenda YES',
 }) => {
-  if (externalPhotoUrl && isSafeMediaUrl(externalPhotoUrl)) {
+  const hasExternalPhoto = Boolean(externalPhotoUrl && isSafeMediaUrl(externalPhotoUrl));
+  if (hasExternalPhoto && !allowOverlayOnPhoto) {
     return (
-      <div className={`relative w-full h-full flex items-center justify-center bg-[#F4F1EC] ${className}`}>
-        <img
-          src={externalPhotoUrl}
-          alt={alt}
-          referrerPolicy="no-referrer"
-          className="w-full h-full object-cover"
-        />
+      <div className={`relative w-full h-full flex items-center justify-center bg-[#FAF8F5] ${className}`}>
+        {tintPhoto ? (
+          <TintedStudioGarment src={externalPhotoUrl!} colorHex={colorHex} nativeHex={nativePhotoHex} alt={alt} />
+        ) : (
+          <img
+            src={externalPhotoUrl}
+            alt={alt}
+            referrerPolicy="no-referrer"
+            className="w-full h-full object-contain"
+          />
+        )}
       </div>
     );
   }
@@ -293,7 +305,21 @@ export const GarmentVisual: React.FC<GarmentVisualProps> = ({
 
   return (
     <div className={`relative w-full h-full flex items-center justify-center overflow-hidden ${className}`}>
-      {renderSilhouetteSvg()}
+      {hasExternalPhoto ? (
+        tintPhoto ? (
+          <TintedStudioGarment src={externalPhotoUrl!} colorHex={colorHex} nativeHex={nativePhotoHex} alt={alt} />
+        ) : (
+          <img
+            src={externalPhotoUrl}
+            alt={alt}
+            referrerPolicy="no-referrer"
+            className="w-full h-full object-contain"
+            draggable={false}
+          />
+        )
+      ) : (
+        renderSilhouetteSvg()
+      )}
       {hasOverlay && (
         <div
           className="pointer-events-none absolute flex flex-col items-center justify-center"

@@ -490,7 +490,15 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
             >
               <div className="relative aspect-[16/10] bg-[#FAF8F5] border-b border-[#D8C1A3] overflow-hidden flex items-center justify-center">
                 {showPhoto ? (
-                  <img src={col.coverImage} alt={col.name} className="w-full h-full object-cover object-top" />
+                  <img
+                    src={col.coverImage}
+                    alt={col.name}
+                    className={
+                      col.coverFocal === 'artwork' && !col.artworkKey
+                        ? 'w-full h-full object-contain p-3'
+                        : 'w-full h-full object-cover object-top'
+                    }
+                  />
                 ) : col.artworkKey ? (
                   <div className="w-32 h-32 p-2">
                     <AuthorArtworkSvg artworkKey={col.artworkKey} title={col.name} watermarked={false} />
@@ -640,7 +648,15 @@ export const CollectionsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNo
                 <p className="text-[11px] font-mono uppercase tracking-[0.08em] text-[#4F4438]">Fotografía de portada</p>
                 <div className="aspect-[4/3] bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden flex items-center justify-center">
                   {!editing.removeCoverImage && editing.coverImage && isSafeMediaUrl(editing.coverImage) ? (
-                    <img src={editing.coverImage} alt="Portada" className="w-full h-full object-cover object-top" />
+                    <img
+                      src={editing.coverImage}
+                      alt="Portada"
+                      className={
+                        editing.original.coverFocal === 'artwork' && !editing.original.artworkKey && editing.coverImage === editing.original.coverImage
+                          ? 'w-full h-full object-contain p-3'
+                          : 'w-full h-full object-cover object-top'
+                      }
+                    />
                   ) : editing.original.artworkKey && (editing.removeCoverImage || !editing.coverImage) ? (
                     <div className="w-28 h-28">
                       <AuthorArtworkSvg artworkKey={editing.original.artworkKey} title={editing.name} watermarked={false} />

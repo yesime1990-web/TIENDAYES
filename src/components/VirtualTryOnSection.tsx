@@ -966,6 +966,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                 colorHex={surfaceHex}
                 view={view === 'back' ? 'back' : 'front'}
                 artworkKey={design?.artworkKey}
+                externalPhotoUrl={activeRealGarmentPhoto || undefined}
                 watermarked
               />
               <p className="mt-2 text-[11px] font-mono text-[#4F4438] text-center">
@@ -1719,7 +1720,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
                           key={`${url}-${idx}`}
                           src={url}
                           alt={`Referencia ${idx + 1} de ${activeGarment.name}`}
-                          className="w-12 h-14 object-cover border border-[#D8C1A3] bg-[#FFFFFF] shrink-0"
+                          className="w-16 h-16 object-contain border border-[#D8C1A3] bg-[#FAF8F5] shrink-0"
                         />
                       ))}
                   </div>

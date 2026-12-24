@@ -341,6 +341,8 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
                         artworkKey={featuredDesign?.artworkKey}
                         designPreviewUrl={featuredDesign?.previewImageUrl}
                         externalPhotoUrl={activeColor?.imageUrl || product.frontImageUrl}
+                        tintPhoto={product.category !== 'accesorios' && !activeColor?.imageUrl && Boolean(product.frontImageUrl)}
+                        nativePhotoHex={product.colors.find((c) => c.imageUrl === product.frontImageUrl)?.hex || '#F3EFE7'}
                         watermarked
                         alt={product.name}
                       />

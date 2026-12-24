@@ -40,18 +40,55 @@ const CUSTOM_GARMENTS: Array<{
   silhouette: GarmentSilhouette;
   label: string;
   defaultSkuHint: string;
+  studioPhotoUrl?: string;
+  nativeHex?: string;
 }> = [
-  { silhouette: 'camiseta_oversize', label: 'Camiseta Oversize', defaultSkuHint: 'YES-CUS' },
-  { silhouette: 'camiseta_clasica', label: 'Camiseta Clásica', defaultSkuHint: 'YES-ESS' },
-  { silhouette: 'camiseta_mujer', label: 'Camiseta Mujer', defaultSkuHint: 'YES-WOM-008' },
-  { silhouette: 'crop_top', label: 'Crop Top', defaultSkuHint: 'YES-WOM-006' },
-  { silhouette: 'tote_bag', label: 'Tote Bag', defaultSkuHint: 'YES-ACC-010' },
+  {
+    silhouette: 'camiseta_oversize',
+    label: 'Camiseta Oversize',
+    defaultSkuHint: 'YES-CUS',
+    studioPhotoUrl: '/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png',
+    nativeHex: '#F3EFE7',
+  },
+  {
+    silhouette: 'camiseta_clasica',
+    label: 'Camiseta Clásica',
+    defaultSkuHint: 'YES-ESS',
+    studioPhotoUrl: '/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png',
+    nativeHex: '#F3EFE7',
+  },
+  {
+    silhouette: 'camiseta_mujer',
+    label: 'Camiseta Mujer',
+    defaultSkuHint: 'YES-WOM-008',
+    studioPhotoUrl: '/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png',
+    nativeHex: '#F3EFE7',
+  },
+  {
+    silhouette: 'crop_top',
+    label: 'Crop Top',
+    defaultSkuHint: 'YES-WOM-006',
+    studioPhotoUrl: '/assets/aistudio/Camiseta_corta_rosa_pastel_con_etiqueta_YES_fcf333b4.png',
+    nativeHex: '#F2AFC6',
+  },
+  {
+    silhouette: 'tote_bag',
+    label: 'Tote Bag',
+    defaultSkuHint: 'YES-ACC-010',
+    studioPhotoUrl: '/assets/aistudio/image_2e2d69f7.png',
+    nativeHex: '#F3EFE7',
+  },
 ];
 
 const CUSTOM_COLORS: ProductColor[] = [
   { name: 'Marfil Atelier', hex: '#F3EFE7', code: 'ivory' },
-  { name: 'Negro Carbón', hex: '#161616', code: 'black' },
-  { name: 'Arena Cartagena', hex: '#9D7B5A', code: 'sand' },
+  { name: 'Blanco Puro', hex: '#FFFFFF', code: 'white' },
+  { name: 'Rosa Pastel', hex: '#F2AFC6', code: 'pink' },
+  { name: 'Negro Carbón', hex: '#1A1A1A', code: 'black' },
+  { name: 'Azul Petróleo', hex: '#0B4D5C', code: 'petrol' },
+  { name: 'Terracota', hex: '#C4512E', code: 'terracotta' },
+  { name: 'Mostaza', hex: '#D9A21B', code: 'mustard' },
+  { name: 'Arena Cartagena', hex: '#D8C1A3', code: 'sand' },
   { name: 'Gris Ceniza', hex: '#7A7874', code: 'ash' },
   { name: 'Oliva Mineral', hex: '#4B5046', code: 'olive' },
   { name: 'Azul Pizarra', hex: '#2F3D4B', code: 'slate' },
@@ -293,6 +330,10 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                 silhouette={silhouette}
                 colorHex={color.hex}
                 view={viewKey}
+                externalPhotoUrl={activeGarmentOption.studioPhotoUrl}
+                tintPhoto={Boolean(activeGarmentOption.studioPhotoUrl)}
+                nativePhotoHex={activeGarmentOption.nativeHex}
+                allowOverlayOnPhoto={Boolean(activeGarmentOption.studioPhotoUrl)}
                 artworkKey={artworkSource === 'library' ? activeDesign?.artworkKey : undefined}
                 designPreviewUrl={
                   artworkSource === 'library' ? activeDesign?.previewImageUrl : undefined
@@ -306,6 +347,7 @@ export const CustomizerSection: React.FC<CustomizerSectionProps> = ({
                 offsetY={offsetY}
                 scale={scale}
                 rotation={rotation}
+                alt={`${activeGarmentOption.label} ${color.name}`}
               />
 
               {/* Subtle print area indicator */}

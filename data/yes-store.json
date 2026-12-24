@@ -9,162 +9,124 @@
   "nextOrderSeq": 1001,
   "collections": [
     {
-      "id": "col-art",
-      "slug": "art-collection",
-      "name": "ART COLLECTION",
-      "subtitle": "Ilustraciones de autor",
-      "description": "Piezas concebidas como obra portátil. Ilustraciones contemporáneas seriadas en algodón pesado de alto gramaje.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "id": "col-the-moon",
+      "slug": "the-moon",
+      "name": "THE MOON",
+      "subtitle": "The Moon Is Magic Here",
+      "description": "Ilustración de autor que celebra la magia lunar, la fuerza femenina y el color cálido del Caribe sobre contraste editorial.",
+      "coverImage": "/assets/aistudio/coleccion_1_cartagena__Recuperado__b982ffd1.png",
       "coverFocal": "artwork",
-      "artworkKey": "la_luna",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 1,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "viewCount": 0,
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     },
     {
-      "id": "col-urban",
-      "slug": "urban-essentials",
-      "name": "URBAN ESSENTIALS",
-      "subtitle": "Arquitectura minimalista",
-      "description": "Siluetas limpias, caída estructurada y tonos neutros pensados como la base atemporal de tu guardarropa.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
-      "coverFocal": "male",
+      "id": "col-cartagena-sketch",
+      "slug": "cartagena",
+      "name": "CARTAGENA",
+      "subtitle": "Arquitectura y brisa colonial",
+      "description": "Trazo expresivo en tinta negra inspirado en las cúpulas, palmeras y el carácter inconfundible de la ciudad amurallada.",
+      "coverImage": "/assets/aistudio/COLECCION_CAMISETAS_1-11_6a684c89.png",
+      "coverFocal": "artwork",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 2,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "viewCount": 0,
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     },
     {
-      "id": "col-colombia",
-      "slug": "colombia-edition",
-      "name": "COLOMBIA EDITION",
-      "subtitle": "Herencia contemporánea",
-      "description": "Reinterpretación editorial de símbolos del Caribe y la cultura colombiana con estética limpia y sobria.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "id": "col-nativa",
+      "slug": "nativa",
+      "name": "NATIVA",
+      "subtitle": "Raíces y expresión de autor",
+      "description": "Retrato editorial de identidad afrocaribeña con turbantes trenzados, geometría ancestral y acentos en petróleo, terracota y mostaza.",
+      "coverImage": "/assets/aistudio/COLECCION_CAMISETAS_1-01_1929ba77.png",
       "coverFocal": "artwork",
-      "artworkKey": "cartagena_colonial",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 3,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "viewCount": 0,
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     },
     {
-      "id": "col-woman",
-      "slug": "woman-collection",
-      "name": "WOMAN COLLECTION",
-      "subtitle": "Líneas femeninas",
-      "description": "Crop tops, tops entallados y camisetas de corte limpio con tacto sedoso y estampado de precisión.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
-      "coverFocal": "female",
+      "id": "col-balcones",
+      "slug": "balcones",
+      "name": "BALCONES",
+      "subtitle": "Geometría colonial de color",
+      "description": "Composición artística que entrelaza balcones, arcos y flora colonial en una máscara contemporánea llena de ritmo visual.",
+      "coverImage": "/assets/aistudio/COLECCION_CAMISETAS_1-02_950a92c8.png",
+      "coverFocal": "artwork",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 4,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "viewCount": 0,
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     },
     {
-      "id": "col-unisex",
-      "slug": "unisex-collection",
-      "name": "UNISEX COLLECTION",
-      "subtitle": "Sin etiquetas",
-      "description": "Patronaje oversize equilibrado y proporciones amplias diseñadas para vestirse con libertad y carácter.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
+      "id": "col-sol-mar-arena",
+      "slug": "sol-mar-arena",
+      "name": "SOL, MAR, ARENA",
+      "subtitle": "Energía tropical del Caribe",
+      "description": "Palmas doradas, cayenas vibrantes y espíritu costero en una gráfica luminosa que rinde homenaje a la esencia del litoral.",
+      "coverImage": "/assets/aistudio/COLECCION_CAMISETAS_1-09_321145ab.png",
       "coverFocal": "artwork",
-      "artworkKey": "geometria_urbana",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 5,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "viewCount": 0,
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     },
     {
-      "id": "col-limited",
-      "slug": "limited-edition",
-      "name": "LIMITED EDITION",
-      "subtitle": "Cápsula numerada",
-      "description": "Lanzamientos cortos con ilustraciones exclusivas de temporada. Cuando una tirada se agota, no vuelve a producirse.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "id": "col-fearless",
+      "slug": "fearless",
+      "name": "FEARLESS",
+      "subtitle": "Instinto salvaje y color",
+      "description": "Contraste gráfico entre tonos cálidos y fríos que da vida a una pieza audaz de carácter contemporáneo y presencia urbana.",
+      "coverImage": "/assets/aistudio/COLECCION_CAMISETAS_1-05_059ac209.png",
       "coverFocal": "artwork",
-      "artworkKey": "rostros_caribe",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 6,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "viewCount": 0,
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     },
     {
-      "id": "col-christmas",
-      "slug": "christmas-new-year",
-      "name": "CHRISTMAS & NEW YEAR",
-      "subtitle": "Edición festiva",
-      "description": "Una celebración del estilo y la creatividad. Piezas especiales que reinterpretan la magia de las fiestas a través de ilustraciones originales y detalles con personalidad.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
+      "id": "col-atardecer-caribe",
+      "slug": "atardecer-caribe",
+      "name": "ATARDECER CARIBE",
+      "subtitle": "Calidez y luz costera",
+      "description": "Textura gráfica inspirada en el sol dorado del atardecer, la brisa entre palmeras y la serenidad tropical de Cartagena.",
+      "coverImage": "/assets/aistudio/COLECCION_CAMISETAS_1-03_594827a1.png",
       "coverFocal": "artwork",
-      "artworkKey": "la_luna",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 7,
       "viewCount": 0,
-      "createdAt": "2026-12-22T05:18:46.178Z"
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     },
     {
-      "id": "col-yes-men",
-      "slug": "yes-men",
-      "name": "YES MEN",
-      "subtitle": "Línea masculina",
-      "description": "Carácter, expresión y estilo contemporáneo. Una selección de prendas masculinas que combina diseño original, identidad urbana y una estética sin convencionalismos.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
-      "coverFocal": "male",
+      "id": "col-palenquera",
+      "slug": "palenquera",
+      "name": "PALENQUERA",
+      "subtitle": "Orgullo, fruta y mar",
+      "description": "Homenaje editorial a la figura icónica de la palenquera, sus frutas tropicales, su turbante vibrante y las olas del mar Caribe.",
+      "coverImage": "/assets/aistudio/COLECCION_CAMISETAS_1-04_a4581a36.png",
+      "coverFocal": "artwork",
+      "category": "Editorial",
       "active": true,
       "sortOrder": 8,
       "viewCount": 0,
-      "createdAt": "2026-12-22T05:18:46.178Z"
-    },
-    {
-      "id": "col-cartagena",
-      "slug": "cartagena-sol-mar-arena",
-      "name": "CARTAGENA — SOL, MAR & ARENA",
-      "subtitle": "Esencia del Caribe",
-      "description": "La esencia del Caribe convertida en expresión visual. Una colección inspirada en la arquitectura, la luz, los colores y la atmósfera inconfundible de Cartagena.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
-      "coverFocal": "artwork",
-      "artworkKey": "cartagena_colonial",
-      "active": true,
-      "sortOrder": 9,
-      "viewCount": 0,
-      "createdAt": "2026-12-22T05:18:46.178Z"
-    },
-    {
-      "id": "col-barranquilla",
-      "slug": "barranquilla-carnavalera",
-      "name": "BARRANQUILLA — CARNAVALERA",
-      "subtitle": "Energía y cultura",
-      "description": "Una mirada artística a la energía del Carnaval. Cultura, movimiento y expresión se encuentran en diseños que celebran la fuerza visual y el carácter de Barranquilla.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
-      "coverFocal": "artwork",
-      "artworkKey": "rostros_caribe",
-      "active": true,
-      "sortOrder": 10,
-      "viewCount": 0,
-      "createdAt": "2026-12-22T05:18:46.178Z"
-    },
-    {
-      "id": "col-oversized",
-      "slug": "oversized",
-      "name": "OVERSIZED",
-      "subtitle": "Siluetas amplias",
-      "description": "Volúmenes amplios, siluetas relajadas y actitud contemporánea. Una propuesta donde la comodidad se encuentra con el diseño y la expresión personal.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
-      "coverFocal": "artwork",
-      "artworkKey": "geometria_urbana",
-      "active": true,
-      "sortOrder": 11,
-      "viewCount": 0,
-      "createdAt": "2026-12-22T05:18:46.178Z"
-    },
-    {
-      "id": "col-yes-signature",
-      "slug": "yes-signature",
-      "name": "YES SIGNATURE",
-      "subtitle": "Esencia creativa",
-      "description": "La esencia creativa de YES. Ilustraciones de autor, composiciones exclusivas y detalles cuidadosamente concebidos para quienes encuentran en la moda una forma de expresión.",
-      "coverImage": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
-      "coverFocal": "female",
-      "active": true,
-      "sortOrder": 12,
-      "viewCount": 0,
-      "createdAt": "2026-12-22T05:18:46.178Z"
+      "createdAt": "2026-12-24T03:11:15.068Z",
+      "updatedAt": "2026-12-24T03:11:15.068Z"
     }
   ],
   "designs": [
@@ -346,6 +308,156 @@
       "supportedViews": [
         "front"
       ]
+    },
+    {
+      "id": "mod-samuel-blanco",
+      "name": "Samuel",
+      "gender": "masculino",
+      "location": "Cartagena, CO",
+      "imageUrl": "/assets/aistudio/Modelo_sonriente_con_camiseta_blanca_55ffea78.png",
+      "defaultGarmentColor": "#FFFFFF",
+      "garmentArea": {
+        "top": 43,
+        "left": 26,
+        "width": 47,
+        "height": 42
+      },
+      "active": true,
+      "line": "editorial",
+      "bodyType": "atletica",
+      "skinTone": "medio",
+      "hairStyle": "Ondulado corto",
+      "heightLabel": "1.82 m",
+      "supportedViews": [
+        "front"
+      ],
+      "createdAt": "2026-12-24T03:33:16.818Z",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
+    },
+    {
+      "id": "mod-sofia-negra",
+      "name": "Sofía",
+      "gender": "femenino",
+      "location": "Cartagena, CO",
+      "imageUrl": "/assets/aistudio/Modelo_en_camiseta_negra_y_jeans_be90b2d1.png",
+      "defaultGarmentColor": "#1A1A1A",
+      "garmentArea": {
+        "top": 44,
+        "left": 28,
+        "width": 42,
+        "height": 38
+      },
+      "active": true,
+      "line": "editorial",
+      "bodyType": "media",
+      "skinTone": "medio",
+      "hairStyle": "Largo castaño",
+      "heightLabel": "1.70 m",
+      "supportedViews": [
+        "front"
+      ],
+      "createdAt": "2026-12-24T03:33:16.818Z",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
+    },
+    {
+      "id": "mod-laura-blanca",
+      "name": "Laura",
+      "gender": "femenino",
+      "location": "Medellín, CO",
+      "imageUrl": "/assets/aistudio/Retrato_minimalista_con_camiseta_blanca_y_vaqueros_81ee717d.png",
+      "defaultGarmentColor": "#FFFFFF",
+      "garmentArea": {
+        "top": 44,
+        "left": 28,
+        "width": 42,
+        "height": 36
+      },
+      "active": true,
+      "line": "natural",
+      "bodyType": "media",
+      "skinTone": "claro",
+      "hairStyle": "Recogido natural",
+      "heightLabel": "1.66 m",
+      "supportedViews": [
+        "front"
+      ],
+      "createdAt": "2026-12-24T03:33:16.818Z",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
+    },
+    {
+      "id": "mod-amara-negra",
+      "name": "Amara",
+      "gender": "femenino",
+      "location": "Cartagena, CO",
+      "imageUrl": "/assets/aistudio/Mujer_sonriente_con_afro_y_vaqueros_a980ba97.png",
+      "defaultGarmentColor": "#1A1A1A",
+      "garmentArea": {
+        "top": 44,
+        "left": 28,
+        "width": 42,
+        "height": 38
+      },
+      "active": true,
+      "line": "natural",
+      "bodyType": "media",
+      "skinTone": "oliva",
+      "hairStyle": "Afro rizado",
+      "heightLabel": "1.69 m",
+      "supportedViews": [
+        "front"
+      ],
+      "createdAt": "2026-12-24T03:33:16.818Z",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
+    },
+    {
+      "id": "mod-camila-oscura",
+      "name": "Camila",
+      "gender": "femenino",
+      "location": "Bogotá, CO",
+      "imageUrl": "/assets/aistudio/Retrato_de_modelo_con_camiseta_oscura_a9ec393c.png",
+      "defaultGarmentColor": "#363636",
+      "garmentArea": {
+        "top": 44,
+        "left": 28,
+        "width": 42,
+        "height": 38
+      },
+      "active": true,
+      "line": "editorial",
+      "bodyType": "delgada",
+      "skinTone": "claro",
+      "hairStyle": "Ondulado castaño",
+      "heightLabel": "1.72 m",
+      "supportedViews": [
+        "front"
+      ],
+      "createdAt": "2026-12-24T03:33:16.818Z",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
+    },
+    {
+      "id": "mod-sofia-casual",
+      "name": "Sofía (Casual)",
+      "gender": "femenino",
+      "location": "Barranquilla, CO",
+      "imageUrl": "/assets/aistudio/Retrato_casual_con_camiseta_negra_y_vaqueros_claros_da601ce7.png",
+      "defaultGarmentColor": "#1A1A1A",
+      "garmentArea": {
+        "top": 44,
+        "left": 28,
+        "width": 42,
+        "height": 38
+      },
+      "active": true,
+      "line": "natural",
+      "bodyType": "media",
+      "skinTone": "medio",
+      "hairStyle": "Largo castaño",
+      "heightLabel": "1.70 m",
+      "supportedViews": [
+        "front"
+      ],
+      "createdAt": "2026-12-24T03:33:16.818Z",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
     }
   ],
   "products": [
@@ -353,7 +465,7 @@
       "id": "prod-01",
       "sku": "YES-ART-001",
       "name": "Camiseta Oversize La Luna Caribe",
-      "collectionId": "col-art",
+      "collectionId": "col-the-moon",
       "category": "camisetas",
       "subcategory": "Oversize",
       "silhouette": "camiseta_oversize",
@@ -374,7 +486,8 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png"
         },
         {
           "name": "Negro Carbón",
@@ -404,13 +517,15 @@
       ],
       "featuredDesignId": "des-la-luna",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-02",
       "sku": "YES-COL-002",
       "name": "Camiseta Cartagena Colonial",
-      "collectionId": "col-colombia",
+      "collectionId": "col-cartagena-sketch",
       "category": "camisetas",
       "subcategory": "Unisex",
       "silhouette": "camiseta_clasica",
@@ -431,7 +546,8 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png"
         },
         {
           "name": "Negro Carbón",
@@ -471,13 +587,15 @@
       ],
       "featuredDesignId": "des-cartagena",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-03",
       "sku": "YES-ESS-003",
       "name": "Camiseta Básica Atelier 260",
-      "collectionId": "col-urban",
+      "collectionId": "col-fearless",
       "category": "camisetas",
       "subcategory": "Básicas premium",
       "silhouette": "camiseta_clasica",
@@ -498,7 +616,8 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png"
         },
         {
           "name": "Negro Carbón",
@@ -530,20 +649,22 @@
       "careInstructions": "Lavar en frío. No usar secadora para preservar la caída.",
       "grammage": "260 gsm",
       "fit": "Boxy limpio de uso diario",
-      "defaultColorCode": "sand",
+      "defaultColorCode": "ivory",
       "designIds": [
         "des-escudo",
         "des-geometria"
       ],
       "featuredDesignId": "des-escudo",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-04",
       "sku": "YES-LIM-004",
       "name": "Camiseta Cápsula Nativa",
-      "collectionId": "col-limited",
+      "collectionId": "col-nativa",
       "category": "camisetas",
       "subcategory": "Oversize",
       "silhouette": "camiseta_oversize",
@@ -568,27 +689,30 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png"
         }
       ],
       "composition": "100% Algodón orgánico lavado a la enzima — 250 gsm",
       "careInstructions": "Lavar al revés a mano o ciclo delicado frío.",
       "grammage": "250 gsm",
       "fit": "Oversize de galería",
-      "defaultColorCode": "black",
+      "defaultColorCode": "ivory",
       "designIds": [
         "des-nativa",
         "des-rostros"
       ],
       "featuredDesignId": "des-nativa",
       "isLimited": true,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-05",
       "sku": "YES-HOM-005",
       "name": "Camiseta Hombre Geometría 04",
-      "collectionId": "col-unisex",
+      "collectionId": "col-balcones",
       "category": "camisetas",
       "subcategory": "Hombre",
       "silhouette": "camiseta_clasica",
@@ -638,13 +762,15 @@
       ],
       "featuredDesignId": "des-geometria",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-06",
       "sku": "YES-WOM-006",
       "name": "Crop Top Botánica de Sal",
-      "collectionId": "col-woman",
+      "collectionId": "col-sol-mar-arena",
       "category": "tops",
       "subcategory": "Crop tops",
       "silhouette": "crop_top",
@@ -662,9 +788,16 @@
       ],
       "colors": [
         {
+          "code": "pink",
+          "name": "Rosa Pastel",
+          "hex": "#F2AFC6",
+          "imageUrl": "/assets/aistudio/Camiseta_corta_rosa_pastel_con_etiqueta_YES_fcf333b4.png"
+        },
+        {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png"
         },
         {
           "name": "Negro Carbón",
@@ -681,7 +814,7 @@
       "careInstructions": "Lavar al revés con agua fría. No retorcer.",
       "grammage": "210 gsm",
       "fit": "Entallado suave (largo cintura)",
-      "defaultColorCode": "ivory",
+      "defaultColorCode": "pink",
       "designIds": [
         "des-botanica",
         "des-la-luna",
@@ -689,13 +822,15 @@
       ],
       "featuredDesignId": "des-botanica",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_corta_rosa_pastel_con_etiqueta_YES_fcf333b4.png",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
     },
     {
       "id": "prod-07",
       "sku": "YES-WOM-007",
       "name": "Top Femenino Sol y Marea",
-      "collectionId": "col-woman",
+      "collectionId": "col-atardecer-caribe",
       "category": "tops",
       "subcategory": "Tops femeninos",
       "silhouette": "top_femenino",
@@ -720,7 +855,8 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png"
         },
         {
           "name": "Azul Pizarra",
@@ -732,20 +868,22 @@
       "careInstructions": "Lavado delicado en frío.",
       "grammage": "200 gsm",
       "fit": "Ajustado cómodo",
-      "defaultColorCode": "black",
+      "defaultColorCode": "ivory",
       "designIds": [
         "des-sol-mar",
         "des-botanica"
       ],
       "featuredDesignId": "des-sol-mar",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-08",
       "sku": "YES-WOM-008",
       "name": "Camiseta Mujer Rostros del Caribe",
-      "collectionId": "col-colombia",
+      "collectionId": "col-palenquera",
       "category": "camisetas",
       "subcategory": "Mujer",
       "silhouette": "camiseta_mujer",
@@ -765,7 +903,8 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png"
         },
         {
           "name": "Negro Carbón",
@@ -785,13 +924,15 @@
       ],
       "featuredDesignId": "des-rostros",
       "isLimited": true,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-09",
       "sku": "YES-CUS-009",
       "name": "Camiseta Personalizada Atelier",
-      "collectionId": "col-urban",
+      "collectionId": "col-cartagena-sketch",
       "category": "camisetas",
       "subcategory": "Personalizadas",
       "silhouette": "camiseta_oversize",
@@ -812,7 +953,8 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png"
         },
         {
           "name": "Negro Carbón",
@@ -853,13 +995,15 @@
       ],
       "featuredDesignId": "des-escudo",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
+      "updatedAt": "2026-12-24T03:17:51.531Z"
     },
     {
       "id": "prod-10",
       "sku": "YES-ACC-010",
       "name": "Tote Bag Lienzo Cartagena",
-      "collectionId": "col-colombia",
+      "collectionId": "col-palenquera",
       "category": "accesorios",
       "subcategory": "Tote bags",
       "silhouette": "tote_bag",
@@ -876,7 +1020,8 @@
         {
           "name": "Marfil Atelier",
           "hex": "#F3EFE7",
-          "code": "ivory"
+          "code": "ivory",
+          "imageUrl": "/assets/aistudio/image_2e2d69f7.png"
         },
         {
           "name": "Negro Carbón",
@@ -901,109 +1046,15 @@
       ],
       "featuredDesignId": "des-cartagena",
       "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
-    },
-    {
-      "id": "prod-11",
-      "sku": "YES-ACC-011",
-      "name": "Gorra Monograma YES",
-      "collectionId": "col-urban",
-      "category": "accesorios",
-      "subcategory": "Gorras",
-      "silhouette": "gorra",
-      "description": "Gorra de sarga de algodón lavada con visera curva y escudo YES bordado en alto relieve.",
-      "editorialStory": "Un acento silencioso de carácter urbano con hebilla metálica cepillada.",
-      "priceCop": 89000,
-      "stock": 30,
-      "available": true,
-      "customizable": false,
-      "sizes": [
-        "Única"
-      ],
-      "colors": [
-        {
-          "name": "Negro Carbón",
-          "hex": "#161616",
-          "code": "black"
-        },
-        {
-          "name": "Arena Cartagena",
-          "hex": "#9D7B5A",
-          "code": "sand"
-        },
-        {
-          "name": "Oliva Mineral",
-          "hex": "#4B5046",
-          "code": "olive"
-        },
-        {
-          "name": "Marfil Atelier",
-          "hex": "#F3EFE7",
-          "code": "ivory"
-        }
-      ],
-      "composition": "100% Sarga de algodón cepillado",
-      "careInstructions": "Limpiar localmente a mano. No lavar en lavadora.",
-      "fit": "Ajustable con correa trasera",
-      "defaultColorCode": "black",
-      "designIds": [
-        "des-escudo"
-      ],
-      "featuredDesignId": "des-escudo",
-      "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
-    },
-    {
-      "id": "prod-12",
-      "sku": "YES-ACC-012",
-      "name": "Bolso Atelier Minimal",
-      "collectionId": "col-woman",
-      "category": "accesorios",
-      "subcategory": "Bolsos",
-      "silhouette": "bolso",
-      "description": "Bolso bandolera estructurado en lona impermeable negra o arena con herrajes mate y estampa tonal YES.",
-      "editorialStory": "Compacto, funcional y de líneas depuradas para acompañarte todos los días.",
-      "priceCop": 129000,
-      "stock": 16,
-      "available": true,
-      "customizable": false,
-      "sizes": [
-        "Única"
-      ],
-      "colors": [
-        {
-          "name": "Negro Carbón",
-          "hex": "#161616",
-          "code": "black"
-        },
-        {
-          "name": "Arena Cartagena",
-          "hex": "#9D7B5A",
-          "code": "sand"
-        },
-        {
-          "name": "Marfil Atelier",
-          "hex": "#F3EFE7",
-          "code": "ivory"
-        }
-      ],
-      "composition": "Lona técnica de algodón encerado + forro interno",
-      "careInstructions": "Limpiar con paño suave húmedo.",
-      "fit": "24 x 18 x 7 cm",
-      "defaultColorCode": "black",
-      "designIds": [
-        "des-escudo",
-        "des-geometria"
-      ],
-      "featuredDesignId": "des-escudo",
-      "isLimited": false,
-      "createdAt": "2026-12-20T02:25:26.988Z"
+      "createdAt": "2026-12-20T02:25:26.988Z",
+      "frontImageUrl": "/assets/aistudio/image_2e2d69f7.png",
+      "updatedAt": "2026-12-24T03:33:16.818Z"
     },
     {
       "id": "prod-13",
       "sku": "YES-ACC-013",
       "name": "Pañuelo Textil Obra Caribe",
-      "collectionId": "col-limited",
+      "collectionId": "col-sol-mar-arena",
       "category": "accesorios",
       "subcategory": "Accesorios textiles",
       "silhouette": "panuelo",
@@ -1047,21 +1098,129 @@
   "newsletter": [],
   "community": [
     {
-      "id": "com-1",
-      "authorHandle": "@mateo.atelier",
+      "id": "com-ctg-bici-1",
+      "authorHandle": "@daniel.caribe",
       "city": "Cartagena",
-      "caption": "Básica Atelier 260 en Arena Cartagena. Caída impecable y frescura todo el día.",
-      "imageUrl": "/assets/aistudio/Gemini_Generated_Image_mbascfmbascfmbas_258a88e2.jpeg",
-      "productName": "Camiseta Básica Atelier 260",
+      "caption": "Rodando por el Centro Histórico con camiseta blanca Cartagena y Torre del Reloj.",
+      "imageUrl": "/assets/aistudio/Sonrisa_sobre_ruedas_en_Cartagena_706e1eaf.png",
+      "productName": "Camiseta Cartagena Colonial",
       "authorized": true
     },
     {
-      "id": "com-2",
-      "authorHandle": "@valentina.studio",
+      "id": "com-ctg-bici-2",
+      "authorHandle": "@andres.ctg",
+      "city": "Cartagena",
+      "caption": "Edición crema Cartagena con cayena roja, Torre del Reloj y trazo tricolor.",
+      "imageUrl": "/assets/aistudio/Sonrisa_caribe_a_en_bicicleta_3b257241.png",
+      "productName": "Camiseta Cartagena Colonial",
+      "authorized": true
+    },
+    {
+      "id": "com-ctg-sol",
+      "authorHandle": "@valeria.sol",
+      "city": "Cartagena",
+      "caption": "Brisa costera y camiseta blanca Cartagena bajo las buganvilias.",
+      "imageUrl": "/assets/aistudio/Sonrisa_soleada_en_Cartagena_aa413322.png",
+      "productName": "Camiseta Cartagena Colonial",
+      "authorized": true
+    },
+    {
+      "id": "com-ctg-mascara",
+      "authorHandle": "@mariana.atelier",
+      "city": "Cartagena",
+      "caption": "Máscara colonial Balcones en contraste sobre algodón negro.",
+      "imageUrl": "/assets/aistudio/Camiseta_Cartagena_con_m_scara_colorida__1__a99c3256.png",
+      "productName": "Camiseta Balcones Cartagena",
+      "authorized": true
+    },
+    {
+      "id": "com-fearless",
+      "authorHandle": "@nicolas.urban",
       "city": "Medellín",
-      "caption": "Marfil Atelier con mi Tote Lienzo Cartagena. Minimalismo que se nota en la tela.",
-      "imageUrl": "/assets/aistudio/Gemini_Generated_Image_ta9l6nta9l6nta9l_220a8877.jpeg",
-      "productName": "Tote Bag Lienzo Cartagena",
+      "caption": "Estampado Fearless jaguar pop-art: carácter salvaje en clave editorial.",
+      "imageUrl": "/assets/aistudio/Retrato_urbano_con_tigre_pop-art_448c747f.png",
+      "productName": "Camiseta Fearless Jaguar",
+      "authorized": true
+    },
+    {
+      "id": "com-hibiscos-1",
+      "authorHandle": "@isabela.flores",
+      "city": "Santa Marta",
+      "caption": "Camiseta carbón con cayenas en tonos terracota, mostaza y crema.",
+      "imageUrl": "/assets/aistudio/Captura_de_pantalla_2026-11-07_122136_95026688.png",
+      "productName": "Camiseta Cayenas de Color",
+      "authorized": true
+    },
+    {
+      "id": "com-flores-min",
+      "authorHandle": "@elena.estudio",
+      "city": "Bogotá",
+      "caption": "Minimalismo botánico con cinco flores de autor sobre negro profundo.",
+      "imageUrl": "/assets/aistudio/Retrato_minimalista_con_flores_coloridas_631f8ad3.png",
+      "productName": "Camiseta Flores Botánicas",
+      "authorized": true
+    },
+    {
+      "id": "com-corazon-1",
+      "authorHandle": "@amara.vibes",
+      "city": "Barranquilla",
+      "caption": "Fly Where You Feel Alive: corazón alado en algodón pesado negro.",
+      "imageUrl": "/assets/aistudio/Retrato_con_camiseta_del_coraz_n_alado_8d10c8c4.png",
+      "productName": "Camiseta Corazón Alado",
+      "authorized": true
+    },
+    {
+      "id": "com-hibiscos-all",
+      "authorHandle": "@paula.verano",
+      "city": "Cartagena",
+      "caption": "Patrón completo de cayenas en rojo, mostaza y crema sobre tono carbón.",
+      "imageUrl": "/assets/aistudio/Camiseta_floral_de_hibiscos_y_aros_dorados_18245d0d.png",
+      "productName": "Camiseta Floral Hibiscos",
+      "authorized": true
+    },
+    {
+      "id": "com-corazon-margaritas",
+      "authorHandle": "@amara.studio",
+      "city": "Barranquilla",
+      "caption": "Edición corazón alado rodeado de margaritas sobre camiseta negra.",
+      "imageUrl": "/assets/aistudio/Retrato_con_camiseta_de_coraz_n_alado_4b74e5d6.png",
+      "productName": "Camiseta Corazón Alado Margaritas",
+      "authorized": true
+    },
+    {
+      "id": "com-pez-crazy",
+      "authorHandle": "@sofia.pop",
+      "city": "Medellín",
+      "caption": "Gráfica ilustrada Crazy Fish: color y humor sobre base negra.",
+      "imageUrl": "/assets/aistudio/Retrato_con_camiseta_gr_fica_de_pez_submarino_86b08a8f.png",
+      "productName": "Camiseta Crazy Submarino",
+      "authorized": true
+    },
+    {
+      "id": "com-ctg-floral",
+      "authorHandle": "@camila.ctg",
+      "city": "Cartagena",
+      "caption": "Cúpula colonial, palmera y cayenas vibrantes sobre negro intenso.",
+      "imageUrl": "/assets/aistudio/Retrato_urbano_con_camiseta_Cartagena_f676a85a.png",
+      "productName": "Camiseta Cartagena Floral",
+      "authorized": true
+    },
+    {
+      "id": "com-lobo-calavera",
+      "authorHandle": "@tomas.ink",
+      "city": "Bogotá",
+      "caption": "Edición gráfica monocromática lobo y calavera en alto contraste.",
+      "imageUrl": "/assets/aistudio/Retrato_de_hombre_con_camiseta_de_lobo_y_calavera_fdcfe2ad.png",
+      "productName": "Camiseta Lobo & Calavera",
+      "authorized": true
+    },
+    {
+      "id": "com-flores-jeans",
+      "authorHandle": "@mariana.flora",
+      "city": "Santa Marta",
+      "caption": "Flores botánicas combinadas con denim intervenido a mano.",
+      "imageUrl": "/assets/aistudio/Retrato_de_moda_con_flores_bot_nicas_24d88a83.png",
+      "productName": "Camiseta Flores Botánicas",
       "authorized": true
     }
   ],
@@ -1709,6 +1868,16 @@
   "publishedFitting": {
     "colors": [
       {
+        "id": "fcol-pink",
+        "code": "pink",
+        "name": "Rosa Pastel",
+        "hex": "#F2AFC6",
+        "active": true,
+        "featured": true,
+        "sortOrder": 0,
+        "createdAt": "2026-12-24T03:33:16.818Z"
+      },
+      {
         "id": "fcol-ivory",
         "code": "ivory",
         "name": "Marfil Atelier",
@@ -1796,13 +1965,13 @@
           "XL"
         ],
         "priceCop": 149000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -1860,12 +2029,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": true,
         "sortOrder": 1,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-02",
@@ -1887,13 +2064,13 @@
           "XL"
         ],
         "priceCop": 135000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -1977,12 +2154,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": true,
         "sortOrder": 2,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-03",
@@ -2004,13 +2189,13 @@
           "XL"
         ],
         "priceCop": 109000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -2093,12 +2278,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": true,
         "sortOrder": 3,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-04",
@@ -2119,7 +2312,7 @@
           "XL"
         ],
         "priceCop": 169000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
@@ -2137,7 +2330,7 @@
           },
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "S",
@@ -2154,12 +2347,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 4,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-05",
@@ -2180,7 +2381,7 @@
           "XL"
         ],
         "priceCop": 129000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
@@ -2240,12 +2441,19 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 5,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z"
       },
       {
         "id": "fgar-prod-06",
@@ -2266,13 +2474,25 @@
           "L"
         ],
         "priceCop": 95000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_corta_rosa_pastel_con_etiqueta_YES_fcf333b4.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
+            "colorId": "fcol-pink",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_corta_rosa_pastel_con_etiqueta_YES_fcf333b4.png",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -2314,12 +2534,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 6,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:33:16.818Z",
+        "defaultColorId": "fcol-pink"
       },
       {
         "id": "fgar-prod-07",
@@ -2340,7 +2568,7 @@
           "L"
         ],
         "priceCop": 99000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
@@ -2358,7 +2586,7 @@
           },
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -2387,12 +2615,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 7,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-08",
@@ -2413,13 +2649,13 @@
           "L"
         ],
         "priceCop": 139000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -2449,12 +2685,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 8,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-09",
@@ -2476,13 +2720,13 @@
           "XL"
         ],
         "priceCop": 155000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -2567,12 +2811,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 9,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-10",
@@ -2590,13 +2842,13 @@
           "Única"
         ],
         "priceCop": 79000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/image_2e2d69f7.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/image_2e2d69f7.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "Única"
@@ -2629,12 +2881,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 10,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:33:16.818Z",
+        "defaultColorId": "fcol-ivory"
       }
     ],
     "appearance": {
@@ -2666,7 +2926,13 @@
       ],
       "modelOrderIds": [
         "mod-mateo",
-        "mod-valentina"
+        "mod-valentina",
+        "mod-samuel-blanco",
+        "mod-sofia-negra",
+        "mod-laura-blanca",
+        "mod-amara-negra",
+        "mod-camila-oscura",
+        "mod-sofia-casual"
       ],
       "garmentOrderIds": [
         "fgar-prod-01",
@@ -2700,7 +2966,13 @@
     },
     "enabledModelIds": [
       "mod-mateo",
-      "mod-valentina"
+      "mod-valentina",
+      "mod-samuel-blanco",
+      "mod-sofia-negra",
+      "mod-laura-blanca",
+      "mod-amara-negra",
+      "mod-camila-oscura",
+      "mod-sofia-casual"
     ],
     "enabledDesignIds": [
       "des-la-luna",
@@ -2739,11 +3011,21 @@
       "Art Collection",
       "Unisex Collection"
     ],
-    "updatedAt": "2026-12-21T00:08:04.885Z"
+    "updatedAt": "2026-12-24T03:33:16.818Z"
   },
   "draftFitting": {
     "colors": [
       {
+        "id": "fcol-pink",
+        "code": "pink",
+        "name": "Rosa Pastel",
+        "hex": "#F2AFC6",
+        "active": true,
+        "featured": true,
+        "sortOrder": 0,
+        "createdAt": "2026-12-24T03:33:16.818Z"
+      },
+      {
         "id": "fcol-ivory",
         "code": "ivory",
         "name": "Marfil Atelier",
@@ -2831,13 +3113,13 @@
           "XL"
         ],
         "priceCop": 149000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -2895,12 +3177,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": true,
         "sortOrder": 1,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-02",
@@ -2922,13 +3212,13 @@
           "XL"
         ],
         "priceCop": 135000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -3012,12 +3302,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": true,
         "sortOrder": 2,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-03",
@@ -3039,13 +3337,13 @@
           "XL"
         ],
         "priceCop": 109000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-3_2586ce91.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -3128,12 +3426,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": true,
         "sortOrder": 3,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-04",
@@ -3154,7 +3460,7 @@
           "XL"
         ],
         "priceCop": 169000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
@@ -3172,7 +3478,7 @@
           },
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "S",
@@ -3189,12 +3495,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 4,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-05",
@@ -3215,7 +3529,7 @@
           "XL"
         ],
         "priceCop": 129000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_marfil_con_etiqueta_YES-4_ac4c8580.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
@@ -3275,12 +3589,19 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 5,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z"
       },
       {
         "id": "fgar-prod-06",
@@ -3301,13 +3622,25 @@
           "L"
         ],
         "priceCop": 95000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_corta_rosa_pastel_con_etiqueta_YES_fcf333b4.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
+            "colorId": "fcol-pink",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_corta_rosa_pastel_con_etiqueta_YES_fcf333b4.png",
+            "backReferenceImageUrl": "",
+            "availableSizes": [
+              "XS",
+              "S",
+              "M",
+              "L"
+            ],
+            "active": true
+          },
+          {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -3349,12 +3682,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 6,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:33:16.818Z",
+        "defaultColorId": "fcol-pink"
       },
       {
         "id": "fgar-prod-07",
@@ -3375,7 +3716,7 @@
           "L"
         ],
         "priceCop": 99000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
@@ -3393,7 +3734,7 @@
           },
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -3422,12 +3763,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 7,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-08",
@@ -3448,13 +3797,13 @@
           "L"
         ],
         "priceCop": 139000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES-1_08b03423.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -3484,12 +3833,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 8,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-09",
@@ -3511,13 +3868,13 @@
           "XL"
         ],
         "priceCop": 155000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/Camiseta_crema_con_etiqueta_YES_M_02fc4440.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "XS",
@@ -3602,12 +3959,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 9,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:17:51.531Z",
+        "defaultColorId": "fcol-ivory"
       },
       {
         "id": "fgar-prod-10",
@@ -3625,13 +3990,13 @@
           "Única"
         ],
         "priceCop": 79000,
-        "frontImageUrl": "",
+        "frontImageUrl": "/assets/aistudio/image_2e2d69f7.png",
         "backImageUrl": "",
         "detailImageUrls": [],
         "colorConfigs": [
           {
             "colorId": "fcol-ivory",
-            "referenceImageUrl": "",
+            "referenceImageUrl": "/assets/aistudio/image_2e2d69f7.png",
             "backReferenceImageUrl": "",
             "availableSizes": [
               "Única"
@@ -3664,12 +4029,20 @@
         ],
         "allowedModelIds": [
           "mod-mateo",
-          "mod-valentina"
+          "mod-valentina",
+          "mod-samuel-blanco",
+          "mod-sofia-negra",
+          "mod-laura-blanca",
+          "mod-amara-negra",
+          "mod-camila-oscura",
+          "mod-sofia-casual"
         ],
         "active": true,
         "featured": false,
         "sortOrder": 10,
-        "createdAt": "2026-12-21T00:08:04.885Z"
+        "createdAt": "2026-12-21T00:08:04.885Z",
+        "updatedAt": "2026-12-24T03:33:16.818Z",
+        "defaultColorId": "fcol-ivory"
       }
     ],
     "appearance": {
@@ -3701,7 +4074,13 @@
       ],
       "modelOrderIds": [
         "mod-mateo",
-        "mod-valentina"
+        "mod-valentina",
+        "mod-samuel-blanco",
+        "mod-sofia-negra",
+        "mod-laura-blanca",
+        "mod-amara-negra",
+        "mod-camila-oscura",
+        "mod-sofia-casual"
       ],
       "garmentOrderIds": [
         "fgar-prod-01",
@@ -3735,7 +4114,13 @@
     },
     "enabledModelIds": [
       "mod-mateo",
-      "mod-valentina"
+      "mod-valentina",
+      "mod-samuel-blanco",
+      "mod-sofia-negra",
+      "mod-laura-blanca",
+      "mod-amara-negra",
+      "mod-camila-oscura",
+      "mod-sofia-casual"
     ],
     "enabledDesignIds": [
       "des-la-luna",
@@ -3774,7 +4159,7 @@
       "Art Collection",
       "Unisex Collection"
     ],
-    "updatedAt": "2026-12-21T00:08:04.885Z",
+    "updatedAt": "2026-12-24T03:33:16.818Z",
     "fittingTypography": {
       "enabledFontIds": [
         "font-cormorant",

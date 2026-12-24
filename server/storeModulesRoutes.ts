@@ -138,7 +138,7 @@ export function createDefaultStoreTexts(): StoreTextEntry[] {
     // Colecciones
     ['collections.eyebrow', 'Colecciones', 'Etiqueta superior', 'Archivo curado'],
     ['collections.title', 'Colecciones', 'Título de sección', 'Colecciones de autor'],
-    ['collections.description', 'Colecciones', 'Descripción de sección', 'Seis universos creativos que dialogan entre arte contemporáneo, arquitectura urbana y herencia colombiana. Nuevas cápsulas se incorporan dinámicamente desde el estudio.', true],
+    ['collections.description', 'Colecciones', 'Descripción de sección', 'Ocho universos creativos que dialogan entre arte contemporáneo, arquitectura urbana y herencia colombiana. Nuevas cápsulas se incorporan dinámicamente desde el estudio.', true],
     ['collections.cta', 'Colecciones', 'Botón explorar colección', 'Explorar colección'],
     ['collections.pieceSingular', 'Colecciones', 'Etiqueta 1 pieza', 'pieza'],
     ['collections.piecePlural', 'Colecciones', 'Etiqueta varias piezas', 'piezas'],

@@ -25,7 +25,7 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
   const title = tx('collections.title', 'Colecciones de autor');
   const description = tx(
     'collections.description',
-    'Seis universos creativos que dialogan entre arte contemporáneo, arquitectura urbana y herencia colombiana. Nuevas cápsulas se incorporan dinámicamente desde el estudio.'
+    'Ocho universos creativos que dialogan entre arte contemporáneo, arquitectura urbana y herencia colombiana. Nuevas cápsulas se incorporan dinámicamente desde el estudio.'
   );
   const cta = tx('collections.cta', 'Explorar colección');
   const pieceSingular = tx('collections.pieceSingular', 'pieza');
@@ -61,12 +61,15 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-12">
           {collections.map((col, idx) => {
             const count = products.filter((p) => p.collectionId === col.id).length;
+            const isArtworkImage =
+              col.coverFocal === 'artwork' && !col.artworkKey && isSafeMediaUrl(col.coverImage);
             const hasUploadedPhoto =
+              !isArtworkImage &&
               isSafeMediaUrl(col.coverImage) &&
               (col.coverFocal === 'photo' ||
                 Boolean(col.coverImage?.startsWith('/api/media/')) ||
                 !(col.coverFocal === 'artwork' && col.artworkKey));
-            const isArtworkFocus = !hasUploadedPhoto && col.coverFocal === 'artwork' && col.artworkKey;
+            const isArtworkFocus = !hasUploadedPhoto && !isArtworkImage && col.coverFocal === 'artwork' && col.artworkKey;
 
             return (
               <article
@@ -78,7 +81,22 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
                 }}
               >
                 <div className="relative aspect-[4/5] overflow-hidden bg-[#FAF8F5] border border-[#D8C1A3]">
-                  {isArtworkFocus ? (
+                  {isArtworkImage ? (
+                    <div className="w-full h-full flex flex-col items-center justify-center p-6 md:p-8 bg-[#FAF8F5] group-hover:bg-[#F2ECE3] transition-colors duration-300">
+                      <span className="absolute top-5 left-5 font-mono text-[11px] text-[#4F4438] tabular-nums">
+                        {String(idx + 1).padStart(2, '0')}
+                      </span>
+                      <img
+                        src={col.coverImage}
+                        alt={col.name}
+                        referrerPolicy="no-referrer"
+                        className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.04]"
+                      />
+                      <span className="absolute bottom-5 right-5 text-[11px] font-mono text-[#4F4438]">
+                        {count} {count === 1 ? pieceSingular : piecePlural}
+                      </span>
+                    </div>
+                  ) : isArtworkFocus ? (
                     <div className="w-full h-full flex flex-col items-center justify-center p-10 bg-[#FAF8F5] group-hover:bg-[#F2ECE3] transition-colors duration-300">
                       <span className="absolute top-5 left-5 font-mono text-[11px] text-[#4F4438] tabular-nums">
                         {String(idx + 1).padStart(2, '0')}

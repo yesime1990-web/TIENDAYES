@@ -100,10 +100,10 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
 
       {/* Community Gallery & Newsletter */}
       <section className="py-20 md:py-28 bg-[#FFFFFF] border-b border-[#D8C1A3]">
-        <div className="max-w-[1440px] mx-auto px-5 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div className="max-w-[1440px] mx-auto px-5 md:px-10 space-y-16">
           {/* Authorized Community Lookbook */}
-          <div className="lg:col-span-7">
-            <div className="flex items-end justify-between gap-4 mb-8">
+          <div>
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
               <div>
                 {tx('community.eyebrow', 'Comunidad YES') && (
                   <p {...tAttr('community.eyebrow')} className="text-[12px] tracking-[0.16em] uppercase text-[#0B4D5C] font-medium mb-2">
@@ -123,23 +123,23 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
               )}
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 md:gap-6">
               {community.map((photo) => (
-                <figure key={photo.id} className="bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden">
-                  <div className="aspect-[4/5] overflow-hidden">
+                <figure key={photo.id} className="bg-[#FAF8F5] border border-[#D8C1A3] overflow-hidden flex flex-col">
+                  <div className="aspect-[4/5] overflow-hidden bg-[#F2ECE3]">
                     <img
                       src={photo.imageUrl}
                       alt={photo.productName}
                       referrerPolicy="no-referrer"
-                      className="w-full h-full object-cover object-top"
+                      className="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-[1.03]"
                     />
                   </div>
-                  <figcaption className="p-4 text-[13px]">
-                    <div className="flex items-center justify-between text-[#1A1A1A] font-medium">
-                      <span>{photo.authorHandle}</span>
-                      <span className="text-[11px] font-mono text-[#0B4D5C]">{photo.city}</span>
+                  <figcaption className="p-3.5 text-[12.5px] flex-1 flex flex-col justify-between">
+                    <div className="flex items-center justify-between gap-2 text-[#1A1A1A] font-medium">
+                      <span className="truncate">{photo.authorHandle}</span>
+                      <span className="text-[10.5px] font-mono text-[#0B4D5C] shrink-0">{photo.city}</span>
                     </div>
-                    <p className="mt-1.5 text-[#4F4438] leading-[1.55]">{photo.caption}</p>
+                    <p className="mt-1.5 text-[#4F4438] leading-[1.5] line-clamp-2">{photo.caption}</p>
                   </figcaption>
                 </figure>
               ))}
@@ -147,7 +147,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({
           </div>
 
           {/* Newsletter & Socials */}
-          <div className="lg:col-span-5 bg-[#FAF8F5] border border-[#D8C1A3] border-t-4 border-t-[#0B4D5C] p-7 md:p-10">
+          <div className="max-w-2xl mx-auto bg-[#FAF8F5] border border-[#D8C1A3] border-t-4 border-t-[#0B4D5C] p-7 md:p-10">
             {tx('newsletter.eyebrow', 'Lista privada de lanzamientos') && (
               <p {...tAttr('newsletter.eyebrow')} className="text-[11px] tracking-[0.16em] uppercase text-[#C4512E] font-medium mb-3">
                 {tx('newsletter.eyebrow', 'Lista privada de lanzamientos')}
