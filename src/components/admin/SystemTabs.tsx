@@ -20,7 +20,7 @@ import {
   type NavLinkConfig,
   type SeoConfig,
 } from '../../types';
-import { apiRequest, getAdminToken } from '../../lib/api';
+import { apiRequest, getAdminToken, resolveApiUrl } from '../../lib/api';
 import { formatBytes } from '../../lib/format';
 import { PERMISSION_LABELS, readFileAsDataUrl, type AdminOverviewData } from './adminTypes';
 
@@ -341,7 +341,7 @@ export const SettingsBackupsTab: React.FC<SysProps> = ({ data, onReload, onNotif
   const handleDownloadBackup = async (filename: string) => {
     const token = getAdminToken();
     if (!token) return;
-    const res = await fetch(`/api/admin/backups/${encodeURIComponent(filename)}/download`, {
+    const res = await fetch(resolveApiUrl(`/api/admin/backups/${encodeURIComponent(filename)}/download`), {
       headers: { Authorization: `Bearer ${token}` },
     });
     const blob = await res.blob();

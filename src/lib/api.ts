@@ -2,6 +2,24 @@ let authTokenInMemory: string | null = null;
 let adminTokenInMemory: string | null = null;
 let fittingClientIdInMemory: string | null = null;
 
+function normalizeApiBaseUrl(raw?: string): string {
+  const trimmed = (raw || '').trim().replace(/\/+$/, '');
+  if (!trimmed) return '';
+  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  return '';
+}
+
+const API_BASE_URL = normalizeApiBaseUrl(
+  typeof import.meta !== 'undefined' ? (import.meta.env?.VITE_API_BASE_URL as string | undefined) : ''
+);
+
+export function resolveApiUrl(path: string): string {
+  if (!path || /^https?:\/\//i.test(path)) return path;
+  if (!API_BASE_URL) return path;
+  const normalizedPath = path.startsWith('/') ? path : `/${path}`;
+  return `${API_BASE_URL}${normalizedPath}`;
+}
+
 export function setAuthToken(token: string | null) {
   authTokenInMemory = token;
 }
@@ -47,7 +65,8 @@ export async function apiRequest<T>(
     finalHeaders.Authorization = `Bearer ${token}`;
   }
 
-  const res = await fetch(url, {
+  const targetUrl = resolveApiUrl(url);
+  const res = await fetch(targetUrl, {
     ...rest,
     headers: finalHeaders,
   });
@@ -56,7 +75,13 @@ export async function apiRequest<T>(
   const data = contentType.includes('application/json') ? await res.json() : null;
 
   if (!res.ok) {
-    const errMsg = data?.error || `Error de solicitud (${res.status})`;
+    const isUnroutedApi404 =
+      res.status === 404 && !data && (url.startsWith('/api/') || targetUrl.includes('/api/'));
+    const errMsg =
+      data?.error ||
+      (isUnroutedApi404
+        ? 'Error de solicitud (404): no se encontró el servidor API (/api/*). Si publicaste en Netlify, conecta tu backend Node/Express mediante VITE_API_BASE_URL o el proxy /api/* en netlify.toml.'
+        : `Error de solicitud (${res.status})`);
     if (useAdminToken && (res.status === 401 || data?.code === 'SESSION_EXPIRED')) {
       adminTokenInMemory = null;
       if (adminSessionExpiredHandler) {

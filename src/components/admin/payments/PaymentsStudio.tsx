@@ -26,7 +26,7 @@ import type {
   PaymentTransactionRecord,
 } from '../../../types';
 import { PAYMENT_STATUS_LABELS, formatBytes, formatCop, isSafeMediaUrl } from '../../../lib/format';
-import { apiRequest, getAdminToken } from '../../../lib/api';
+import { apiRequest, getAdminToken, resolveApiUrl } from '../../../lib/api';
 import { readFileAsDataUrl } from '../adminTypes';
 
 interface PaymentsStudioProps {
@@ -297,7 +297,7 @@ export const PaymentsStudio: React.FC<PaymentsStudioProps> = ({ onNotify, onStor
   const handleOpenReceipt = async (receipt: PaymentReceiptSummary) => {
     try {
       const token = getAdminToken();
-      const res = await fetch(`/api/admin/payments/receipts/${receipt.id}/file`, {
+      const res = await fetch(resolveApiUrl(`/api/admin/payments/receipts/${receipt.id}/file`), {
         headers: token ? { Authorization: `Bearer ${token}` } : {},
       });
       if (!res.ok) throw new Error('No se pudo abrir el comprobante privado.');

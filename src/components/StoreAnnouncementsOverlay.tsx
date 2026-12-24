@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { X } from 'lucide-react';
 import type { StoreAnnouncement } from '../types';
+import { resolveApiUrl } from '../lib/api';
 
 function isSafeLink(url: string): boolean {
   if (!url) return false;
@@ -20,7 +21,7 @@ export const StoreAnnouncementsOverlay: React.FC<{ refreshKey?: number }> = ({ r
 
   useEffect(() => {
     let active = true;
-    fetch('/api/store-modules/public')
+    fetch(resolveApiUrl('/api/store-modules/public'))
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (!active || !data) return;

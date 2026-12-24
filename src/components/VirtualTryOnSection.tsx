@@ -33,7 +33,7 @@ import type {
   VirtualFittingSession,
 } from '../types';
 import { formatCop, isLightHex } from '../lib/format';
-import { apiRequest, getAuthToken, getFittingClientId } from '../lib/api';
+import { apiRequest, getAuthToken, getFittingClientId, resolveApiUrl } from '../lib/api';
 import { AuthorArtworkSvg } from './AuthorArtworks';
 import { GarmentVisual } from './GarmentVisual';
 import { FabricPrintCanvas, MaskedShirtLayer } from './fitting/FabricPrintCanvas';
@@ -625,7 +625,7 @@ export const VirtualTryOnSection: React.FC<VirtualTryOnSectionProps> = ({
     const token = getAuthToken();
     if (token) headers.Authorization = `Bearer ${token}`;
 
-    const resp = await fetch(`/api/fitting/asset/${encodeURIComponent(sessionId)}/result`, {
+    const resp = await fetch(resolveApiUrl(`/api/fitting/asset/${encodeURIComponent(sessionId)}/result`), {
       headers,
     });
     if (!resp.ok) return null;

@@ -4,6 +4,7 @@ import type { Collection, DesignAsset, Product } from '../types';
 import { AuthorArtworkSvg } from './AuthorArtworks';
 import { isSafeMediaUrl } from '../lib/format';
 import { useStoreTexts } from '../lib/storeTexts';
+import { resolveApiUrl } from '../lib/api';
 
 interface CollectionsSectionProps {
   collections: Collection[];
@@ -76,7 +77,7 @@ export const CollectionsSection: React.FC<CollectionsSectionProps> = ({
                 key={col.id}
                 className="group flex flex-col cursor-pointer"
                 onClick={() => {
-                  fetch(`/api/collections/${encodeURIComponent(col.id)}/view`, { method: 'POST' }).catch(() => {});
+                  fetch(resolveApiUrl(`/api/collections/${encodeURIComponent(col.id)}/view`), { method: 'POST' }).catch(() => {});
                   onExploreCollection(col.id);
                 }}
               >

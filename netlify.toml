@@ -1,0 +1,31 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# YES — Want It, Own It. es una aplicación full-stack (React + Express en server.ts).
+# Netlify solo sirve archivos estáticos (dist/) y NO ejecuta server.ts.
+#
+# Para conectar /api/* con tu backend Node/Express desplegado (Render, Railway, Cloud Run, VPS, etc.):
+# Opción A (Proxy en Netlify — recomendada, mismo dominio):
+#   Descomenta las líneas de abajo y reemplaza la URL por la de tu backend activo.
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://TU-BACKEND-YES.ejemplo.com/api/:splat"
+#   status = 200
+#   force = true
+#
+# Opción B (Variable de entorno en Netlify):
+#   Configura VITE_API_BASE_URL=https://TU-BACKEND-YES.ejemplo.com en
+#   Site configuration -> Environment variables y vuelve a desplegar.
+
+# Evita devolver index.html (200) para rutas /api/* que no tengan backend conectado
+[[redirects]]
+  from = "/api/*"
+  to = "/api/:splat"
+  status = 404
+
+# Redirección SPA para que /, /admin y cualquier recarga directa sirvan index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -24,7 +24,7 @@ import type {
   FittingTypographyConfig,
   ModelReference,
 } from '../../../types';
-import { apiRequest, getAdminToken } from '../../../lib/api';
+import { apiRequest, getAdminToken, resolveApiUrl } from '../../../lib/api';
 import { formatCop } from '../../../lib/format';
 import { readFileAsDataUrl } from '../adminTypes';
 import { AuthorArtworkSvg } from '../../AuthorArtworks';
@@ -440,7 +440,7 @@ export const SimpleFittingManager: React.FC<SimpleFittingManagerProps> = ({
   const deleteColorWithForce = async (color: FittingColorItem, force: boolean) => {
     const token = getAdminToken();
     const res = await fetch(
-      `/api/admin/fitting/colors/${encodeURIComponent(color.id)}${force ? '?force=true' : ''}`,
+      resolveApiUrl(`/api/admin/fitting/colors/${encodeURIComponent(color.id)}${force ? '?force=true' : ''}`),
       {
         method: 'DELETE',
         headers: token ? { Authorization: `Bearer ${token}` } : undefined,

@@ -6,7 +6,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import type { OrderStatus } from '../../types';
-import { apiRequest, getAdminToken } from '../../lib/api';
+import { apiRequest, getAdminToken, resolveApiUrl } from '../../lib/api';
 import { formatCop, ORDER_STATUS_LABELS, PAYMENT_STATUS_LABELS } from '../../lib/format';
 import type { AdminOverviewData } from './adminTypes';
 
@@ -293,7 +293,7 @@ export const OrdersTab: React.FC<OpsProps> = ({ data, onReload, onNotify }) => {
   const handleExportCsv = async () => {
     const token = getAdminToken();
     if (!token) return;
-    const res = await fetch('/api/admin/orders/export', {
+    const res = await fetch(resolveApiUrl('/api/admin/orders/export'), {
       headers: { Authorization: `Bearer ${token}` },
     });
     const blob = await res.blob();

@@ -196,7 +196,35 @@ async function createApp() {
     next();
   });
 
+  // Allowlist-only CORS for separate static frontend hosts (e.g. Netlify + external backend)
+  const allowedOrigins = new Set(
+    (process.env.ALLOWED_ORIGINS || '')
+      .split(',')
+      .map((s) => s.trim().replace(/\/+$/, ''))
+      .filter(Boolean)
+  );
+  if (allowedOrigins.size > 0) {
+    app.use('/api', (req, res, next) => {
+      const origin = (req.headers.origin || '').trim().replace(/\/+$/, '');
+      if (origin && allowedOrigins.has(origin)) {
+        res.setHeader('Access-Control-Allow-Origin', origin);
+        res.setHeader('Vary', 'Origin');
+        res.setHeader('Access-Control-Allow-Methods', 'GET,POST,PUT,PATCH,DELETE,OPTIONS');
+        res.setHeader('Access-Control-Allow-Headers', 'Content-Type,Authorization,X-Fitting-Client');
+      }
+      if (req.method === 'OPTIONS') {
+        res.status(204).end();
+        return;
+      }
+      next();
+    });
+  }
+
   app.use(express.json({ limit: '22mb' }));
+
+  app.get('/api/health', (_req, res) => {
+    res.json({ ok: true, service: 'yes-boutique-api' });
+  });
 
   // Ensure store initialized
   await getStore();

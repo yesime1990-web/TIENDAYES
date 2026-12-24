@@ -26,7 +26,7 @@ import type {
   Product,
   ProductColor,
 } from '../../types';
-import { apiRequest, getAdminToken } from '../../lib/api';
+import { apiRequest, getAdminToken, resolveApiUrl } from '../../lib/api';
 import { formatCop, isSafeMediaUrl } from '../../lib/format';
 import { AuthorArtworkSvg } from '../AuthorArtworks';
 import { GarmentVisual } from '../GarmentVisual';
@@ -2234,7 +2234,7 @@ export const DesignsTab: React.FC<CatalogTabProps> = ({ data, onReload, onNotify
   const handleDownloadMaster = async (design: DesignAsset) => {
     const token = getAdminToken();
     if (!token) return;
-    const res = await fetch(`/api/admin/designs/${design.id}/master`, {
+    const res = await fetch(resolveApiUrl(`/api/admin/designs/${design.id}/master`), {
       headers: { Authorization: `Bearer ${token}` },
     });
     if (!res.ok) {

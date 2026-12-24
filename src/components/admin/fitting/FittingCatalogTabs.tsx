@@ -25,7 +25,7 @@ import type {
   ModelReference,
   ModelSkinTone,
 } from '../../../types';
-import { apiRequest, getAdminToken } from '../../../lib/api';
+import { apiRequest, getAdminToken, resolveApiUrl } from '../../../lib/api';
 import { formatCop } from '../../../lib/format';
 import { readFileAsDataUrl } from '../adminTypes';
 import { AuthorArtworkSvg } from '../../AuthorArtworks';
@@ -916,7 +916,7 @@ export const FittingColorsTab: React.FC<SubTabProps> = ({ state, isOwner = false
     if (!force && !window.confirm(`¿Eliminar el color "${color.name}"?`)) return;
     const token = getAdminToken();
     const res = await fetch(
-      `/api/admin/fitting/colors/${encodeURIComponent(color.id)}${force ? '?force=true' : ''}`,
+      resolveApiUrl(`/api/admin/fitting/colors/${encodeURIComponent(color.id)}${force ? '?force=true' : ''}`),
       {
         method: 'DELETE',
         headers: token ? { Authorization: `Bearer ${token}` } : undefined,
@@ -1304,7 +1304,7 @@ export const FittingDesignsTab: React.FC<SubTabProps> = ({ state, isOwner = fals
   const handleDownloadMaster = async (d: DesignAsset) => {
     const token = getAdminToken();
     if (!token) return;
-    const res = await fetch(`/api/admin/designs/${encodeURIComponent(d.id)}/master`, {
+    const res = await fetch(resolveApiUrl(`/api/admin/designs/${encodeURIComponent(d.id)}/master`), {
       headers: { Authorization: `Bearer ${token}` },
     });
     if (!res.ok) {
